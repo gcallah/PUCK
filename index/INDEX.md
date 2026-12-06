@@ -60,6 +60,8 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
   - see also: god, heaven
 - **cloud** (motif)
   - 59 paragraphs in 16 units: prologue, i-the-tower, ii-the-elder, iii-change, iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vi-fun-for-all, vii-the-daze-of-our-lives, viii-take-me-out-to-the-ball-game-taddy, ix-bombs-away, x-shifting-sands, xii-the-cave-of-the-ice-queen, xiii-a-little-help-from-my-friends, xv-octopet-for-tenderfeet, xvi-comes-a-time, epilogue
+- **cold** (motif)
+  - 28 paragraphs in 11 units: iii-change, iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vi-fun-for-all, ix-bombs-away, intermission, x-shifting-sands, xi-waking-up-is-hard-to-do, xii-the-cave-of-the-ice-queen, xvi-comes-a-time, xvii-home-at-last
 - **Conmee** (name) *Source:* Father Conmee, Joyce, Ulysses / A Portrait of the Artist (likely).
   - 3 paragraphs in 2 units: x-shifting-sands, xiii-a-little-help-from-my-friends
 - **Copenhagen** (place) — Real-world place in the Morris frame.
@@ -67,6 +69,8 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
 - **Costa** (name) — Hartomes' fellow mercenary; later Lord Mayor of Hurdlesford.
   - 148 paragraphs in 8 units: i-the-tower, ii-the-elder, iii-change, x-shifting-sands, xiii-a-little-help-from-my-friends, xv-octopet-for-tenderfeet, xvi-comes-a-time, epilogue
   - see also: Hartomes
+- **covenant** (motif)
+  - 1 paragraphs in 1 units: v-welcome-to-the-jungle-life
 - **creation** (motif)
   - 15 paragraphs in 11 units: prologue, i-the-tower, iii-change, iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vi-fun-for-all, vii-the-daze-of-our-lives, xi-waking-up-is-hard-to-do, xv-octopet-for-tenderfeet, xvii-home-at-last, xviii-dreams
   - see also: god
@@ -187,11 +191,15 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
 
 - **Jah** (name)
   - 4 paragraphs in 2 units: vii-the-daze-of-our-lives, xvii-home-at-last
+- **Jews** (people)
+  - 5 paragraphs in 2 units: v-welcome-to-the-jungle-life, vii-the-daze-of-our-lives
 
 ## K
 
 - **Kernan** (name) *Source:* Tom Kernan, Joyce, Dubliners ('Grace') / Ulysses (likely).
   - 5 paragraphs in 4 units: iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vii-the-daze-of-our-lives, xvii-home-at-last
+- **kiss** (motif)
+  - 22 paragraphs in 10 units: i-the-tower, ii-the-elder, iii-change, x-shifting-sands, xi-waking-up-is-hard-to-do, xii-the-cave-of-the-ice-queen, xiii-a-little-help-from-my-friends, xiv-ungud, xv-octopet-for-tenderfeet, xvi-comes-a-time
 - **knowledge** (motif)
   - 260 paragraphs in 23 units: front-matter, prologue, i-the-tower, ii-the-elder, iii-change, iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vi-fun-for-all, vii-the-daze-of-our-lives, viii-take-me-out-to-the-ball-game-taddy, ix-bombs-away, intermission, x-shifting-sands, xi-waking-up-is-hard-to-do, xii-the-cave-of-the-ice-queen, xiii-a-little-help-from-my-friends, xiv-ungud, xv-octopet-for-tenderfeet, xvi-comes-a-time, xvii-home-at-last, xviii-dreams, epilogue, appendix-a
 
@@ -324,6 +332,8 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
 - **star** (motif)
   - 37 paragraphs in 14 units: i-the-tower, ii-the-elder, iii-change, iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vi-fun-for-all, vii-the-daze-of-our-lives, x-shifting-sands, xi-waking-up-is-hard-to-do, xiv-ungud, xv-octopet-for-tenderfeet, xvi-comes-a-time, xvii-home-at-last, epilogue
   - see also: moon, Stella
+- **steal** (motif)
+  - 27 paragraphs in 10 units: i-the-tower, ii-the-elder, iii-change, iv-life-smiles-on-the-rich-and-famous, intermission, x-shifting-sands, xi-waking-up-is-hard-to-do, xiii-a-little-help-from-my-friends, xv-octopet-for-tenderfeet, xvi-comes-a-time
 - **Stella** (name) *Source:* 'Stella Blue', Grateful Dead song quoted near the end (likely).
   - 102 paragraphs in 9 units: i-the-tower, ii-the-elder, iii-change, x-shifting-sands, xiii-a-little-help-from-my-friends, xiv-ungud, xv-octopet-for-tenderfeet, xvi-comes-a-time, epilogue
 - **story** (motif)
@@ -338,7 +348,7 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
 ## T
 
 - **television** (motif)
-  - 21 paragraphs in 6 units: iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vi-fun-for-all, vii-the-daze-of-our-lives, xvi-comes-a-time, xvii-home-at-last
+  - 29 paragraphs in 7 units: iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vi-fun-for-all, vii-the-daze-of-our-lives, ix-bombs-away, xvi-comes-a-time, xvii-home-at-last
 - **Temuir** (place)
   - 21 paragraphs in 5 units: iii-change, x-shifting-sands, xiii-a-little-help-from-my-friends, xvi-comes-a-time, epilogue
   - see also: Tuoath
@@ -352,6 +362,8 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
   - see also: illusion
 - **Tun** (name) — Deity worshipped in Aimota's temples.
   - 5 paragraphs in 3 units: prologue, i-the-tower, xi-waking-up-is-hard-to-do
+- **tunnel** (motif)
+  - 17 paragraphs in 9 units: iii-change, iv-life-smiles-on-the-rich-and-famous, vi-fun-for-all, vii-the-daze-of-our-lives, viii-take-me-out-to-the-ball-game-taddy, ix-bombs-away, xi-waking-up-is-hard-to-do, xii-the-cave-of-the-ice-queen, xv-octopet-for-tenderfeet
 - **Tuoath** (place) — Kingdom in Ea. *Source:* Tuatha Dé Danann, Irish mythic race (likely; 'Danann' also appears).
   - 55 paragraphs in 9 units: i-the-tower, iii-change, x-shifting-sands, xi-waking-up-is-hard-to-do, xiii-a-little-help-from-my-friends, xiv-ungud, xv-octopet-for-tenderfeet, xvi-comes-a-time, epilogue
   - see also: Danann

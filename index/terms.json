@@ -919,7 +919,9 @@
   "variants": [
    "TV",
    "monitor",
-   "monitors"
+   "monitors",
+   "screen",
+   "screens"
   ],
   "see": []
  },
@@ -1513,6 +1515,74 @@
    "knew",
    "known",
    "knows"
+  ],
+  "see": []
+ },
+ {
+  "term": "covenant",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "covenants"
+  ],
+  "see": []
+ },
+ {
+  "term": "Jews",
+  "kind": "people",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "Jew",
+   "Jewish",
+   "Hebrews",
+   "Hebrew"
+  ],
+  "see": []
+ },
+ {
+  "term": "tunnel",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "tunnels"
+  ],
+  "see": []
+ },
+ {
+  "term": "kiss",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "kissed",
+   "kisses",
+   "kissing"
+  ],
+  "see": []
+ },
+ {
+  "term": "cold",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "steal",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "stole",
+   "stolen",
+   "steals",
+   "stealing",
+   "thief",
+   "thieves"
   ],
   "see": []
  }

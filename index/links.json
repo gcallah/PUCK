@@ -14,6 +14,12 @@
  {
   "term": "Aimota",
   "word": "Aimota",
+  "from": "ch03-s2-p017-020",
+  "to": "pr-s2-p010-011"
+ },
+ {
+  "term": "Aimota",
+  "word": "Aimota",
   "from": "pr-s2-p002-006",
   "to": "ch01-s1-p001-001"
  },
@@ -28,6 +34,12 @@
   "word": "Albayon",
   "from": "ch02-s2-p016-020",
   "to": "ch02-s2-p070-070"
+ },
+ {
+  "term": "Albayon",
+  "word": "Albayon",
+  "from": "ch02-s2-p070-070",
+  "to": "ch02-s2-p016-020"
  },
  {
   "term": "Albayon",
@@ -85,6 +97,12 @@
  },
  {
   "term": "Albayon",
+  "word": "Albayon",
+  "from": "ch13-s4-p023-023",
+  "to": "ch13-s4-p001-001"
+ },
+ {
+  "term": "Albayon",
   "word": "Albayonian",
   "from": "ch13-s4-p037-038",
   "to": "ch02-s2-p016-020"
@@ -109,9 +127,27 @@
  },
  {
   "term": "alien",
+  "word": "alien",
+  "from": "ch06-s1-p004-005",
+  "to": "ch04-s3-p022-022"
+ },
+ {
+  "term": "alien",
   "word": "aliens",
   "from": "ch09-s1-p080-084",
   "to": "ch03-s3-p011-013"
+ },
+ {
+  "term": "alien",
+  "word": "alien",
+  "from": "ch15-s1-p041-045",
+  "to": "ch05-s1-p102-117"
+ },
+ {
+  "term": "alien",
+  "word": "Aliens",
+  "from": "ch17-s2-p014-017",
+  "to": "ch15-s1-p041-045"
  },
  {
   "term": "ancient",
@@ -124,6 +160,12 @@
   "word": "ancient",
   "from": "ch02-s4-p005-007",
   "to": "ch10-s7-p008-008"
+ },
+ {
+  "term": "ancient",
+  "word": "ancient",
+  "from": "ch03-s1-p002-002",
+  "to": "in-s1-p000-000"
  },
  {
   "term": "ancient",
@@ -204,6 +246,18 @@
   "to": "ch10-s7-p008-008"
  },
  {
+  "term": "ancient",
+  "word": "ancient",
+  "from": "in-s1-p002-002",
+  "to": "ch05-s1-p102-117"
+ },
+ {
+  "term": "Angra",
+  "word": "Angra",
+  "from": "ch03-s4-p025-027",
+  "to": "ch16-s2-p031-032"
+ },
+ {
   "term": "Angra",
   "word": "Angra",
   "from": "ch03-s4-p033-033",
@@ -226,6 +280,12 @@
   "word": "Ann",
   "from": "ch04-s1-p009-013",
   "to": "ch04-s3-p010-011"
+ },
+ {
+  "term": "Ann",
+  "word": "Ann",
+  "from": "ch04-s1-p062-062",
+  "to": "ch13-s5-p003-005"
  },
  {
   "term": "Ann",
@@ -362,6 +422,18 @@
  {
   "term": "Artios",
   "word": "Artios",
+  "from": "ch03-s10-p008-009",
+  "to": "ch03-s6-p001-001"
+ },
+ {
+  "term": "Artios",
+  "word": "Artios",
+  "from": "ch03-s5-p030-034",
+  "to": "ch13-s1-p000-001"
+ },
+ {
+  "term": "Artios",
+  "word": "Artios",
   "from": "ch03-s5-p039-039",
   "to": "ep-s1-p002-002"
  },
@@ -392,6 +464,18 @@
  {
   "term": "Artios",
   "word": "Artios",
+  "from": "ch10-s7-p007-007",
+  "to": "ch10-s4-p001-002"
+ },
+ {
+  "term": "Artios",
+  "word": "Artios",
+  "from": "ch10-s8-p000-000",
+  "to": "ch13-s1-p018-019"
+ },
+ {
+  "term": "Artios",
+  "word": "Artios",
   "from": "ch10-s8-p011-011",
   "to": "ch03-s10-p008-009"
  },
@@ -406,6 +490,12 @@
   "word": "Artios",
   "from": "ch13-s1-p004-004",
   "to": "ch10-s4-p001-002"
+ },
+ {
+  "term": "Artios",
+  "word": "Artios",
+  "from": "ch13-s2-p016-017",
+  "to": "ch10-s6-p001-001"
  },
  {
   "term": "Artios",
@@ -466,6 +556,12 @@
   "word": "Asuralf",
   "from": "ch10-s3-p000-000",
   "to": "ch01-s3-p005-005"
+ },
+ {
+  "term": "Asuralf",
+  "word": "Asuralf",
+  "from": "ch10-s7-p005-005",
+  "to": "ch13-s5-p036-037"
  },
  {
   "term": "Asuralf",
@@ -542,6 +638,12 @@
  {
   "term": "blood",
   "word": "blood",
+  "from": "ch01-s1-p001-001",
+  "to": "ch10-s7-p009-012"
+ },
+ {
+  "term": "blood",
+  "word": "blood",
   "from": "ch01-s1-p002-002",
   "to": "ch03-s6-p000-000"
  },
@@ -554,8 +656,20 @@
  {
   "term": "blood",
   "word": "blood",
+  "from": "ch03-s1-p002-002",
+  "to": "ch03-s10-p011-011"
+ },
+ {
+  "term": "blood",
+  "word": "blood",
   "from": "ch03-s1-p035-035",
   "to": "ch03-s4-p007-008"
+ },
+ {
+  "term": "blood",
+  "word": "blood",
+  "from": "ch03-s10-p011-011",
+  "to": "ch11-s3-p056-065"
  },
  {
   "term": "blood",
@@ -636,6 +750,18 @@
   "to": "ch16-s2-p033-033"
  },
  {
+  "term": "blood",
+  "word": "blood",
+  "from": "ch17-s1-p038-042",
+  "to": "ch16-s4-p015-016"
+ },
+ {
+  "term": "blood",
+  "word": "blood",
+  "from": "ch17-s2-p084-084",
+  "to": "ch16-s2-p033-033"
+ },
+ {
   "term": "blue",
   "word": "blue",
   "from": "ch03-s2-p031-033",
@@ -686,8 +812,20 @@
  {
   "term": "blue",
   "word": "blue",
+  "from": "ch12-s1-p001-001",
+  "to": "ch12-s1-p016-019"
+ },
+ {
+  "term": "blue",
+  "word": "blue",
   "from": "ch12-s1-p016-019",
   "to": "ep-s1-p014-014"
+ },
+ {
+  "term": "blue",
+  "word": "blue",
+  "from": "ch12-s1-p021-021",
+  "to": "ch14-s1-p014-014"
  },
  {
   "term": "blue",
@@ -740,6 +878,18 @@
  {
   "term": "blue",
   "word": "blue",
+  "from": "ch17-s2-p014-017",
+  "to": "ch08-s1-p004-007"
+ },
+ {
+  "term": "blue",
+  "word": "blue",
+  "from": "ch17-s2-p024-024",
+  "to": "ch16-s2-p031-032"
+ },
+ {
+  "term": "blue",
+  "word": "blue",
   "from": "ch17-s2-p048-048",
   "to": "ch17-s1-p025-026"
  },
@@ -770,8 +920,38 @@
  {
   "term": "body",
   "word": "body",
+  "from": "ch07-s1-p054-054",
+  "to": "ch09-s1-p046-046"
+ },
+ {
+  "term": "body",
+  "word": "body",
+  "from": "ch11-s1-p005-007",
+  "to": "ch07-s1-p054-054"
+ },
+ {
+  "term": "body",
+  "word": "body",
+  "from": "ch13-s5-p036-037",
+  "to": "ch04-s3-p023-024"
+ },
+ {
+  "term": "body",
+  "word": "body",
+  "from": "ch16-s1-p018-019",
+  "to": "ch11-s3-p042-044"
+ },
+ {
+  "term": "body",
+  "word": "body",
   "from": "ch17-s2-p022-023",
   "to": "ch16-s2-p033-033"
+ },
+ {
+  "term": "body",
+  "word": "body",
+  "from": "ch17-s2-p083-083",
+  "to": "ch16-s1-p004-006"
  },
  {
   "term": "body",
@@ -784,6 +964,12 @@
   "word": "book",
   "from": "ch02-s2-p061-063",
   "to": "ch14-s1-p024-025"
+ },
+ {
+  "term": "book",
+  "word": "book",
+  "from": "ch03-s2-p017-020",
+  "to": "ch03-s8-p029-036"
  },
  {
   "term": "book",
@@ -830,14 +1016,38 @@
  {
   "term": "book",
   "word": "book",
+  "from": "ch06-s1-p004-005",
+  "to": "ch11-s4-p018-018"
+ },
+ {
+  "term": "book",
+  "word": "book",
   "from": "ch06-s1-p010-010",
   "to": "ep-s1-p003-003"
+ },
+ {
+  "term": "book",
+  "word": "book",
+  "from": "ch07-s1-p040-041",
+  "to": "ch07-s1-p017-018"
  },
  {
   "term": "book",
   "word": "books",
   "from": "ch07-s2-p033-035",
   "to": "ch09-s1-p073-075"
+ },
+ {
+  "term": "book",
+  "word": "book",
+  "from": "ch09-s1-p071-071",
+  "to": "ch04-s2-p025-025"
+ },
+ {
+  "term": "book",
+  "word": "book",
+  "from": "ch10-s8-p000-000",
+  "to": "ch14-s1-p026-026"
  },
  {
   "term": "book",
@@ -890,6 +1100,12 @@
  {
   "term": "book",
   "word": "book",
+  "from": "ch13-s4-p034-035",
+  "to": "ch03-s8-p029-036"
+ },
+ {
+  "term": "book",
+  "word": "book",
   "from": "ch13-s4-p036-036",
   "to": "ch13-s5-p060-062"
  },
@@ -914,8 +1130,26 @@
  {
   "term": "book",
   "word": "book",
+  "from": "ch13-s5-p060-062",
+  "to": "ch11-s3-p069-071"
+ },
+ {
+  "term": "book",
+  "word": "book",
   "from": "ch14-s1-p024-025",
   "to": "ch04-s2-p026-027"
+ },
+ {
+  "term": "book",
+  "word": "book",
+  "from": "ch14-s1-p026-026",
+  "to": "ch04-s2-p026-027"
+ },
+ {
+  "term": "book",
+  "word": "book",
+  "from": "ch15-s1-p041-045",
+  "to": "ch16-s1-p065-066"
  },
  {
   "term": "book",
@@ -926,7 +1160,25 @@
  {
   "term": "book",
   "word": "book",
+  "from": "ch15-s2-p005-005",
+  "to": "ch17-s2-p103-105"
+ },
+ {
+  "term": "book",
+  "word": "book",
   "from": "ch16-s1-p011-013",
+  "to": "ch16-s1-p065-066"
+ },
+ {
+  "term": "book",
+  "word": "book",
+  "from": "ch16-s1-p017-017",
+  "to": "ch03-s8-p029-036"
+ },
+ {
+  "term": "book",
+  "word": "Book",
+  "from": "ch16-s1-p018-019",
   "to": "ch16-s1-p065-066"
  },
  {
@@ -940,6 +1192,12 @@
   "word": "Book",
   "from": "ch16-s1-p065-066",
   "to": "ch11-s1-p035-036"
+ },
+ {
+  "term": "book",
+  "word": "book",
+  "from": "ch16-s1-p068-070",
+  "to": "ch07-s1-p017-018"
  },
  {
   "term": "book",
@@ -968,8 +1226,20 @@
  {
   "term": "Book of Night",
   "word": "Book of Night",
+  "from": "ch02-s2-p056-060",
+  "to": "ch11-s1-p035-036"
+ },
+ {
+  "term": "Book of Night",
+  "word": "Book of Night",
   "from": "ch03-s4-p028-029",
   "to": "ch03-s8-p026-028"
+ },
+ {
+  "term": "Book of Night",
+  "word": "Book of Night",
+  "from": "ch03-s5-p030-034",
+  "to": "ch15-s1-p030-031"
  },
  {
   "term": "Book of Night",
@@ -1034,6 +1304,12 @@
  {
   "term": "Book of Night",
   "word": "Book of Night",
+  "from": "ch13-s5-p060-062",
+  "to": "ch13-s4-p030-033"
+ },
+ {
+  "term": "Book of Night",
+  "word": "Book of Night",
   "from": "ch14-s1-p027-029",
   "to": "ch10-s7-p013-014"
  },
@@ -1060,6 +1336,12 @@
   "word": "Book of Night",
   "from": "ch16-s1-p065-066",
   "to": "ch10-s5-p015-018"
+ },
+ {
+  "term": "brother",
+  "word": "brother",
+  "from": "ch05-s1-p006-010",
+  "to": "ch11-s1-p018-022"
  },
  {
   "term": "brother",
@@ -1110,6 +1392,12 @@
   "to": "ch05-s1-p032-036"
  },
  {
+  "term": "brother",
+  "word": "brother",
+  "from": "ch17-s2-p084-084",
+  "to": "ch05-s1-p057-061"
+ },
+ {
   "term": "canyon",
   "word": "canyon",
   "from": "ch13-s3-p003-003",
@@ -1126,6 +1414,18 @@
   "word": "caravan",
   "from": "ch02-s2-p016-020",
   "to": "ch02-s2-p022-023"
+ },
+ {
+  "term": "castle",
+  "word": "Castle",
+  "from": "ch03-s4-p015-017",
+  "to": "ch11-s3-p000-001"
+ },
+ {
+  "term": "castle",
+  "word": "Castle",
+  "from": "ch11-s4-p013-014",
+  "to": "ch11-s2-p003-004"
  },
  {
   "term": "church",
@@ -1267,6 +1567,12 @@
  },
  {
   "term": "cloud",
+  "word": "cloud",
+  "from": "ch05-s1-p006-010",
+  "to": "ch04-s2-p017-017"
+ },
+ {
+  "term": "cloud",
   "word": "snowfall",
   "from": "ch06-s1-p023-023",
   "to": "ch16-s3-p000-000"
@@ -1288,6 +1594,12 @@
   "word": "clouds",
   "from": "ch08-s1-p001-001",
   "to": "ch01-s1-p007-007"
+ },
+ {
+  "term": "cloud",
+  "word": "snowfall",
+  "from": "ch09-s1-p056-059",
+  "to": "ch10-s7-p013-014"
  },
  {
   "term": "cloud",
@@ -1490,6 +1802,12 @@
  {
   "term": "Costa",
   "word": "Costa",
+  "from": "ch02-s4-p001-001",
+  "to": "ch02-s4-p018-020"
+ },
+ {
+  "term": "Costa",
+  "word": "Costa",
   "from": "ch02-s4-p002-003",
   "to": "ch13-s2-p024-025"
  },
@@ -1574,6 +1892,12 @@
  {
   "term": "Costa",
   "word": "Costa",
+  "from": "ch13-s4-p045-045",
+  "to": "ch13-s4-p041-044"
+ },
+ {
+  "term": "Costa",
+  "word": "Costa",
   "from": "ch15-s1-p027-029",
   "to": "ch13-s4-p006-007"
  },
@@ -1582,6 +1906,12 @@
   "word": "Costa",
   "from": "ep-s1-p003-003",
   "to": "ch02-s2-p010-013"
+ },
+ {
+  "term": "Costa",
+  "word": "Costa",
+  "from": "ep-s1-p021-021",
+  "to": "ep-s1-p008-012"
  },
  {
   "term": "creation",
@@ -1609,9 +1939,21 @@
  },
  {
   "term": "creation",
+  "word": "creator",
+  "from": "ch06-s1-p018-020",
+  "to": "ch04-s3-p018-020"
+ },
+ {
+  "term": "creation",
   "word": "creation",
   "from": "ch07-s1-p019-021",
   "to": "ch01-s3-p002-002"
+ },
+ {
+  "term": "creation",
+  "word": "created",
+  "from": "ch07-s2-p053-053",
+  "to": "ch03-s4-p022-022"
  },
  {
   "term": "creation",
@@ -1664,8 +2006,20 @@
  {
   "term": "Danann",
   "word": "Danann",
+  "from": "ch11-s3-p039-039",
+  "to": "ch11-s3-p078-082"
+ },
+ {
+  "term": "Danann",
+  "word": "Danann",
   "from": "ch11-s3-p054-055",
   "to": "ch11-s3-p023-024"
+ },
+ {
+  "term": "Danann",
+  "word": "Danann",
+  "from": "ch13-s5-p045-045",
+  "to": "ch11-s3-p054-055"
  },
  {
   "term": "darkness",
@@ -1724,8 +2078,20 @@
  {
   "term": "darkness",
   "word": "dark",
+  "from": "ch10-s2-p006-007",
+  "to": "ch10-s6-p000-000"
+ },
+ {
+  "term": "darkness",
+  "word": "dark",
   "from": "ch10-s5-p020-020",
   "to": "ch18-s1-p004-006"
+ },
+ {
+  "term": "darkness",
+  "word": "dark",
+  "from": "ch10-s7-p007-007",
+  "to": "ch17-s2-p073-077"
  },
  {
   "term": "darkness",
@@ -1736,14 +2102,44 @@
  {
   "term": "darkness",
   "word": "dark",
+  "from": "ch10-s8-p029-029",
+  "to": "ch02-s4-p005-007"
+ },
+ {
+  "term": "darkness",
+  "word": "dark",
   "from": "ch11-s3-p051-051",
   "to": "ch16-s3-p036-036"
+ },
+ {
+  "term": "darkness",
+  "word": "darkness",
+  "from": "ch11-s4-p013-014",
+  "to": "ch16-s4-p000-001"
+ },
+ {
+  "term": "darkness",
+  "word": "dark",
+  "from": "ch12-s1-p001-001",
+  "to": "ch14-s1-p005-005"
  },
  {
   "term": "darkness",
   "word": "dark",
   "from": "ch13-s4-p004-005",
   "to": "ch01-s3-p003-003"
+ },
+ {
+  "term": "darkness",
+  "word": "dark",
+  "from": "ch13-s4-p045-045",
+  "to": "ch04-s2-p014-015"
+ },
+ {
+  "term": "darkness",
+  "word": "dark",
+  "from": "ch13-s5-p036-037",
+  "to": "ch13-s4-p004-005"
  },
  {
   "term": "darkness",
@@ -1804,6 +2200,12 @@
   "word": "dark",
   "from": "ch16-s4-p000-001",
   "to": "ch11-s2-p031-035"
+ },
+ {
+  "term": "darkness",
+  "word": "dark",
+  "from": "ch17-s2-p014-017",
+  "to": "ch14-s1-p014-014"
  },
  {
   "term": "darkness",
@@ -1886,6 +2288,12 @@
  {
   "term": "death",
   "word": "death",
+  "from": "ch01-s1-p001-001",
+  "to": "ch11-s4-p015-015"
+ },
+ {
+  "term": "death",
+  "word": "death",
   "from": "ch01-s3-p005-005",
   "to": "ch04-s5-p002-002"
  },
@@ -1906,6 +2314,12 @@
   "word": "died",
   "from": "ch03-s1-p003-004",
   "to": "ch04-s5-p002-002"
+ },
+ {
+  "term": "death",
+  "word": "dying",
+  "from": "ch03-s10-p008-009",
+  "to": "ch10-s2-p018-018"
  },
  {
   "term": "death",
@@ -2011,6 +2425,12 @@
  },
  {
   "term": "death",
+  "word": "dead",
+  "from": "ch09-s1-p056-059",
+  "to": "ep-s1-p002-002"
+ },
+ {
+  "term": "death",
   "word": "died",
   "from": "ch10-s1-p001-002",
   "to": "ch16-s3-p007-028"
@@ -2030,14 +2450,32 @@
  {
   "term": "death",
   "word": "dead",
+  "from": "ch10-s2-p006-007",
+  "to": "ch03-s1-p003-004"
+ },
+ {
+  "term": "death",
+  "word": "dead",
   "from": "ch13-s5-p015-016",
   "to": "ch13-s5-p060-062"
+ },
+ {
+  "term": "death",
+  "word": "died",
+  "from": "ch13-s5-p031-031",
+  "to": "ch16-s2-p031-032"
  },
  {
   "term": "death",
   "word": "Dead",
   "from": "ch13-s5-p055-059",
   "to": "ch17-s1-p034-034"
+ },
+ {
+  "term": "death",
+  "word": "dead",
+  "from": "ch13-s5-p060-062",
+  "to": "ch15-s1-p032-033"
  },
  {
   "term": "death",
@@ -2050,6 +2488,12 @@
   "word": "dead",
   "from": "ch16-s2-p015-015",
   "to": "ch16-s2-p033-033"
+ },
+ {
+  "term": "death",
+  "word": "dead",
+  "from": "ch16-s2-p017-017",
+  "to": "ch06-s2-p010-012"
  },
  {
   "term": "death",
@@ -2072,6 +2516,12 @@
  {
   "term": "Death Star",
   "word": "Death Star",
+  "from": "ch09-s1-p011-011",
+  "to": "ch09-s1-p040-041"
+ },
+ {
+  "term": "Death Star",
+  "word": "Death Star",
   "from": "ch09-s1-p012-013",
   "to": "ch09-s1-p047-047"
  },
@@ -2090,6 +2540,12 @@
  {
   "term": "Death Star",
   "word": "Death Star",
+  "from": "ch09-s1-p044-045",
+  "to": "ch09-s1-p007-010"
+ },
+ {
+  "term": "Death Star",
+  "word": "Death Star",
   "from": "ch09-s1-p047-047",
   "to": "ch09-s1-p021-039"
  },
@@ -2098,6 +2554,18 @@
   "word": "divorce",
   "from": "ch04-s5-p026-026",
   "to": "ch17-s1-p049-052"
+ },
+ {
+  "term": "divorce",
+  "word": "divorced",
+  "from": "ch17-s2-p030-034",
+  "to": "ch04-s5-p026-026"
+ },
+ {
+  "term": "Doc Block",
+  "word": "Doc",
+  "from": "ch04-s1-p005-008",
+  "to": "ch04-s1-p045-047"
  },
  {
   "term": "Doc Block",
@@ -2138,6 +2606,18 @@
  {
   "term": "Doc Block",
   "word": "Doc",
+  "from": "ch05-s1-p063-066",
+  "to": "ch05-s4-p039-039"
+ },
+ {
+  "term": "Doc Block",
+  "word": "Doc",
+  "from": "ch05-s1-p078-078",
+  "to": "ch04-s1-p035-039"
+ },
+ {
+  "term": "Doc Block",
+  "word": "Doc",
   "from": "ch05-s1-p101-101",
   "to": "ch05-s1-p026-030"
  },
@@ -2152,6 +2632,12 @@
   "word": "Doc",
   "from": "ch05-s4-p019-019",
   "to": "ch05-s1-p078-078"
+ },
+ {
+  "term": "Doc Block",
+  "word": "Doc",
+  "from": "ch06-s1-p018-020",
+  "to": "ch06-s1-p011-014"
  },
  {
   "term": "Doc Block",
@@ -2248,6 +2734,12 @@
   "word": "hot dog",
   "from": "ch09-s1-p002-003",
   "to": "ch08-s1-p008-008"
+ },
+ {
+  "term": "dog",
+  "word": "dog",
+  "from": "ch09-s1-p056-059",
+  "to": "ch17-s2-p048-048"
  },
  {
   "term": "dog",
@@ -2390,6 +2882,12 @@
  {
   "term": "dream",
   "word": "dream",
+  "from": "ch12-s1-p001-001",
+  "to": "ch12-s1-p000-000"
+ },
+ {
+  "term": "dream",
+  "word": "dream",
   "from": "ch12-s1-p039-039",
   "to": "ch12-s1-p001-001"
  },
@@ -2494,6 +2992,12 @@
   "word": "Dreamt",
   "from": "ch17-s1-p053-057",
   "to": "ch16-s3-p036-036"
+ },
+ {
+  "term": "dream",
+  "word": "dreams",
+  "from": "ch17-s2-p084-084",
+  "to": "ch17-s1-p004-004"
  },
  {
   "term": "dream",
@@ -2690,8 +3194,20 @@
  {
   "term": "Duke",
   "word": "Duke",
+  "from": "ch11-s1-p009-010",
+  "to": "ch11-s2-p012-016"
+ },
+ {
+  "term": "Duke",
+  "word": "Duke",
   "from": "ch11-s1-p015-015",
   "to": "ch11-s1-p032-033"
+ },
+ {
+  "term": "Duke",
+  "word": "Duke",
+  "from": "in-s1-p001-001",
+  "to": "ch11-s1-p008-008"
  },
  {
   "term": "Ea",
@@ -2750,6 +3266,12 @@
  {
   "term": "Ea",
   "word": "Ea",
+  "from": "ch13-s5-p045-045",
+  "to": "ch16-s3-p001-002"
+ },
+ {
+  "term": "Ea",
+  "word": "Ea",
   "from": "ch14-s1-p001-001",
   "to": "ch16-s3-p007-028"
  },
@@ -2792,8 +3314,26 @@
  {
   "term": "Esiro",
   "word": "Esiro",
+  "from": "ch11-s2-p055-055",
+  "to": "ch11-s4-p018-018"
+ },
+ {
+  "term": "Esiro",
+  "word": "Esiro",
+  "from": "ch11-s4-p013-014",
+  "to": "ch11-s4-p010-011"
+ },
+ {
+  "term": "Esiro",
+  "word": "Esiro",
   "from": "ch12-s1-p016-019",
   "to": "ch11-s3-p039-039"
+ },
+ {
+  "term": "Esiro",
+  "word": "Esiro",
+  "from": "ch12-s1-p037-038",
+  "to": "ch11-s1-p035-036"
  },
  {
   "term": "Esiro",
@@ -2942,6 +3482,12 @@
  {
   "term": "eternity",
   "word": "forever",
+  "from": "ch16-s2-p023-023",
+  "to": "ch07-s1-p019-021"
+ },
+ {
+  "term": "eternity",
+  "word": "forever",
   "from": "ch16-s2-p033-033",
   "to": "ch08-s2-p012-012"
  },
@@ -3032,6 +3578,12 @@
  {
   "term": "eye",
   "word": "eyes",
+  "from": "ch03-s10-p008-009",
+  "to": "ch03-s10-p005-007"
+ },
+ {
+  "term": "eye",
+  "word": "eyes",
   "from": "ch03-s2-p009-013",
   "to": "ch03-s4-p002-006"
  },
@@ -3040,6 +3592,12 @@
   "word": "eyes",
   "from": "ch03-s4-p002-006",
   "to": "ch10-s1-p003-004"
+ },
+ {
+  "term": "eye",
+  "word": "eyes",
+  "from": "ch03-s4-p015-017",
+  "to": "ch05-s1-p081-085"
  },
  {
   "term": "eye",
@@ -3212,6 +3770,12 @@
  {
   "term": "eye",
   "word": "eyes",
+  "from": "ch11-s1-p009-010",
+  "to": "ch16-s2-p008-010"
+ },
+ {
+  "term": "eye",
+  "word": "eyes",
   "from": "ch11-s3-p084-084",
   "to": "ch11-s1-p009-010"
  },
@@ -3280,6 +3844,12 @@
   "word": "eyes",
   "from": "ch13-s5-p007-010",
   "to": "ch16-s1-p039-039"
+ },
+ {
+  "term": "eye",
+  "word": "eyes",
+  "from": "ch14-s1-p026-026",
+  "to": "pr-s1-p019-023"
  },
  {
   "term": "eye",
@@ -3392,6 +3962,12 @@
  {
   "term": "eye",
   "word": "eyes",
+  "from": "ch17-s2-p083-083",
+  "to": "ch13-s5-p051-052"
+ },
+ {
+  "term": "eye",
+  "word": "eyes",
   "from": "ch17-s2-p102-102",
   "to": "ch03-s9-p023-027"
  },
@@ -3426,6 +4002,36 @@
   "to": "ch02-s4-p013-013"
  },
  {
+  "term": "fall",
+  "word": "falling",
+  "from": "ch09-s1-p056-059",
+  "to": "ch04-s3-p000-001"
+ },
+ {
+  "term": "fall",
+  "word": "fell",
+  "from": "ch10-s8-p029-029",
+  "to": "ch10-s3-p000-000"
+ },
+ {
+  "term": "fall",
+  "word": "fall",
+  "from": "ch11-s1-p005-007",
+  "to": "ch06-s1-p023-023"
+ },
+ {
+  "term": "fall",
+  "word": "fell",
+  "from": "ch11-s1-p011-014",
+  "to": "ch01-s1-p007-007"
+ },
+ {
+  "term": "fall",
+  "word": "fell",
+  "from": "ch11-s3-p023-024",
+  "to": "ch16-s2-p033-033"
+ },
+ {
   "term": "fargin",
   "word": "fargin",
   "from": "pr-s1-p007-008",
@@ -3436,6 +4042,24 @@
   "word": "farg",
   "from": "pr-s1-p019-023",
   "to": "pr-s1-p007-008"
+ },
+ {
+  "term": "father",
+  "word": "father",
+  "from": "ch01-s1-p008-009",
+  "to": "ch04-s4-p003-003"
+ },
+ {
+  "term": "father",
+  "word": "father",
+  "from": "ch03-s1-p002-002",
+  "to": "ch04-s3-p003-007"
+ },
+ {
+  "term": "father",
+  "word": "father",
+  "from": "ch03-s10-p011-011",
+  "to": "ch04-s3-p002-002"
  },
  {
   "term": "father",
@@ -3512,6 +4136,12 @@
  {
   "term": "father",
   "word": "father",
+  "from": "ch11-s1-p011-014",
+  "to": "ch11-s3-p056-065"
+ },
+ {
+  "term": "father",
+  "word": "father",
   "from": "ch11-s2-p025-029",
   "to": "ch04-s3-p000-001"
  },
@@ -3541,6 +4171,12 @@
  },
  {
   "term": "father",
+  "word": "Father",
+  "from": "ch17-s2-p101-101",
+  "to": "ch17-s2-p052-052"
+ },
+ {
+  "term": "father",
   "word": "father",
   "from": "ch18-s1-p004-006",
   "to": "ch17-s1-p070-072"
@@ -3550,6 +4186,12 @@
   "word": "father",
   "from": "ep-s1-p015-019",
   "to": "ch17-s1-p070-072"
+ },
+ {
+  "term": "father",
+  "word": "father",
+  "from": "ep-s1-p022-022",
+  "to": "ep-s1-p015-019"
  },
  {
   "term": "fire",
@@ -3632,6 +4274,12 @@
  {
   "term": "fire",
   "word": "fire",
+  "from": "ch09-s1-p044-045",
+  "to": "ch17-s2-p046-046"
+ },
+ {
+  "term": "fire",
+  "word": "fire",
   "from": "ch10-s4-p001-002",
   "to": "ch03-s3-p002-006"
  },
@@ -3658,6 +4306,12 @@
   "word": "fire",
   "from": "ch10-s7-p004-004",
   "to": "ch18-s1-p001-001"
+ },
+ {
+  "term": "fire",
+  "word": "fires",
+  "from": "ch10-s8-p024-024",
+  "to": "ch02-s2-p014-014"
  },
  {
   "term": "fire",
@@ -3848,6 +4502,12 @@
  {
   "term": "flower",
   "word": "flowers",
+  "from": "ch15-s2-p001-001",
+  "to": "ch08-s1-p001-001"
+ },
+ {
+  "term": "flower",
+  "word": "flowers",
   "from": "ch16-s2-p015-015",
   "to": "ch17-s2-p039-043"
  },
@@ -3901,6 +4561,12 @@
  },
  {
   "term": "food",
+  "word": "food",
+  "from": "ch01-s1-p008-009",
+  "to": "ch11-s2-p018-022"
+ },
+ {
+  "term": "food",
   "word": "hungry",
   "from": "ch01-s1-p014-014",
   "to": "ch01-s1-p006-006"
@@ -3940,6 +4606,12 @@
   "word": "food",
   "from": "ch02-s1-p008-009",
   "to": "ch02-s1-p004-004"
+ },
+ {
+  "term": "food",
+  "word": "food",
+  "from": "ch03-s1-p010-014",
+  "to": "ch18-s1-p007-007"
  },
  {
   "term": "food",
@@ -4004,6 +4676,12 @@
  {
   "term": "food",
   "word": "eat",
+  "from": "ch09-s1-p020-020",
+  "to": "ch09-s1-p092-094"
+ },
+ {
+  "term": "food",
+  "word": "eat",
   "from": "ch09-s1-p040-041",
   "to": "ch04-s2-p030-044"
  },
@@ -4024,6 +4702,12 @@
   "word": "belly",
   "from": "ch10-s8-p010-010",
   "to": "ch02-s1-p005-006"
+ },
+ {
+  "term": "food",
+  "word": "belly",
+  "from": "ch10-s8-p029-029",
+  "to": "ch10-s1-p001-002"
  },
  {
   "term": "food",
@@ -4184,6 +4868,12 @@
  {
   "term": "forest",
   "word": "woods",
+  "from": "ch03-s8-p016-019",
+  "to": "ch03-s8-p020-024"
+ },
+ {
+  "term": "forest",
+  "word": "woods",
   "from": "ch03-s8-p020-024",
   "to": "ch10-s9-p006-010"
  },
@@ -4240,6 +4930,12 @@
   "word": "woods",
   "from": "ch13-s1-p004-004",
   "to": "ch16-s3-p007-028"
+ },
+ {
+  "term": "forest",
+  "word": "woods",
+  "from": "ch13-s5-p031-031",
+  "to": "ch13-s1-p004-004"
  },
  {
   "term": "forest",
@@ -4321,9 +5017,63 @@
  },
  {
   "term": "forest",
+  "word": "trees",
+  "from": "ch17-s2-p024-024",
+  "to": "ch17-s1-p025-026"
+ },
+ {
+  "term": "forest",
   "word": "woods",
   "from": "ep-s1-p004-007",
   "to": "ep-s1-p014-014"
+ },
+ {
+  "term": "forest",
+  "word": "trees",
+  "from": "in-s1-p002-002",
+  "to": "ep-s1-p026-029"
+ },
+ {
+  "term": "forest",
+  "word": "forest",
+  "from": "in-s2-p001-001",
+  "to": "in-s1-p000-000"
+ },
+ {
+  "term": "friend",
+  "word": "friends",
+  "from": "ch01-s1-p008-009",
+  "to": "ch01-s1-p010-013"
+ },
+ {
+  "term": "friend",
+  "word": "friends",
+  "from": "ch03-s10-p008-009",
+  "to": "ch02-s4-p018-020"
+ },
+ {
+  "term": "friend",
+  "word": "friend",
+  "from": "ch04-s1-p005-008",
+  "to": "ch01-s1-p008-009"
+ },
+ {
+  "term": "friend",
+  "word": "friend",
+  "from": "ch06-s2-p004-008",
+  "to": "ch06-s2-p013-017"
+ },
+ {
+  "term": "friend",
+  "word": "friend",
+  "from": "ch10-s7-p007-007",
+  "to": "ch01-s3-p002-002"
+ },
+ {
+  "term": "friend",
+  "word": "friend",
+  "from": "ch10-s8-p000-000",
+  "to": "ch03-s6-p002-002"
  },
  {
   "term": "friend",
@@ -4336,6 +5086,18 @@
   "word": "friend",
   "from": "ch13-s2-p023-023",
   "to": "ch06-s2-p004-008"
+ },
+ {
+  "term": "friend",
+  "word": "friends",
+  "from": "ch13-s4-p034-035",
+  "to": "ch03-s2-p002-004"
+ },
+ {
+  "term": "friend",
+  "word": "friends",
+  "from": "ch13-s5-p045-045",
+  "to": "ch08-s2-p016-020"
  },
  {
   "term": "gate",
@@ -4354,6 +5116,12 @@
   "word": "ghost",
   "from": "ch05-s4-p023-023",
   "to": "ch16-s3-p007-028"
+ },
+ {
+  "term": "ghost",
+  "word": "ghostly",
+  "from": "ch11-s3-p023-024",
+  "to": "https://gcallah.github.io/ModelWarsPublic/chapters/03-experience-and-its-modes.html#:~:text=that%20effect%3F%20once%20again%2C%20I%20detect%20ghostly"
  },
  {
   "term": "ghost",
@@ -4452,6 +5220,18 @@
   "to": "ch15-s1-p039-040"
  },
  {
+  "term": "giant",
+  "word": "giant",
+  "from": "ch17-s2-p024-024",
+  "to": "ch17-s2-p084-084"
+ },
+ {
+  "term": "giant",
+  "word": "giant",
+  "from": "ch17-s2-p084-084",
+  "to": "ch17-s2-p024-024"
+ },
+ {
   "term": "god",
   "word": "gods",
   "from": "ch01-s1-p002-002",
@@ -4462,6 +5242,12 @@
   "word": "goddess",
   "from": "ch02-s2-p071-071",
   "to": "ch04-s2-p002-002"
+ },
+ {
+  "term": "god",
+  "word": "god",
+  "from": "ch03-s1-p002-002",
+  "to": "ch08-s1-p004-007"
  },
  {
   "term": "god",
@@ -4513,6 +5299,12 @@
  },
  {
   "term": "god",
+  "word": "God",
+  "from": "ch05-s4-p029-029",
+  "to": "https://gcallah.github.io/ModelWarsPublic/chapters/01-the-tower-of-babel.html#:~:text=we%20had%20tried%20to%20build%20machine%20gods%2C"
+ },
+ {
+  "term": "god",
   "word": "god",
   "from": "ch05-s4-p041-041",
   "to": "ch07-s1-p019-021"
@@ -4555,6 +5347,12 @@
  },
  {
   "term": "god",
+  "word": "God",
+  "from": "ch07-s2-p054-054",
+  "to": "ch18-s1-p007-007"
+ },
+ {
+  "term": "god",
   "word": "goddess",
   "from": "ch08-s1-p001-001",
   "to": "ch07-s2-p054-054"
@@ -4582,6 +5380,12 @@
   "word": "gods",
   "from": "ch10-s2-p005-005",
   "to": "ch05-s2-p026-027"
+ },
+ {
+  "term": "god",
+  "word": "gods",
+  "from": "ch10-s2-p006-007",
+  "to": "ch11-s1-p035-036"
  },
  {
   "term": "god",
@@ -4639,6 +5443,12 @@
  },
  {
   "term": "god",
+  "word": "gods",
+  "from": "ch16-s1-p010-010",
+  "to": "ch05-s4-p001-003"
+ },
+ {
+  "term": "god",
   "word": "god",
   "from": "ch16-s2-p013-013",
   "to": "pr-s1-p030-031"
@@ -4666,6 +5476,12 @@
   "word": "goddess",
   "from": "ch18-s1-p007-007",
   "to": "ch07-s1-p016-016"
+ },
+ {
+  "term": "god",
+  "word": "God",
+  "from": "pr-s1-p030-031",
+  "to": "ch01-s1-p002-002"
  },
  {
   "term": "gold",
@@ -4759,6 +5575,24 @@
  },
  {
   "term": "gold",
+  "word": "gold",
+  "from": "ch10-s9-p005-005",
+  "to": "ep-s1-p014-014"
+ },
+ {
+  "term": "gold",
+  "word": "gold",
+  "from": "ch11-s3-p023-024",
+  "to": "ch12-s1-p021-021"
+ },
+ {
+  "term": "gold",
+  "word": "gold",
+  "from": "ch12-s1-p021-021",
+  "to": "ch04-s1-p043-043"
+ },
+ {
+  "term": "gold",
   "word": "golden",
   "from": "ch13-s1-p000-001",
   "to": "ch13-s1-p004-004"
@@ -4813,6 +5647,12 @@
  },
  {
   "term": "gold",
+  "word": "golden",
+  "from": "ch17-s2-p090-092",
+  "to": "ch13-s1-p007-008"
+ },
+ {
+  "term": "gold",
   "word": "gold",
   "from": "ep-s1-p008-012",
   "to": "ch13-s1-p007-008"
@@ -4856,6 +5696,12 @@
  {
   "term": "green",
   "word": "green",
+  "from": "ch03-s4-p015-017",
+  "to": "ch11-s1-p005-007"
+ },
+ {
+  "term": "green",
+  "word": "green",
   "from": "ch04-s2-p017-017",
   "to": "ch04-s5-p003-005"
  },
@@ -4876,6 +5722,18 @@
   "word": "green",
   "from": "ch07-s1-p042-042",
   "to": "ch11-s3-p084-084"
+ },
+ {
+  "term": "green",
+  "word": "green",
+  "from": "ch10-s9-p005-005",
+  "to": "ch11-s2-p025-029"
+ },
+ {
+  "term": "green",
+  "word": "green",
+  "from": "ch11-s1-p005-007",
+  "to": "ch13-s2-p002-003"
  },
  {
   "term": "green",
@@ -4958,8 +5816,20 @@
  {
   "term": "Guanhumara",
   "word": "Guanhumara",
+  "from": "ch03-s8-p016-019",
+  "to": "ch03-s5-p030-034"
+ },
+ {
+  "term": "Guanhumara",
+  "word": "Guanhumara",
   "from": "ch03-s8-p029-036",
   "to": "ch03-s5-p019-023"
+ },
+ {
+  "term": "Guanhumara",
+  "word": "Guanhumara",
+  "from": "ch03-s8-p037-038",
+  "to": "ch10-s8-p000-000"
  },
  {
   "term": "Guanhumara",
@@ -5000,6 +5870,12 @@
  {
   "term": "Guanhumara",
   "word": "Guanhumara",
+  "from": "ch10-s7-p007-007",
+  "to": "ch03-s8-p016-019"
+ },
+ {
+  "term": "Guanhumara",
+  "word": "Guanhumara",
   "from": "ch10-s8-p010-010",
   "to": "ch03-s9-p011-015"
  },
@@ -5014,6 +5890,12 @@
   "word": "Guanhumara",
   "from": "ch10-s8-p013-015",
   "to": "ch10-s7-p007-007"
+ },
+ {
+  "term": "Guanhumara",
+  "word": "Guanhumara",
+  "from": "ch10-s8-p024-024",
+  "to": "ch10-s8-p011-011"
  },
  {
   "term": "Guanhumara",
@@ -5138,6 +6020,12 @@
  {
   "term": "Hartomes",
   "word": "Hartomes",
+  "from": "ch03-s3-p015-015",
+  "to": "ch03-s5-p011-012"
+ },
+ {
+  "term": "Hartomes",
+  "word": "Hartomes",
   "from": "ch03-s5-p007-007",
   "to": "ch03-s6-p001-001"
  },
@@ -5162,6 +6050,12 @@
  {
   "term": "Hartomes",
   "word": "Hartomes",
+  "from": "ch03-s8-p037-038",
+  "to": "ch15-s1-p034-038"
+ },
+ {
+  "term": "Hartomes",
+  "word": "Hartomes",
   "from": "ch03-s9-p017-018",
   "to": "ch01-s1-p010-013"
  },
@@ -5182,6 +6076,12 @@
   "word": "Hartomes",
   "from": "ch10-s6-p005-005",
   "to": "ch13-s4-p019-022"
+ },
+ {
+  "term": "Hartomes",
+  "word": "Hartomes",
+  "from": "ch10-s7-p007-007",
+  "to": "ch01-s1-p001-001"
  },
  {
   "term": "Hartomes",
@@ -5407,6 +6307,18 @@
  },
  {
   "term": "hospital",
+  "word": "Hospital",
+  "from": "ch17-s2-p024-024",
+  "to": "ch18-s1-p004-006"
+ },
+ {
+  "term": "hospital",
+  "word": "hospital",
+  "from": "ch17-s2-p030-034",
+  "to": "ch17-s1-p059-063"
+ },
+ {
+  "term": "hospital",
   "word": "hospital",
   "from": "ch18-s1-p004-006",
   "to": "ch17-s1-p025-026"
@@ -5479,9 +6391,21 @@
  },
  {
   "term": "Jah",
+  "word": "Jah",
+  "from": "ch17-s2-p090-092",
+  "to": "ch17-s2-p102-102"
+ },
+ {
+  "term": "Jah",
   "word": "Jah-agent",
   "from": "ch17-s2-p093-093",
   "to": "ch17-s2-p102-102"
+ },
+ {
+  "term": "Jews",
+  "word": "Hebrews",
+  "from": "ch05-s4-p029-029",
+  "to": "ch05-s4-p025-025"
  },
  {
   "term": "Kernan",
@@ -5508,10 +6432,82 @@
   "to": "ch05-s4-p000-000"
  },
  {
+  "term": "kiss",
+  "word": "kissed",
+  "from": "ch12-s1-p037-038",
+  "to": "ch12-s1-p046-048"
+ },
+ {
+  "term": "knowledge",
+  "word": "known",
+  "from": "ch02-s2-p070-070",
+  "to": "ch07-s1-p042-042"
+ },
+ {
+  "term": "knowledge",
+  "word": "knew",
+  "from": "ch02-s4-p001-001",
+  "to": "ch03-s4-p010-014"
+ },
+ {
+  "term": "knowledge",
+  "word": "known",
+  "from": "ch03-s2-p017-020",
+  "to": "ch03-s8-p003-007"
+ },
+ {
+  "term": "knowledge",
+  "word": "know",
+  "from": "ch03-s4-p010-014",
+  "to": "ch02-s1-p005-006"
+ },
+ {
+  "term": "knowledge",
+  "word": "know",
+  "from": "ch03-s7-p018-020",
+  "to": "pr-s2-p002-006"
+ },
+ {
+  "term": "knowledge",
+  "word": "know",
+  "from": "ch04-s1-p005-008",
+  "to": "ch05-s4-p039-039"
+ },
+ {
+  "term": "knowledge",
+  "word": "knew",
+  "from": "ch05-s1-p006-010",
+  "to": "ch05-s2-p026-027"
+ },
+ {
+  "term": "knowledge",
+  "word": "knew",
+  "from": "ch07-s2-p054-054",
+  "to": "ch14-s1-p011-012"
+ },
+ {
   "term": "knowledge",
   "word": "know",
   "from": "ch11-s1-p016-017",
   "to": "ch11-s3-p039-039"
+ },
+ {
+  "term": "knowledge",
+  "word": "knew",
+  "from": "ch11-s3-p039-039",
+  "to": "ch16-s1-p036-038"
+ },
+ {
+  "term": "knowledge",
+  "word": "know",
+  "from": "ch12-s1-p049-050",
+  "to": "ch11-s3-p039-039"
+ },
+ {
+  "term": "knowledge",
+  "word": "know",
+  "from": "ch13-s2-p016-017",
+  "to": "ch07-s1-p037-039"
  },
  {
   "term": "knowledge",
@@ -5520,10 +6516,46 @@
   "to": "ch13-s2-p016-017"
  },
  {
+  "term": "knowledge",
+  "word": "know",
+  "from": "ch13-s5-p031-031",
+  "to": "ch13-s5-p053-054"
+ },
+ {
+  "term": "knowledge",
+  "word": "knew",
+  "from": "ch13-s5-p045-045",
+  "to": "pr-s2-p002-006"
+ },
+ {
+  "term": "knowledge",
+  "word": "knew",
+  "from": "ch14-s1-p002-002",
+  "to": "ch17-s1-p000-002"
+ },
+ {
+  "term": "knowledge",
+  "word": "know",
+  "from": "ch16-s3-p004-004",
+  "to": "ep-s2-p002-003"
+ },
+ {
   "term": "Leth Forest",
   "word": "Leth Forest",
   "from": "ch11-s1-p032-033",
   "to": "in-s1-p001-001"
+ },
+ {
+  "term": "Leth Forest",
+  "word": "Leth Forest",
+  "from": "ch16-s1-p018-019",
+  "to": "in-s1-p001-001"
+ },
+ {
+  "term": "Leth Forest",
+  "word": "Leth Forest",
+  "from": "in-s1-p001-001",
+  "to": "ch16-s1-p018-019"
  },
  {
   "term": "light",
@@ -5608,6 +6640,12 @@
   "word": "light",
   "from": "ch05-s3-p016-016",
   "to": "ep-s1-p000-001"
+ },
+ {
+  "term": "light",
+  "word": "light",
+  "from": "ch07-s1-p040-041",
+  "to": "ch07-s2-p031-032"
  },
  {
   "term": "light",
@@ -5736,6 +6774,48 @@
   "to": "ch04-s2-p030-044"
  },
  {
+  "term": "love",
+  "word": "lover",
+  "from": "ch01-s1-p008-009",
+  "to": "ch10-s8-p000-000"
+ },
+ {
+  "term": "love",
+  "word": "loving",
+  "from": "ch03-s4-p025-027",
+  "to": "ch03-s9-p028-028"
+ },
+ {
+  "term": "love",
+  "word": "love",
+  "from": "ch09-s1-p056-059",
+  "to": "ch18-s1-p004-006"
+ },
+ {
+  "term": "love",
+  "word": "love",
+  "from": "ch10-s7-p007-007",
+  "to": "ch10-s8-p000-000"
+ },
+ {
+  "term": "love",
+  "word": "lover",
+  "from": "ch10-s8-p000-000",
+  "to": "ch04-s2-p018-019"
+ },
+ {
+  "term": "love",
+  "word": "loved",
+  "from": "ch16-s2-p017-017",
+  "to": "ch16-s2-p013-013"
+ },
+ {
+  "term": "love",
+  "word": "love",
+  "from": "ch16-s2-p023-023",
+  "to": "ch16-s3-p042-042"
+ },
+ {
   "term": "mask",
   "word": "masks",
   "from": "ch04-s2-p030-044",
@@ -5762,6 +6842,12 @@
  {
   "term": "Melchisedec",
   "word": "Melchisedec",
+  "from": "ch17-s2-p101-101",
+  "to": "ch17-s2-p099-100"
+ },
+ {
+  "term": "Melchisedec",
+  "word": "Melchisedec",
   "from": "ch17-s2-p102-102",
   "to": "ch17-s2-p093-093"
  },
@@ -5770,6 +6856,42 @@
   "word": "Melchisedec",
   "from": "ch17-s2-p106-109",
   "to": "ch17-s2-p101-101"
+ },
+ {
+  "term": "memory",
+  "word": "remember",
+  "from": "ch03-s7-p018-020",
+  "to": "ch03-s4-p007-008"
+ },
+ {
+  "term": "memory",
+  "word": "Remember",
+  "from": "ch09-s1-p071-071",
+  "to": "ch09-s1-p007-010"
+ },
+ {
+  "term": "memory",
+  "word": "Remember",
+  "from": "ch10-s2-p015-016",
+  "to": "ch10-s8-p013-015"
+ },
+ {
+  "term": "memory",
+  "word": "remembered",
+  "from": "ch11-s1-p005-007",
+  "to": "ch02-s4-p005-007"
+ },
+ {
+  "term": "memory",
+  "word": "remembered",
+  "from": "ch11-s3-p039-039",
+  "to": "ch11-s2-p009-011"
+ },
+ {
+  "term": "memory",
+  "word": "memories",
+  "from": "ch13-s5-p036-037",
+  "to": "ch15-s1-p049-049"
  },
  {
   "term": "memory",
@@ -5923,6 +7045,12 @@
  },
  {
   "term": "mind",
+  "word": "mind",
+  "from": "ch06-s2-p004-008",
+  "to": "ch11-s3-p039-039"
+ },
+ {
+  "term": "mind",
   "word": "minds",
   "from": "ch08-s2-p012-012",
   "to": "ch03-s5-p007-007"
@@ -5954,6 +7082,12 @@
  {
   "term": "mind",
   "word": "mind",
+  "from": "ch10-s2-p006-007",
+  "to": "ch03-s2-p031-033"
+ },
+ {
+  "term": "mind",
+  "word": "mind",
   "from": "ch10-s7-p006-006",
   "to": "ch10-s8-p024-024"
  },
@@ -5962,6 +7096,18 @@
   "word": "mind",
   "from": "ch10-s8-p013-015",
   "to": "ch10-s9-p006-010"
+ },
+ {
+  "term": "mind",
+  "word": "mind",
+  "from": "ch10-s8-p024-024",
+  "to": "ch13-s3-p001-002"
+ },
+ {
+  "term": "mind",
+  "word": "mind",
+  "from": "ch11-s3-p039-039",
+  "to": "ch13-s1-p014-017"
  },
  {
   "term": "mind",
@@ -5990,6 +7136,12 @@
  {
   "term": "mind",
   "word": "mind",
+  "from": "ch13-s5-p036-037",
+  "to": "ch02-s4-p005-007"
+ },
+ {
+  "term": "mind",
+  "word": "mind",
   "from": "ch15-s1-p019-019",
   "to": "ch15-s2-p006-006"
  },
@@ -6014,8 +7166,20 @@
  {
   "term": "mind",
   "word": "mind",
+  "from": "ch16-s1-p010-010",
+  "to": "ch10-s1-p000-000"
+ },
+ {
+  "term": "mind",
+  "word": "mind",
   "from": "ch16-s1-p011-013",
   "to": "ch16-s2-p015-015"
+ },
+ {
+  "term": "mind",
+  "word": "mind",
+  "from": "ch16-s1-p068-070",
+  "to": "ch16-s3-p007-028"
  },
  {
   "term": "mind",
@@ -6106,6 +7270,12 @@
   "word": "reflections",
   "from": "ch13-s5-p039-041",
   "to": "ch17-s2-p004-006"
+ },
+ {
+  "term": "mirror",
+  "word": "reflected",
+  "from": "ch15-s2-p005-005",
+  "to": "ch07-s1-p000-000"
  },
  {
   "term": "mirror",
@@ -6308,8 +7478,26 @@
  {
   "term": "moon",
   "word": "moon",
+  "from": "in-s1-p001-001",
+  "to": "ch02-s2-p071-071"
+ },
+ {
+  "term": "moon",
+  "word": "moon",
+  "from": "in-s1-p002-002",
+  "to": "ch14-s1-p027-029"
+ },
+ {
+  "term": "moon",
+  "word": "moon",
   "from": "in-s2-p000-000",
   "to": "ch02-s2-p071-071"
+ },
+ {
+  "term": "moon",
+  "word": "moonlight",
+  "from": "in-s2-p001-001",
+  "to": "ch02-s4-p013-013"
  },
  {
   "term": "Morris",
@@ -6398,8 +7586,20 @@
  {
   "term": "Morris",
   "word": "Morris",
+  "from": "ch05-s1-p063-066",
+  "to": "ch05-s3-p025-028"
+ },
+ {
+  "term": "Morris",
+  "word": "Morris",
   "from": "ch05-s1-p069-071",
   "to": "ch07-s1-p033-034"
+ },
+ {
+  "term": "Morris",
+  "word": "Morris",
+  "from": "ch05-s1-p078-078",
+  "to": "ch05-s1-p032-036"
  },
  {
   "term": "Morris",
@@ -6446,6 +7646,12 @@
  {
   "term": "Morris",
   "word": "Morris",
+  "from": "ch06-s1-p018-020",
+  "to": "ch15-s1-p007-009"
+ },
+ {
+  "term": "Morris",
+  "word": "Morris",
   "from": "ch06-s1-p022-022",
   "to": "ch06-s2-p025-027"
  },
@@ -6488,6 +7694,18 @@
  {
   "term": "Morris",
   "word": "Morris",
+  "from": "ch09-s1-p015-017",
+  "to": "ch17-s2-p099-100"
+ },
+ {
+  "term": "Morris",
+  "word": "Morrises",
+  "from": "ch09-s1-p020-020",
+  "to": "ch09-s1-p007-010"
+ },
+ {
+  "term": "Morris",
+  "word": "Morris",
   "from": "ch09-s1-p021-039",
   "to": "ch04-s2-p020-024"
  },
@@ -6496,6 +7714,12 @@
   "word": "Morrises",
   "from": "ch09-s1-p040-041",
   "to": "ch09-s1-p002-003"
+ },
+ {
+  "term": "Morris",
+  "word": "Morrises",
+  "from": "ch09-s1-p044-045",
+  "to": "ch05-s2-p020-021"
  },
  {
   "term": "Morris",
@@ -6530,6 +7754,12 @@
  {
   "term": "Morris",
   "word": "Morris",
+  "from": "ch15-s2-p005-005",
+  "to": "ch17-s1-p038-042"
+ },
+ {
+  "term": "Morris",
+  "word": "Morris",
   "from": "ch15-s2-p006-006",
   "to": "ch15-s1-p002-002"
  },
@@ -6542,8 +7772,26 @@
  {
   "term": "Morris",
   "word": "Morris",
+  "from": "ch16-s2-p023-023",
+  "to": "ch16-s1-p086-086"
+ },
+ {
+  "term": "Morris",
+  "word": "Morris",
+  "from": "ch17-s1-p024-024",
+  "to": "ch17-s2-p069-069"
+ },
+ {
+  "term": "Morris",
+  "word": "Morris",
   "from": "ch17-s1-p034-034",
   "to": "ch07-s1-p040-041"
+ },
+ {
+  "term": "Morris",
+  "word": "Morris",
+  "from": "ch17-s1-p038-042",
+  "to": "ch13-s5-p060-062"
  },
  {
   "term": "Morris",
@@ -6556,6 +7804,12 @@
   "word": "Morris",
   "from": "ch17-s2-p000-003",
   "to": "ch04-s4-p000-000"
+ },
+ {
+  "term": "Morris",
+  "word": "Morris",
+  "from": "ch17-s2-p009-009",
+  "to": "ch17-s1-p025-026"
  },
  {
   "term": "Morris",
@@ -6598,6 +7852,12 @@
   "word": "mother",
   "from": "ch01-s1-p002-002",
   "to": "ch01-s1-p008-009"
+ },
+ {
+  "term": "mother",
+  "word": "mother",
+  "from": "ch01-s1-p008-009",
+  "to": "ep-s2-p015-015"
  },
  {
   "term": "mother",
@@ -6673,6 +7933,12 @@
  },
  {
   "term": "mother",
+  "word": "Mama",
+  "from": "ch05-s4-p035-035",
+  "to": "ch07-s1-p016-016"
+ },
+ {
+  "term": "mother",
   "word": "mother",
   "from": "ch05-s4-p036-038",
   "to": "ch01-s2-p001-003"
@@ -6688,6 +7954,12 @@
   "word": "mother",
   "from": "ch05-s4-p041-041",
   "to": "ch05-s4-p022-022"
+ },
+ {
+  "term": "mother",
+  "word": "mother",
+  "from": "ch07-s1-p040-041",
+  "to": "ch07-s1-p035-035"
  },
  {
   "term": "mother",
@@ -6712,6 +7984,12 @@
   "word": "mother",
   "from": "ch11-s2-p031-035",
   "to": "ch05-s4-p024-024"
+ },
+ {
+  "term": "mother",
+  "word": "mother",
+  "from": "ch11-s3-p039-039",
+  "to": "ch07-s1-p019-021"
  },
  {
   "term": "mother",
@@ -6805,6 +8083,12 @@
  },
  {
   "term": "music",
+  "word": "sang",
+  "from": "ch10-s2-p006-007",
+  "to": "ch04-s2-p026-027"
+ },
+ {
+  "term": "music",
   "word": "music",
   "from": "ch10-s3-p000-000",
   "to": "ch10-s8-p010-010"
@@ -6830,8 +8114,20 @@
  {
   "term": "music",
   "word": "music",
+  "from": "ch11-s3-p005-009",
+  "to": "ch10-s8-p010-010"
+ },
+ {
+  "term": "music",
+  "word": "music",
   "from": "ch12-s1-p039-039",
   "to": "ch05-s1-p051-055"
+ },
+ {
+  "term": "music",
+  "word": "sang",
+  "from": "ch13-s5-p031-031",
+  "to": "ep-s2-p030-034"
  },
  {
   "term": "music",
@@ -6907,6 +8203,12 @@
  },
  {
   "term": "name",
+  "word": "names",
+  "from": "ch03-s4-p010-014",
+  "to": "ep-s1-p003-003"
+ },
+ {
+  "term": "name",
   "word": "name",
   "from": "ch03-s5-p019-023",
   "to": "ch03-s2-p000-001"
@@ -6973,6 +8275,12 @@
  },
  {
   "term": "name",
+  "word": "name",
+  "from": "ch07-s2-p053-053",
+  "to": "ch05-s1-p057-061"
+ },
+ {
+  "term": "name",
   "word": "names",
   "from": "ch09-s1-p021-039",
   "to": "ch05-s1-p069-071"
@@ -6992,8 +8300,20 @@
  {
   "term": "name",
   "word": "name",
+  "from": "ch11-s2-p018-022",
+  "to": "ch11-s3-p000-001"
+ },
+ {
+  "term": "name",
+  "word": "name",
   "from": "ch11-s3-p000-001",
   "to": "ch16-s1-p040-043"
+ },
+ {
+  "term": "name",
+  "word": "name",
+  "from": "ch11-s3-p005-009",
+  "to": "ch11-s3-p004-004"
  },
  {
   "term": "name",
@@ -7021,9 +8341,21 @@
  },
  {
   "term": "name",
+  "word": "name",
+  "from": "ch13-s5-p036-037",
+  "to": "ch14-s1-p002-002"
+ },
+ {
+  "term": "name",
   "word": "named",
   "from": "ch13-s5-p053-054",
   "to": "ch13-s5-p036-037"
+ },
+ {
+  "term": "name",
+  "word": "named",
+  "from": "ch14-s1-p002-002",
+  "to": "ch11-s3-p000-001"
  },
  {
   "term": "name",
@@ -7052,8 +8384,20 @@
  {
   "term": "name",
   "word": "named",
+  "from": "ch16-s2-p017-017",
+  "to": "ch16-s1-p039-039"
+ },
+ {
+  "term": "name",
+  "word": "named",
   "from": "ch16-s4-p017-017",
   "to": "ch10-s7-p002-002"
+ },
+ {
+  "term": "name",
+  "word": "name",
+  "from": "ch17-s2-p090-092",
+  "to": "ch16-s1-p036-038"
  },
  {
   "term": "name",
@@ -7072,6 +8416,12 @@
   "word": "Neref",
   "from": "ch02-s2-p016-020",
   "to": "ch03-s1-p010-014"
+ },
+ {
+  "term": "Neref",
+  "word": "Neref",
+  "from": "ch02-s2-p070-070",
+  "to": "ch03-s2-p017-020"
  },
  {
   "term": "night",
@@ -7136,6 +8486,12 @@
  {
   "term": "night",
   "word": "night",
+  "from": "ch07-s2-p054-054",
+  "to": "ch10-s8-p028-028"
+ },
+ {
+  "term": "night",
+  "word": "night",
   "from": "ch08-s1-p001-001",
   "to": "ch11-s2-p055-055"
  },
@@ -7190,8 +8546,20 @@
  {
   "term": "night",
   "word": "night",
+  "from": "ch11-s2-p055-055",
+  "to": "ch11-s3-p000-001"
+ },
+ {
+  "term": "night",
+  "word": "night",
   "from": "ch11-s3-p035-038",
   "to": "ch11-s2-p003-004"
+ },
+ {
+  "term": "night",
+  "word": "night",
+  "from": "ch11-s3-p039-039",
+  "to": "https://gcallah.github.io/ModelWarsPublic/chapters/15-she-feels-as-if-shes-in-a-play.html#:~:text=It%20has%20been%20cold%20enough%20all%20night"
  },
  {
   "term": "night",
@@ -7280,6 +8648,12 @@
  {
   "term": "night",
   "word": "night",
+  "from": "ch17-s2-p090-092",
+  "to": "ch10-s8-p010-010"
+ },
+ {
+  "term": "night",
+  "word": "night",
   "from": "ch17-s2-p124-125",
   "to": "ch17-s2-p090-092"
  },
@@ -7294,6 +8668,12 @@
   "word": "night",
   "from": "ch18-s1-p003-003",
   "to": "ch12-s1-p000-000"
+ },
+ {
+  "term": "night",
+  "word": "night",
+  "from": "in-s1-p001-001",
+  "to": "in-s2-p000-000"
  },
  {
   "term": "night",
@@ -7328,6 +8708,12 @@
  {
   "term": "Norwalk",
   "word": "Norwalk",
+  "from": "ch17-s2-p024-024",
+  "to": "ch04-s3-p000-001"
+ },
+ {
+  "term": "Norwalk",
+  "word": "Norwalk",
   "from": "ch17-s2-p048-048",
   "to": "ch17-s2-p057-060"
  },
@@ -7342,6 +8728,18 @@
   "word": "Norwalk",
   "from": "ch17-s2-p057-060",
   "to": "ch04-s2-p014-015"
+ },
+ {
+  "term": "Oxhaumphauser",
+  "word": "Oxhaumphauser",
+  "from": "ch06-s1-p004-005",
+  "to": "ch06-s1-p010-010"
+ },
+ {
+  "term": "photon",
+  "word": "photons",
+  "from": "ch07-s1-p054-054",
+  "to": "ep-s1-p000-001"
  },
  {
   "term": "photon",
@@ -7364,8 +8762,26 @@
  {
   "term": "play",
   "word": "playing",
+  "from": "ch02-s2-p056-060",
+  "to": "ch11-s3-p035-038"
+ },
+ {
+  "term": "play",
+  "word": "playing",
   "from": "ch04-s3-p014-014",
   "to": "ch15-s1-p015-015"
+ },
+ {
+  "term": "play",
+  "word": "playing",
+  "from": "ch09-s1-p056-059",
+  "to": "ch05-s1-p102-117"
+ },
+ {
+  "term": "play",
+  "word": "playing",
+  "from": "ch11-s3-p005-009",
+  "to": "ch11-s3-p035-038"
  },
  {
   "term": "play",
@@ -7392,6 +8808,24 @@
   "to": "ch05-s4-p022-022"
  },
  {
+  "term": "prison",
+  "word": "prisoner",
+  "from": "ch01-s1-p001-001",
+  "to": "ch10-s7-p006-006"
+ },
+ {
+  "term": "prison",
+  "word": "prisons",
+  "from": "ch01-s1-p008-009",
+  "to": "ch02-s1-p000-001"
+ },
+ {
+  "term": "prison",
+  "word": "prisons",
+  "from": "ch16-s1-p010-010",
+  "to": "ch16-s1-p071-073"
+ },
+ {
   "term": "Puck",
   "word": "PUCK",
   "from": "ch05-s3-p001-002",
@@ -7414,6 +8848,12 @@
   "word": "PUCK",
   "from": "ch05-s4-p006-007",
   "to": "ch05-s3-p001-002"
+ },
+ {
+  "term": "Puck",
+  "word": "puck",
+  "from": "ch06-s1-p004-005",
+  "to": "ch07-s2-p047-047"
  },
  {
   "term": "Puck",
@@ -7480,6 +8920,12 @@
   "word": "Puck you",
   "from": "pr-s1-p007-008",
   "to": "pr-s1-p030-031"
+ },
+ {
+  "term": "Puck you",
+  "word": "Puck you",
+  "from": "pr-s1-p030-031",
+  "to": "pr-s1-p007-008"
  },
  {
   "term": "quark",
@@ -7616,6 +9062,12 @@
  {
   "term": "sea",
   "word": "sea",
+  "from": "ch03-s9-p016-016",
+  "to": "ch16-s3-p000-000"
+ },
+ {
+  "term": "sea",
+  "word": "sea",
   "from": "ch04-s3-p026-026",
   "to": "ch16-s3-p001-002"
  },
@@ -7646,8 +9098,20 @@
  {
   "term": "sea",
   "word": "sea",
+  "from": "ch10-s7-p007-007",
+  "to": "ch16-s3-p007-028"
+ },
+ {
+  "term": "sea",
+  "word": "sea",
   "from": "ch10-s8-p019-021",
   "to": "ch10-s8-p029-029"
+ },
+ {
+  "term": "sea",
+  "word": "waves",
+  "from": "ch10-s8-p029-029",
+  "to": "ch14-s1-p030-030"
  },
  {
   "term": "sea",
@@ -7678,6 +9142,18 @@
   "word": "sea",
   "from": "ch13-s5-p003-005",
   "to": "ch02-s2-p001-004"
+ },
+ {
+  "term": "sea",
+  "word": "sea",
+  "from": "ch13-s5-p045-045",
+  "to": "ch13-s5-p003-005"
+ },
+ {
+  "term": "sea",
+  "word": "Sea",
+  "from": "ch14-s1-p002-002",
+  "to": "ch14-s1-p005-005"
  },
  {
   "term": "sea",
@@ -7993,6 +9469,18 @@
  },
  {
   "term": "shadow",
+  "word": "shadows",
+  "from": "in-s1-p002-002",
+  "to": "pr-s1-p001-004"
+ },
+ {
+  "term": "shadow",
+  "word": "shadow",
+  "from": "in-s2-p001-001",
+  "to": "ch01-s1-p005-005"
+ },
+ {
+  "term": "shadow",
   "word": "shadowed",
   "from": "pr-s1-p000-000",
   "to": "ep-s1-p000-001"
@@ -8074,6 +9562,12 @@
   "word": "symbol",
   "from": "ch10-s1-p003-004",
   "to": "ch14-s1-p014-014"
+ },
+ {
+  "term": "sign",
+  "word": "symbol",
+  "from": "ch11-s3-p023-024",
+  "to": "ch02-s2-p061-063"
  },
  {
   "term": "sign",
@@ -8180,6 +9674,18 @@
  {
   "term": "silence",
   "word": "silent",
+  "from": "ch03-s7-p018-020",
+  "to": "ch03-s2-p036-039"
+ },
+ {
+  "term": "silence",
+  "word": "silence",
+  "from": "ch03-s9-p016-016",
+  "to": "ep-s1-p021-021"
+ },
+ {
+  "term": "silence",
+  "word": "silent",
   "from": "ch04-s5-p002-002",
   "to": "ch04-s5-p021-021"
  },
@@ -8200,6 +9706,12 @@
   "word": "silence",
   "from": "ch08-s2-p016-020",
   "to": "ch02-s4-p018-020"
+ },
+ {
+  "term": "silence",
+  "word": "silence",
+  "from": "ch10-s2-p015-016",
+  "to": "ch16-s4-p017-017"
  },
  {
   "term": "silence",
@@ -8298,6 +9810,12 @@
   "to": "ch16-s3-p006-006"
  },
  {
+  "term": "silence",
+  "word": "silence",
+  "from": "ep-s1-p021-021",
+  "to": "ch16-s4-p017-017"
+ },
+ {
   "term": "sleep",
   "word": "slept",
   "from": "ch02-s2-p022-023",
@@ -8308,6 +9826,12 @@
   "word": "sleeping",
   "from": "ch02-s2-p034-036",
   "to": "ch02-s2-p022-023"
+ },
+ {
+  "term": "sleep",
+  "word": "sleep",
+  "from": "ch04-s1-p062-062",
+  "to": "ch04-s5-p017-018"
  },
  {
   "term": "sleep",
@@ -8350,6 +9874,18 @@
   "word": "sleeping",
   "from": "ch11-s2-p003-004",
   "to": "ch14-s1-p021-021"
+ },
+ {
+  "term": "sleep",
+  "word": "asleep",
+  "from": "ch11-s3-p023-024",
+  "to": "ch05-s4-p023-023"
+ },
+ {
+  "term": "sleep",
+  "word": "slept",
+  "from": "ch12-s1-p001-001",
+  "to": "ep-s2-p002-003"
  },
  {
   "term": "sleep",
@@ -8431,6 +9967,12 @@
  },
  {
   "term": "sleep",
+  "word": "sleeping",
+  "from": "ch17-s2-p084-084",
+  "to": "ch17-s1-p074-074"
+ },
+ {
+  "term": "sleep",
   "word": "slept",
   "from": "ch18-s1-p003-003",
   "to": "ch18-s1-p004-006"
@@ -8462,14 +10004,62 @@
  {
   "term": "smile",
   "word": "smiled",
+  "from": "ch03-s1-p010-014",
+  "to": "ch03-s4-p025-027"
+ },
+ {
+  "term": "smile",
+  "word": "smiled",
+  "from": "ch03-s10-p008-009",
+  "to": "ch03-s4-p002-006"
+ },
+ {
+  "term": "smile",
+  "word": "smile",
+  "from": "ch03-s4-p015-017",
+  "to": "ch03-s6-p001-001"
+ },
+ {
+  "term": "smile",
+  "word": "smiled",
+  "from": "ch03-s4-p025-027",
+  "to": "ch03-s5-p019-023"
+ },
+ {
+  "term": "smile",
+  "word": "smiling",
+  "from": "ch06-s2-p004-008",
+  "to": "ch03-s4-p002-006"
+ },
+ {
+  "term": "smile",
+  "word": "smiled",
+  "from": "ch11-s2-p018-022",
+  "to": "ch11-s3-p069-071"
+ },
+ {
+  "term": "smile",
+  "word": "smiled",
   "from": "ch17-s1-p066-066",
   "to": "ch17-s2-p093-093"
+ },
+ {
+  "term": "smile",
+  "word": "smiled",
+  "from": "ch17-s2-p030-034",
+  "to": "ch10-s8-p022-022"
  },
  {
   "term": "son",
   "word": "son",
   "from": "ch04-s3-p014-014",
   "to": "ch04-s1-p069-070"
+ },
+ {
+  "term": "son",
+  "word": "son",
+  "from": "ch16-s2-p017-017",
+  "to": "ch07-s1-p016-016"
  },
  {
   "term": "sorry",
@@ -8629,6 +10219,12 @@
  },
  {
   "term": "spider",
+  "word": "spider",
+  "from": "ch15-s2-p001-001",
+  "to": "ch15-s1-p032-033"
+ },
+ {
+  "term": "spider",
   "word": "web",
   "from": "ch15-s2-p006-006",
   "to": "ch17-s2-p046-046"
@@ -8722,6 +10318,12 @@
   "word": "stars",
   "from": "ch07-s1-p042-042",
   "to": "ch15-s1-p000-001"
+ },
+ {
+  "term": "star",
+  "word": "star",
+  "from": "ch10-s2-p006-007",
+  "to": "ch15-s1-p021-025"
  },
  {
   "term": "star",
@@ -8821,6 +10423,12 @@
  },
  {
   "term": "star",
+  "word": "Star",
+  "from": "ch17-s2-p014-017",
+  "to": "ep-s1-p026-029"
+ },
+ {
+  "term": "star",
   "word": "starlight",
   "from": "ep-s1-p002-002",
   "to": "ep-s1-p026-029"
@@ -8830,6 +10438,12 @@
   "word": "star",
   "from": "ep-s1-p026-029",
   "to": "ch10-s8-p022-022"
+ },
+ {
+  "term": "steal",
+  "word": "stole",
+  "from": "ch13-s4-p023-023",
+  "to": "ch13-s4-p037-038"
  },
  {
   "term": "Stella",
@@ -8935,6 +10549,12 @@
  },
  {
   "term": "story",
+  "word": "tales",
+  "from": "ch03-s1-p002-002",
+  "to": "ch03-s5-p019-023"
+ },
+ {
+  "term": "story",
   "word": "stories",
   "from": "ch04-s5-p000-000",
   "to": "ch08-s1-p001-001"
@@ -8959,9 +10579,27 @@
  },
  {
   "term": "story",
+  "word": "story",
+  "from": "ch10-s7-p005-005",
+  "to": "ch10-s7-p006-006"
+ },
+ {
+  "term": "story",
   "word": "tales",
   "from": "ch10-s7-p006-006",
   "to": "ch08-s2-p000-002"
+ },
+ {
+  "term": "story",
+  "word": "story",
+  "from": "ch11-s1-p011-014",
+  "to": "ch11-s3-p039-039"
+ },
+ {
+  "term": "story",
+  "word": "stories",
+  "from": "ch11-s3-p039-039",
+  "to": "ch10-s7-p006-006"
  },
  {
   "term": "story",
@@ -8974,6 +10612,12 @@
   "word": "story",
   "from": "ch15-s1-p051-052",
   "to": "ch04-s5-p011-014"
+ },
+ {
+  "term": "story",
+  "word": "story",
+  "from": "ch17-s2-p084-084",
+  "to": "ch13-s4-p037-038"
  },
  {
   "term": "sun",
@@ -9008,6 +10652,12 @@
  {
   "term": "sun",
   "word": "sun",
+  "from": "ch03-s4-p010-014",
+  "to": "ch16-s3-p006-006"
+ },
+ {
+  "term": "sun",
+  "word": "sun",
   "from": "ch03-s5-p002-006",
   "to": "ch13-s1-p004-004"
  },
@@ -9022,6 +10672,18 @@
   "word": "sun",
   "from": "ch03-s8-p013-015",
   "to": "ch01-s3-p002-002"
+ },
+ {
+  "term": "sun",
+  "word": "sunlight",
+  "from": "ch05-s1-p050-050",
+  "to": "pr-s1-p000-000"
+ },
+ {
+  "term": "sun",
+  "word": "sun",
+  "from": "ch10-s2-p006-007",
+  "to": "ch03-s8-p013-015"
  },
  {
   "term": "sun",
@@ -9266,8 +10928,26 @@
  {
   "term": "television",
   "word": "TV",
+  "from": "ch07-s1-p040-041",
+  "to": "ch04-s5-p022-022"
+ },
+ {
+  "term": "television",
+  "word": "monitor",
+  "from": "ch07-s2-p054-054",
+  "to": "ch06-s1-p023-023"
+ },
+ {
+  "term": "television",
+  "word": "TV",
   "from": "ch16-s4-p004-008",
   "to": "ch04-s5-p006-007"
+ },
+ {
+  "term": "television",
+  "word": "television",
+  "from": "ch17-s2-p014-017",
+  "to": "ch07-s1-p033-034"
  },
  {
   "term": "television",
@@ -9290,6 +10970,12 @@
  {
   "term": "Temuir",
   "word": "Temuir",
+  "from": "ch03-s3-p015-015",
+  "to": "ch10-s2-p005-005"
+ },
+ {
+  "term": "Temuir",
+  "word": "Temuir",
   "from": "ch03-s6-p000-000",
   "to": "ch03-s8-p020-024"
  },
@@ -9303,6 +10989,12 @@
   "term": "Temuir",
   "word": "Temuir",
   "from": "ch10-s2-p005-005",
+  "to": "ch03-s2-p002-004"
+ },
+ {
+  "term": "Temuir",
+  "word": "Temuir",
+  "from": "ch16-s1-p017-017",
   "to": "ch03-s2-p002-004"
  },
  {
@@ -9468,6 +11160,18 @@
   "to": "ch13-s5-p033-033"
  },
  {
+  "term": "tower",
+  "word": "Towers",
+  "from": "ch17-s2-p009-009",
+  "to": "ch17-s2-p000-003"
+ },
+ {
+  "term": "tower",
+  "word": "tower",
+  "from": "ch17-s2-p024-024",
+  "to": "ch17-s2-p000-003"
+ },
+ {
   "term": "truth",
   "word": "truth",
   "from": "ch04-s3-p018-020",
@@ -9558,6 +11262,12 @@
   "to": "ch11-s3-p056-065"
  },
  {
+  "term": "tunnel",
+  "word": "tunnel",
+  "from": "ch09-s1-p011-011",
+  "to": "ch04-s2-p047-048"
+ },
+ {
   "term": "Tuoath",
   "word": "Tuoath",
   "from": "ch03-s1-p003-004",
@@ -9580,6 +11290,18 @@
   "word": "Tuoathians",
   "from": "ch03-s2-p000-001",
   "to": "ch03-s2-p036-039"
+ },
+ {
+  "term": "Tuoath",
+  "word": "Tuoathians",
+  "from": "ch03-s2-p008-008",
+  "to": "ch03-s8-p029-036"
+ },
+ {
+  "term": "Tuoath",
+  "word": "Tuoathians",
+  "from": "ch03-s2-p017-020",
+  "to": "ch03-s3-p011-013"
  },
  {
   "term": "Tuoath",
@@ -9694,6 +11416,12 @@
   "word": "universe",
   "from": "ch07-s1-p052-053",
   "to": "ch08-s2-p012-012"
+ },
+ {
+  "term": "universe",
+  "word": "universe",
+  "from": "ch07-s1-p054-054",
+  "to": "ch07-s1-p052-053"
  },
  {
   "term": "universe",
@@ -9860,6 +11588,12 @@
  {
   "term": "village",
   "word": "village",
+  "from": "ch13-s5-p031-031",
+  "to": "ch10-s7-p003-003"
+ },
+ {
+  "term": "village",
+  "word": "village",
   "from": "ch18-s1-p008-008",
   "to": "ch05-s4-p040-040"
  },
@@ -9920,6 +11654,12 @@
  {
   "term": "voice",
   "word": "voice",
+  "from": "ch07-s2-p053-053",
+  "to": "ch07-s1-p029-030"
+ },
+ {
+  "term": "voice",
+  "word": "voice",
   "from": "ch09-s1-p040-041",
   "to": "ch03-s7-p004-008"
  },
@@ -9928,6 +11668,12 @@
   "word": "voice",
   "from": "ch11-s1-p016-017",
   "to": "ch15-s1-p019-019"
+ },
+ {
+  "term": "voice",
+  "word": "voice",
+  "from": "ch12-s1-p049-050",
+  "to": "ch03-s7-p004-008"
  },
  {
   "term": "voice",
@@ -9952,6 +11698,12 @@
   "word": "voice",
   "from": "ch15-s1-p019-019",
   "to": "ch09-s1-p040-041"
+ },
+ {
+  "term": "voice",
+  "word": "voice",
+  "from": "ch15-s1-p041-045",
+  "to": "ch06-s1-p023-023"
  },
  {
   "term": "voice",
@@ -10093,6 +11845,12 @@
  },
  {
   "term": "water",
+  "word": "water",
+  "from": "ch05-s1-p050-050",
+  "to": "ch02-s1-p008-009"
+ },
+ {
+  "term": "water",
   "word": "waters",
   "from": "ch05-s4-p023-023",
   "to": "ch05-s1-p050-050"
@@ -10102,6 +11860,24 @@
   "word": "water",
   "from": "ch06-s2-p030-031",
   "to": "ch15-s1-p020-020"
+ },
+ {
+  "term": "water",
+  "word": "water",
+  "from": "ch09-s1-p056-059",
+  "to": "ch02-s1-p008-009"
+ },
+ {
+  "term": "water",
+  "word": "water",
+  "from": "ch10-s8-p024-024",
+  "to": "ch04-s2-p017-017"
+ },
+ {
+  "term": "water",
+  "word": "waters",
+  "from": "ch10-s9-p005-005",
+  "to": "ch17-s2-p039-043"
  },
  {
   "term": "water",
@@ -10168,6 +11944,12 @@
   "word": "water",
   "from": "ch17-s2-p004-006",
   "to": "ch17-s2-p067-068"
+ },
+ {
+  "term": "water",
+  "word": "water",
+  "from": "ch17-s2-p024-024",
+  "to": "ch02-s1-p008-009"
  },
  {
   "term": "water",
@@ -10298,6 +12080,12 @@
  {
   "term": "window",
   "word": "window",
+  "from": "ch17-s1-p024-024",
+  "to": "ch04-s4-p001-001"
+ },
+ {
+  "term": "window",
+  "word": "window",
   "from": "ch17-s1-p067-069",
   "to": "ch01-s1-p003-003"
  },
@@ -10317,6 +12105,12 @@
   "term": "window",
   "word": "window",
   "from": "ep-s1-p015-019",
+  "to": "ch01-s1-p003-003"
+ },
+ {
+  "term": "window",
+  "word": "window",
+  "from": "ep-s1-p022-022",
   "to": "ch01-s1-p003-003"
  },
  {
@@ -10369,6 +12163,12 @@
  },
  {
   "term": "wolf",
+  "word": "wolves",
+  "from": "ch10-s2-p006-007",
+  "to": "ch10-s7-p013-014"
+ },
+ {
+  "term": "wolf",
   "word": "wolf",
   "from": "ch10-s7-p009-012",
   "to": "ch10-s7-p013-014"
@@ -10390,6 +12190,12 @@
   "word": "words",
   "from": "ch02-s4-p014-016",
   "to": "ep-s1-p026-029"
+ },
+ {
+  "term": "word",
+  "word": "word",
+  "from": "ch03-s2-p008-008",
+  "to": "ch06-s1-p010-010"
  },
  {
   "term": "word",
@@ -10454,14 +12260,50 @@
  {
   "term": "word",
   "word": "words",
+  "from": "ch05-s4-p035-035",
+  "to": "ch05-s2-p028-030"
+ },
+ {
+  "term": "word",
+  "word": "words",
   "from": "ch06-s1-p010-010",
   "to": "ch06-s1-p023-023"
  },
  {
   "term": "word",
   "word": "words",
+  "from": "ch07-s1-p054-054",
+  "to": "ch04-s4-p002-002"
+ },
+ {
+  "term": "word",
+  "word": "words",
+  "from": "ch07-s2-p053-053",
+  "to": "ch05-s4-p035-035"
+ },
+ {
+  "term": "word",
+  "word": "words",
   "from": "ch09-s1-p012-013",
   "to": "ch12-s1-p003-005"
+ },
+ {
+  "term": "word",
+  "word": "words",
+  "from": "ch09-s1-p056-059",
+  "to": "ch03-s5-p019-023"
+ },
+ {
+  "term": "word",
+  "word": "language",
+  "from": "ch09-s1-p071-071",
+  "to": "ch12-s1-p003-005"
+ },
+ {
+  "term": "word",
+  "word": "word",
+  "from": "ch10-s2-p015-016",
+  "to": "ch17-s1-p025-026"
  },
  {
   "term": "word",
@@ -10480,6 +12322,12 @@
   "word": "Words",
   "from": "ch10-s8-p013-015",
   "to": "ch05-s4-p035-035"
+ },
+ {
+  "term": "word",
+  "word": "word",
+  "from": "ch11-s1-p005-007",
+  "to": "ep-s2-p002-003"
  },
  {
   "term": "word",
@@ -10622,6 +12470,12 @@
  {
   "term": "Zehuti",
   "word": "Zehuti",
+  "from": "ch16-s2-p023-023",
+  "to": "ch16-s1-p051-055"
+ },
+ {
+  "term": "Zehuti",
+  "word": "Zehuti",
   "from": "ch16-s2-p030-030",
   "to": "ch16-s3-p000-000"
  },
@@ -10630,5 +12484,11 @@
   "word": "Zehuti",
   "from": "ch16-s3-p003-003",
   "to": "ch16-s1-p068-070"
+ },
+ {
+  "term": "Zehuti",
+  "word": "Zehuti",
+  "from": "ch16-s3-p004-004",
+  "to": "ch16-s2-p033-033"
  }
 ]

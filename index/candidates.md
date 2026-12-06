@@ -41,8 +41,6 @@
 - Martin (5 in 2 units)
 - Hello (4 in 3 units)
 - Orion (4 in 2 units)
-- Jews (4 in 1 units)
-- Jewish (4 in 2 units)
 - Christian (4 in 1 units)
 - Krisna (4 in 1 units)
 - Captain (4 in 2 units)
