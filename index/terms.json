@@ -733,7 +733,9 @@
   "variants": [
    "fathers",
    "Dad",
-   "dad"
+   "dad",
+   "daddy",
+   "Daddy"
   ],
   "see": [
    "mother"
@@ -915,7 +917,9 @@
   "gloss": "",
   "source": "",
   "variants": [
-   "TV"
+   "TV",
+   "monitor",
+   "monitors"
   ],
   "see": []
  },
@@ -952,7 +956,8 @@
    "signs",
    "symbol",
    "symbols",
-   "symbolizes"
+   "symbolizes",
+   "signing"
   ],
   "see": [
    "message",
@@ -1258,5 +1263,68 @@
   "see": [
    "heaven"
   ]
+ },
+ {
+  "term": "gate",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "gates"
+  ],
+  "see": []
+ },
+ {
+  "term": "warrior",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "warriors"
+  ],
+  "see": []
+ },
+ {
+  "term": "mob",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "Mafia",
+   "mafia"
+  ],
+  "see": []
+ },
+ {
+  "term": "canyon",
+  "kind": "place",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "canyons"
+  ],
+  "see": []
+ },
+ {
+  "term": "story",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "stories",
+   "tale",
+   "tales"
+  ],
+  "see": []
+ },
+ {
+  "term": "Jah",
+  "kind": "name",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "Jah-agent"
+  ],
+  "see": []
  }
 ]

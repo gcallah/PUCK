@@ -45,6 +45,8 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
 
 ## C
 
+- **canyon** (place)
+  - 4 paragraphs in 2 units: xiii-a-little-help-from-my-friends, xvi-comes-a-time
 - **church** (motif)
   - 15 paragraphs in 5 units: iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vii-the-daze-of-our-lives, xvi-comes-a-time, appendix-a
   - see also: god, heaven
@@ -114,7 +116,7 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
 - **fargin** (lexicon) — Mock-curse. *Source:* Johnny Dangerously (1984, Michael Keaton): 'fargin iceholes'.
   - 4 paragraphs in 2 units: prologue, v-welcome-to-the-jungle-life
 - **father** (motif)
-  - 30 paragraphs in 11 units: i-the-tower, iii-change, iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vii-the-daze-of-our-lives, x-shifting-sands, xi-waking-up-is-hard-to-do, xiv-ungud, xvii-home-at-last, xviii-dreams, epilogue
+  - 31 paragraphs in 11 units: i-the-tower, iii-change, iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vii-the-daze-of-our-lives, x-shifting-sands, xi-waking-up-is-hard-to-do, xiv-ungud, xvii-home-at-last, xviii-dreams, epilogue
   - see also: mother
 - **fire** (motif)
   - 49 paragraphs in 14 units: i-the-tower, ii-the-elder, iii-change, iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, ix-bombs-away, x-shifting-sands, xi-waking-up-is-hard-to-do, xiii-a-little-help-from-my-friends, xv-octopet-for-tenderfeet, xvi-comes-a-time, xvii-home-at-last, xviii-dreams, epilogue
@@ -128,6 +130,8 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
 
 ## G
 
+- **gate** (motif)
+  - 5 paragraphs in 5 units: iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, intermission, xvi-comes-a-time, xvii-home-at-last
 - **ghost** (motif)
   - 12 paragraphs in 9 units: iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vii-the-daze-of-our-lives, xi-waking-up-is-hard-to-do, xii-the-cave-of-the-ice-queen, xiii-a-little-help-from-my-friends, xiv-ungud, xvi-comes-a-time, epilogue
   - see also: death, shadow
@@ -163,6 +167,11 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
 - **Isa** (name) — Morris and Ann's daughter.
   - 10 paragraphs in 4 units: iv-life-smiles-on-the-rich-and-famous, vi-fun-for-all, xvii-home-at-last, xviii-dreams
 
+## J
+
+- **Jah** (name)
+  - 4 paragraphs in 2 units: vii-the-daze-of-our-lives, xvii-home-at-last
+
 ## K
 
 - **Kernan** (name) *Source:* Tom Kernan, Joyce, Dubliners ('Grace') / Ulysses (likely).
@@ -193,6 +202,8 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
   - see also: schizophrenia, dream
 - **mirror** (motif)
   - 19 paragraphs in 11 units: prologue, i-the-tower, iv-life-smiles-on-the-rich-and-famous, vii-the-daze-of-our-lives, x-shifting-sands, xii-the-cave-of-the-ice-queen, xiii-a-little-help-from-my-friends, xiv-ungud, xv-octopet-for-tenderfeet, xvi-comes-a-time, xvii-home-at-last
+- **mob** (motif)
+  - 3 paragraphs in 2 units: vii-the-daze-of-our-lives, viii-take-me-out-to-the-ball-game-taddy
 - **moon** (motif)
   - 41 paragraphs in 18 units: i-the-tower, ii-the-elder, iii-change, v-welcome-to-the-jungle-life, vi-fun-for-all, vii-the-daze-of-our-lives, intermission, x-shifting-sands, xi-waking-up-is-hard-to-do, xii-the-cave-of-the-ice-queen, xiii-a-little-help-from-my-friends, xiv-ungud, xv-octopet-for-tenderfeet, xvi-comes-a-time, xvii-home-at-last, xviii-dreams, epilogue, appendix-a
   - see also: star, light
@@ -259,7 +270,7 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
 - **shadow** (motif)
   - 25 paragraphs in 11 units: prologue, i-the-tower, ii-the-elder, iii-change, iv-life-smiles-on-the-rich-and-famous, intermission, xi-waking-up-is-hard-to-do, xiii-a-little-help-from-my-friends, xvii-home-at-last, epilogue, appendix-a
 - **sign** (motif)
-  - 32 paragraphs in 19 units: prologue, i-the-tower, ii-the-elder, iii-change, iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vi-fun-for-all, vii-the-daze-of-our-lives, ix-bombs-away, x-shifting-sands, xi-waking-up-is-hard-to-do, xii-the-cave-of-the-ice-queen, xiv-ungud, xv-octopet-for-tenderfeet, xvi-comes-a-time, xvii-home-at-last, xviii-dreams, epilogue, appendix-a
+  - 33 paragraphs in 19 units: prologue, i-the-tower, ii-the-elder, iii-change, iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vi-fun-for-all, vii-the-daze-of-our-lives, ix-bombs-away, x-shifting-sands, xi-waking-up-is-hard-to-do, xii-the-cave-of-the-ice-queen, xiv-ungud, xv-octopet-for-tenderfeet, xvi-comes-a-time, xvii-home-at-last, xviii-dreams, epilogue, appendix-a
   - see also: message, word
 - **silence** (motif)
   - 34 paragraphs in 13 units: ii-the-elder, iii-change, iv-life-smiles-on-the-rich-and-famous, vii-the-daze-of-our-lives, viii-take-me-out-to-the-ball-game-taddy, x-shifting-sands, xi-waking-up-is-hard-to-do, xii-the-cave-of-the-ice-queen, xiii-a-little-help-from-my-friends, xiv-ungud, xvi-comes-a-time, xvii-home-at-last, epilogue
@@ -281,6 +292,8 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
   - see also: moon, Stella
 - **Stella** (name) *Source:* 'Stella Blue', Grateful Dead song quoted near the end (likely).
   - 102 paragraphs in 9 units: i-the-tower, ii-the-elder, iii-change, x-shifting-sands, xiii-a-little-help-from-my-friends, xiv-ungud, xv-octopet-for-tenderfeet, xvi-comes-a-time, epilogue
+- **story** (motif)
+  - 31 paragraphs in 15 units: ii-the-elder, iii-change, iv-life-smiles-on-the-rich-and-famous, vii-the-daze-of-our-lives, viii-take-me-out-to-the-ball-game-taddy, x-shifting-sands, xi-waking-up-is-hard-to-do, xiii-a-little-help-from-my-friends, xiv-ungud, xv-octopet-for-tenderfeet, xvi-comes-a-time, xvii-home-at-last, xviii-dreams, epilogue, appendix-a
 - **sun** (motif)
   - 70 paragraphs in 17 units: prologue, i-the-tower, ii-the-elder, iii-change, iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vi-fun-for-all, vii-the-daze-of-our-lives, x-shifting-sands, xi-waking-up-is-hard-to-do, xii-the-cave-of-the-ice-queen, xiii-a-little-help-from-my-friends, xiv-ungud, xv-octopet-for-tenderfeet, xvi-comes-a-time, xvii-home-at-last, epilogue
   - see also: moon
@@ -291,7 +304,7 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
 ## T
 
 - **television** (motif)
-  - 13 paragraphs in 6 units: iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vi-fun-for-all, vii-the-daze-of-our-lives, xvi-comes-a-time, xvii-home-at-last
+  - 21 paragraphs in 6 units: iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vi-fun-for-all, vii-the-daze-of-our-lives, xvi-comes-a-time, xvii-home-at-last
 - **Temuir** (place)
   - 21 paragraphs in 5 units: iii-change, x-shifting-sands, xiii-a-little-help-from-my-friends, xvi-comes-a-time, epilogue
   - see also: Tuoath
@@ -332,6 +345,8 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
 
 ## W
 
+- **warrior** (motif)
+  - 2 paragraphs in 2 units: iv-life-smiles-on-the-rich-and-famous, xi-waking-up-is-hard-to-do
 - **water** (motif)
   - 45 paragraphs in 17 units: prologue, i-the-tower, ii-the-elder, iii-change, iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vi-fun-for-all, ix-bombs-away, intermission, x-shifting-sands, xi-waking-up-is-hard-to-do, xii-the-cave-of-the-ice-queen, xiv-ungud, xv-octopet-for-tenderfeet, xvi-comes-a-time, xvii-home-at-last, xviii-dreams
   - see also: sea

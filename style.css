@@ -14,8 +14,6 @@
   --cell-glow: rgba(255, 240, 200, .16);
   --sign: #ffd24a;                          /* linked words: bright gold */
   --sign-glow: rgba(255, 210, 74, .55);
-  --sign-far: #a8ecff;                      /* links out to Model Wars: ice blue */
-  --sign-far-glow: rgba(168, 236, 255, .55);
   --fragment-panel: rgba(29, 18, 32, .82);   /* ink, letting the painting breathe through */
   --between-1: #e9b52c;
   --between-2: #e0702a;
@@ -27,7 +25,8 @@
   --font-caps: "Metamorphous", Georgia, serif;
   --font-text: "IM Fell English", Georgia, serif;
   --poster-width: 46rem;
-  --spin: 240s;            /* mandala rotation: slow enough to feel, never to flash */
+  --spin: 240s;
+  --pulse-period: 48s;     /* one full swing of the gradient, gold to blue and back */            /* mandala rotation: slow enough to feel, never to flash */
 }
 
 * { box-sizing: border-box; }
@@ -46,11 +45,19 @@ body {
   margin: 1.5rem auto 0;
   padding: 2.2rem 2.5rem 2.5rem;
   /* Moscoso-style op-art ripples radiating from the emblem */
-  /* the rings stay; the spaces between them carry a gradient */
+  /* the rings stay; the spaces between them carry a gradient that pulses outward:
+     gold, orange, green to the deep blue at the edge, then back through green,
+     orange to gold, over and over, each colour welling up at the centre and
+     washing out to the rim. One period of that there-and-back palette is 200%
+     of the gradient's reach, so sliding it by 200% loops seamlessly. */
   background:
     repeating-radial-gradient(circle at 50% 52%, transparent 0 9px, var(--green-deep) 9px 12px),
-    radial-gradient(circle at 50% 52%, var(--between-1) 0%, var(--between-2) 28%,
-                    var(--between-3) 52%, var(--between-4) 100%);
+    repeating-radial-gradient(circle at 50% 52%,
+      var(--between-1) calc(var(--pulse) + 0%),   var(--between-2) calc(var(--pulse) + 28%),
+      var(--between-3) calc(var(--pulse) + 52%),  var(--between-4) calc(var(--pulse) + 100%),
+      var(--between-3) calc(var(--pulse) + 148%), var(--between-2) calc(var(--pulse) + 172%),
+      var(--between-1) calc(var(--pulse) + 200%));
+  animation: pulse var(--pulse-period) linear infinite;
   border: 10px solid var(--paper);
   outline: 3px solid var(--red);
   outline-offset: -22px;
@@ -74,6 +81,10 @@ body {
 .corner.br { bottom: 6px; right: 6px; transform: scale(-1, -1); }
 
 .presenter, .epigraph, .billing { position: relative; }
+/* a soft ink halo keeps the pale lettering legible whichever colour pulses past */
+.presenter, .epigraph, .billing span, .begin {
+  text-shadow: 0 0 2px rgba(29, 18, 32, .9), 0 0 8px rgba(29, 18, 32, .75);
+}
 .presenter {
   font: 0.95rem/1.3 var(--font-caps);
   letter-spacing: .12em;
@@ -118,6 +129,9 @@ body {
 .spin-slow, .spin-back { transform-origin: 0 0; }
 .spin-slow { animation: spin var(--spin) linear infinite; }
 .spin-back { animation: spin var(--spin) linear infinite reverse; }
+/* the colour pulse in the poster's gradient: a registered property so it can animate */
+@property --pulse { syntax: "<percentage>"; inherits: false; initial-value: -200%; }
+@keyframes pulse { to { --pulse: 0%; } }
 @keyframes spin { to { transform: rotate(1turn); } }
 
 .epigraph {
@@ -148,7 +162,6 @@ body {
   letter-spacing: .2em;
   text-transform: uppercase;
   color: var(--paper);
-  text-shadow: none;
 }
 
 .begin {
@@ -204,11 +217,6 @@ body {
   text-shadow: 0 0 .45em var(--sign-glow), 0 0 1.2em var(--sign-glow);
   transition: color .3s, text-shadow .3s;
 }
-/* a rare way out of the maze, into another of the author's novels: an icier glow */
-.fragment-text a.sign.far {
-  --sign: var(--sign-far);
-  --sign-glow: var(--sign-far-glow);
-}
 .fragment-text a.sign:hover, .fragment-text a.sign:focus-visible {
   color: #fff7d6;
   text-shadow: 0 0 .5em var(--sign), 0 0 1.6em var(--sign);
@@ -231,10 +239,14 @@ body {
   .poster { padding: 1.5rem 1rem 2rem; border-width: 6px; }
   .corner { width: 3rem; height: 3rem; }
   .presenter, .epigraph, .billing { position: relative; }
+/* a soft ink halo keeps the pale lettering legible whichever colour pulses past */
+.presenter, .epigraph, .billing span, .begin {
+  text-shadow: 0 0 2px rgba(29, 18, 32, .9), 0 0 8px rgba(29, 18, 32, .75);
+}
 .presenter { margin: .5rem 1.5rem 0; font-size: .75rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .spin-slow, .spin-back, .begin { animation: none; }
+  .spin-slow, .spin-back, .begin, .poster { animation: none; }
   .cell-glow { transition: none; }
 }

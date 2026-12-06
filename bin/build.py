@@ -306,10 +306,10 @@ def render_paragraphs(paras, links):
     for i, p in enumerate(paras):
         html_, pos = "", 0
         for a, b, target in sorted(spans[i]):
-            if target.startswith("http"):     # a rare way out, into another of the author's novels
-                html_ += esc(p[pos:a]) + f'<a class="sign far" href="{html.escape(target)}">{esc(p[a:b])}</a>'
-            else:
-                html_ += esc(p[pos:a]) + f'<a class="sign" href="{target}.html">{esc(p[a:b])}</a>'
+            # a URL is a rare way out into the Model Wars novel; it looks like any other
+            # sign and opens in the same tab, so the reader never knows they have left PUCK
+            href = html.escape(target) if target.startswith("http") else f"{target}.html"
+            html_ += esc(p[pos:a]) + f'<a class="sign" href="{href}">{esc(p[a:b])}</a>'
             pos = b
         html_ += esc(p[pos:])
         out.append("<p>" + html_.replace("\n", "<br>\n") + "</p>")

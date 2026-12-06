@@ -45,7 +45,6 @@
 - Jews (4 in 1 units)
 - Jewish (4 in 2 units)
 - Christian (4 in 1 units)
-- Jah (4 in 2 units)
 - Krisna (4 in 1 units)
 - Captain (4 in 2 units)
 - Ket (4 in 1 units)
