@@ -30,8 +30,7 @@ HOME_EPIGRAPH = (
     "an ass, if he go about to expound this dream.",
     "A Midsummer Night’s Dream",
 )
-RING_TEXT = ("✦ THE BOOK OF NIGHT ✦ PAST THE WIT OF MAN TO SAY WHAT DREAM IT WAS "
-             "✦ LOOK AND YOU WILL SEE ✦ FROM WHERE THOSE FLEETING TOUCHES? ")
+RING_TEXT = "gate gate pāragate pārasaṃgate bodhi svāhā om ✦ " * 2
 FOOTER = f"PUCK © 1990 {AUTHOR}. All rights reserved."
 
 
@@ -109,24 +108,19 @@ def mandala_svg():
 </svg>"""
 
 
-def interlace(pid, ground, band, size=40):
-    """A woven Insular interlace tile: two ribbon families crossing on the
-    diagonals, over at one crossing and under at the other, each ribbon an
-    ink-edged band of pigment on a coloured ground."""
+def interlace(pid, ground, band, size=14):
+    """A faint woven ground: thin tone-on-tone diagonal threads, over and under."""
     t = size
-    diag = [(-5, -5, t + 5, t + 5), (-5, t - 5, 5, t + 5), (t - 5, -5, t + 5, 5)]
-    anti = [(-5, t / 2 + 5, t / 2 + 5, -5), (t / 2 - 5, t + 5, t + 5, t / 2 - 5)]
-    over = [(t * .75 - 6, t * .75 + 6, t * .75 + 6, t * .75 - 6)]   # anti-diagonal over at (3t/4, 3t/4)
+    diag = [(-2, -2, t + 2, t + 2), (-2, t - 2, 2, t + 2), (t - 2, -2, t + 2, 2)]
+    anti = [(-2, t / 2 + 2, t / 2 + 2, -2), (t / 2 - 2, t + 2, t + 2, t / 2 - 2)]
+    over = [(t * .75 - 2.5, t * .75 + 2.5, t * .75 + 2.5, t * .75 - 2.5)]
 
     def rib(segs):
-        out = ""
-        for x1, y1, x2, y2 in segs:
-            out += (f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="var(--ink)" stroke-width="{t * .26:.1f}"/>'
-                    f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{band}" stroke-width="{t * .14:.1f}"/>')
-        return out
-    return (f'<pattern id="{pid}" width="{t}" height="{t}" patternUnits="userSpaceOnUse" '
-            f'patternTransform="rotate(0)"><rect width="{t}" height="{t}" fill="{ground}"/>'
-            f'{rib(anti)}{rib(diag)}{rib(over)}</pattern>')
+        return "".join(f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{ground}" stroke-width="3"/>'
+                       f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{band}" stroke-width="1.4" '
+                       f'stroke-opacity=".28"/>' for x1, y1, x2, y2 in segs)
+    return (f'<pattern id="{pid}" width="{t}" height="{t}" patternUnits="userSpaceOnUse">'
+            f'<rect width="{t}" height="{t}" fill="{ground}"/>{rib(anti)}{rib(diag)}{rib(over)}</pattern>')
 
 
 # The PUCK title, drawn once by bin/make_kells_title.py (Insular majuscules with
@@ -134,10 +128,10 @@ def interlace(pid, ground, band, size=40):
 KELLS_TITLE = (ROOT / "graphics" / "kells-title.svg").read_text(encoding="utf-8")
 
 # Book of Kells pigments: each letter woven on its own ground
-KELLS_PATTERNS = (interlace("kells-1", "var(--verdigris)", "var(--gold)") +
-                  interlace("kells-2", "var(--purple)", "var(--gold)") +
-                  interlace("kells-3", "var(--indigo)", "var(--paper)") +
-                  interlace("kells-4", "var(--red)", "var(--gold)"))
+KELLS_PATTERNS = (interlace("kells-1", "var(--ink)", "var(--gold)") +
+                  interlace("kells-2", "var(--red)", "var(--paper)") +
+                  interlace("kells-3", "var(--ink)", "var(--gold)") +
+                  interlace("kells-4", "var(--red)", "var(--paper)"))
 
 
 def frame_corner(cls):
@@ -170,7 +164,7 @@ def index_page():
 <main class="poster">
   {corners}
   <p class="presenter">{esc(PRESENTER)}</p>
-  <svg class="title" viewBox="0 15 1000 335" role="img" aria-label="PUCK">
+  <svg class="title" viewBox="0 10 1000 395" role="img" aria-label="PUCK">
     <defs>{KELLS_PATTERNS}</defs>
     {KELLS_TITLE}
   </svg>

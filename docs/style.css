@@ -10,6 +10,11 @@
   --green: #1f9a70;        /* ... vibrates against viridian at a similar value */
   --green-deep: #17805c;
   --gold: #e9b52c;
+  /* gradient in the spaces between the poster's rings, centre to edge */
+  --between-1: #e9b52c;
+  --between-2: #e0702a;
+  --between-3: #1f9a70;
+  --between-4: #3b1f6b;
   --purple: #4a1f78;
   --red-deep: #b0281a;
   --indigo: #23306e;
@@ -38,8 +43,11 @@ body {
   margin: 1.5rem auto 0;
   padding: 2.2rem 2.5rem 2.5rem;
   /* Moscoso-style op-art ripples radiating from the emblem */
+  /* the rings stay; the spaces between them carry a gradient */
   background:
-    repeating-radial-gradient(circle at 50% 52%, var(--green) 0 9px, var(--green-deep) 9px 12px);
+    repeating-radial-gradient(circle at 50% 52%, transparent 0 9px, var(--green-deep) 9px 12px),
+    radial-gradient(circle at 50% 52%, var(--between-1) 0%, var(--between-2) 28%,
+                    var(--between-3) 52%, var(--between-4) 100%);
   border: 10px solid var(--paper);
   outline: 3px solid var(--red);
   outline-offset: -22px;
@@ -73,13 +81,13 @@ body {
 
 .title { display: block; width: 100%; height: auto; margin: .2rem 0 -.6rem; }
 /* Insular majuscules: interlace on pigment grounds, ink contour, red-lead dots */
-.kells-dots { fill: var(--red-dot); }
 .kells-ink { fill: var(--ink); }
 .kells-body.k1 { fill: url(#kells-1); }
 .kells-body.k2 { fill: url(#kells-2); }
 .kells-body.k3 { fill: url(#kells-3); }
 .kells-body.k4 { fill: url(#kells-4); }
-.kells-inline { fill: none; stroke: var(--gold); stroke-width: 2.5; }
+.kells-inline { fill: none; stroke: var(--gold); stroke-width: 1.5; }
+.kells-rule { fill: none; stroke: var(--paper); stroke-width: .8; opacity: .7; }
 
 .emblem {
   position: relative;
