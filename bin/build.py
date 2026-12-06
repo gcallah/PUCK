@@ -22,7 +22,7 @@ STATIC = ["style.css", "trip.js"]
 
 SITE_TITLE = "PUCK"
 AUTHOR = "Gene Callahan"
-FONTS_URL = ("https://fonts.googleapis.com/css2?family=Chicle&family=Federant&family=Metamorphous"
+FONTS_URL = ("https://fonts.googleapis.com/css2?family=Federant&family=Metamorphous"
              "&family=IM+Fell+English:ital@0;1&display=swap")
 PRESENTER = "The Parallel Universal Consciousness Kompany presents"
 HOME_EPIGRAPH = (
@@ -109,6 +109,37 @@ def mandala_svg():
 </svg>"""
 
 
+def interlace(pid, ground, band, size=40):
+    """A woven Insular interlace tile: two ribbon families crossing on the
+    diagonals, over at one crossing and under at the other, each ribbon an
+    ink-edged band of pigment on a coloured ground."""
+    t = size
+    diag = [(-5, -5, t + 5, t + 5), (-5, t - 5, 5, t + 5), (t - 5, -5, t + 5, 5)]
+    anti = [(-5, t / 2 + 5, t / 2 + 5, -5), (t / 2 - 5, t + 5, t + 5, t / 2 - 5)]
+    over = [(t * .75 - 6, t * .75 + 6, t * .75 + 6, t * .75 - 6)]   # anti-diagonal over at (3t/4, 3t/4)
+
+    def rib(segs):
+        out = ""
+        for x1, y1, x2, y2 in segs:
+            out += (f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="var(--ink)" stroke-width="{t * .26:.1f}"/>'
+                    f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{band}" stroke-width="{t * .14:.1f}"/>')
+        return out
+    return (f'<pattern id="{pid}" width="{t}" height="{t}" patternUnits="userSpaceOnUse" '
+            f'patternTransform="rotate(0)"><rect width="{t}" height="{t}" fill="{ground}"/>'
+            f'{rib(anti)}{rib(diag)}{rib(over)}</pattern>')
+
+
+# The PUCK title, drawn once by bin/make_kells_title.py (Insular majuscules with
+# ink contour and red-lead dots); fills come from the interlace patterns below.
+KELLS_TITLE = (ROOT / "graphics" / "kells-title.svg").read_text(encoding="utf-8")
+
+# Book of Kells pigments: each letter woven on its own ground
+KELLS_PATTERNS = (interlace("kells-1", "var(--verdigris)", "var(--gold)") +
+                  interlace("kells-2", "var(--purple)", "var(--gold)") +
+                  interlace("kells-3", "var(--indigo)", "var(--paper)") +
+                  interlace("kells-4", "var(--red)", "var(--gold)"))
+
+
 def frame_corner(cls):
     return f"""<svg class="corner {cls}" viewBox="0 0 100 100" aria-hidden="true">
   <path d="M4,96 V40 C4,18 18,4 40,4 H96 M16,96 V46 C16,28 28,16 46,16 H96
@@ -139,33 +170,16 @@ def index_page():
 <main class="poster">
   {corners}
   <p class="presenter">{esc(PRESENTER)}</p>
-  <svg class="title" viewBox="0 0 1000 345" role="img" aria-label="PUCK">
-    <defs>
-      <!-- split-fountain inking: flat bands, no blending -->
-      <linearGradient id="fountain" x1="0" y1="80" x2="0" y2="262" gradientUnits="userSpaceOnUse">
-        <stop offset="0" stop-color="var(--paper)"/><stop offset=".18" stop-color="var(--paper)"/>
-        <stop offset=".18" stop-color="var(--gold)"/><stop offset=".55" stop-color="var(--gold)"/>
-        <stop offset=".55" stop-color="var(--red)"/><stop offset="1" stop-color="var(--red)"/>
-      </linearGradient>
-      <filter id="organic" filterUnits="userSpaceOnUse" x="0" y="0" width="1000" height="345">
-        <feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="2" seed="11" result="n"/>
-        <feDisplacementMap in="SourceGraphic" in2="n" scale="10"/>
-      </filter>
-    </defs>
-    <g filter="url(#organic)" class="title-word">
-     <g transform="translate(0 262) scale(1 1.3) translate(0 -262)">
-      <text class="title-shadow" x="512" y="272" textLength="840" lengthAdjust="spacingAndGlyphs">PUCK</text>
-      <text class="title-fill" x="500" y="260" textLength="840" lengthAdjust="spacingAndGlyphs">PUCK</text>
-      <text class="title-highlight" x="494" y="253" textLength="840" lengthAdjust="spacingAndGlyphs">PUCK</text>
-     </g>
-    </g>
+  <svg class="title" viewBox="0 15 1000 335" role="img" aria-label="PUCK">
+    <defs>{KELLS_PATTERNS}</defs>
+    {KELLS_TITLE}
   </svg>
   <div class="emblem">
     <canvas class="fractal" aria-hidden="true"></canvas>
     {mandala_svg()}
   </div>
   <blockquote class="epigraph">{esc(quote)}<cite>{esc(cite)}</cite></blockquote>
-  <p class="billing"><span>a novel by</span> {esc(AUTHOR)}</p>
+  <p class="billing"><span>an interactive novel by</span> {esc(AUTHOR)}</p>
 </main>
 <footer class="colophon">{esc(FOOTER)}</footer>
 <script src="trip.js"></script>
