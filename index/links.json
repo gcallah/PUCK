@@ -1,0 +1,394 @@
+[
+ {
+  "term": "Ann",
+  "word": "Ann",
+  "from": "ch13-s5-p003-005",
+  "from_layer": 0,
+  "to": "ch17-s1-p018-018"
+ },
+ {
+  "term": "Book of Night",
+  "word": "Book of Night",
+  "from": "ch14-s1-p027-029",
+  "from_layer": 0,
+  "to": "ch10-s7-p013-014"
+ },
+ {
+  "term": "cloud",
+  "word": "clouds",
+  "from": "ch06-s2-p000-003",
+  "from_layer": 0,
+  "to": "ch10-s7-p013-014"
+ },
+ {
+  "term": "cloud",
+  "word": "clouds",
+  "from": "ch13-s5-p003-005",
+  "from_layer": 0,
+  "to": "ch15-s1-p015-015"
+ },
+ {
+  "term": "cloud",
+  "word": "fog",
+  "from": "ch16-s3-p007-028",
+  "from_layer": 0,
+  "to": "ch02-s2-p022-023"
+ },
+ {
+  "term": "Costa",
+  "word": "Costa",
+  "from": "ch02-s4-p005-007",
+  "from_layer": 0,
+  "to": "ch13-s4-p026-027"
+ },
+ {
+  "term": "Death Star",
+  "word": "Death Star",
+  "from": "ch09-s1-p021-039",
+  "from_layer": 0,
+  "to": "ch09-s1-p012-013"
+ },
+ {
+  "term": "dream",
+  "word": "dreams",
+  "from": "ch10-s7-p009-012",
+  "from_layer": 0,
+  "to": "ch16-s3-p006-006"
+ },
+ {
+  "term": "dream",
+  "word": "Dreams",
+  "from": "ch14-s1-p027-029",
+  "from_layer": 0,
+  "to": "ep-s2-p000-001"
+ },
+ {
+  "term": "dream",
+  "word": "dreams",
+  "from": "ch16-s3-p007-028",
+  "from_layer": 0,
+  "to": "ch17-s1-p053-057"
+ },
+ {
+  "term": "dream",
+  "word": "dream",
+  "from": "ch17-s1-p005-014",
+  "from_layer": 0,
+  "to": "ch15-s1-p020-020"
+ },
+ {
+  "term": "dream",
+  "word": "dream",
+  "from": "ch18-s1-p004-006",
+  "from_layer": 0,
+  "to": "ch17-s1-p053-057"
+ },
+ {
+  "term": "Ea",
+  "word": "Ea",
+  "from": "ch16-s3-p007-028",
+  "from_layer": 0,
+  "to": "ch10-s3-p001-001"
+ },
+ {
+  "term": "eye",
+  "word": "eyes",
+  "from": "ch04-s2-p030-044",
+  "from_layer": 0,
+  "to": "ch17-s2-p046-046"
+ },
+ {
+  "term": "eye",
+  "word": "eyes",
+  "from": "ch05-s1-p102-117",
+  "from_layer": 0,
+  "to": "ch10-s7-p009-012"
+ },
+ {
+  "term": "eye",
+  "word": "eye",
+  "from": "ch06-s2-p000-003",
+  "from_layer": 0,
+  "to": "ch04-s5-p006-007"
+ },
+ {
+  "term": "eye",
+  "word": "eyes",
+  "from": "ch10-s7-p009-012",
+  "from_layer": 0,
+  "to": "ch16-s4-p015-016"
+ },
+ {
+  "term": "eye",
+  "word": "eye",
+  "from": "ch12-s1-p003-005",
+  "from_layer": 0,
+  "to": "ch17-s2-p102-102"
+ },
+ {
+  "term": "eye",
+  "word": "eyes",
+  "from": "ch15-s1-p021-025",
+  "from_layer": 0,
+  "to": "ch04-s5-p006-007"
+ },
+ {
+  "term": "god",
+  "word": "god",
+  "from": "ch03-s8-p029-036",
+  "from_layer": 0,
+  "to": "ch14-s1-p027-029"
+ },
+ {
+  "term": "god",
+  "word": "God",
+  "from": "ch07-s1-p019-021",
+  "from_layer": 0,
+  "to": "ch10-s8-p010-010"
+ },
+ {
+  "term": "god",
+  "word": "Goddess",
+  "from": "ch08-s1-p004-007",
+  "from_layer": 0,
+  "to": "ch17-s2-p019-021"
+ },
+ {
+  "term": "god",
+  "word": "God",
+  "from": "ch10-s7-p009-012",
+  "from_layer": 0,
+  "to": "ch05-s4-p041-041"
+ },
+ {
+  "term": "god",
+  "word": "goddess",
+  "from": "ch11-s3-p056-065",
+  "from_layer": 0,
+  "to": "ch10-s7-p009-012"
+ },
+ {
+  "term": "god",
+  "word": "gods",
+  "from": "ch14-s1-p027-029",
+  "from_layer": 0,
+  "to": "ch10-s8-p010-010"
+ },
+ {
+  "term": "god",
+  "word": "gods",
+  "from": "ch17-s1-p005-014",
+  "from_layer": 0,
+  "to": "ch07-s1-p019-021"
+ },
+ {
+  "term": "Guanhumara",
+  "word": "Guanhumara",
+  "from": "ch03-s8-p029-036",
+  "from_layer": 0,
+  "to": "ch03-s5-p019-023"
+ },
+ {
+  "term": "Hartomes",
+  "word": "Hartomes",
+  "from": "ch02-s4-p005-007",
+  "from_layer": 0,
+  "to": "ch03-s3-p002-006"
+ },
+ {
+  "term": "Hartomes",
+  "word": "Hartomes",
+  "from": "ch03-s8-p029-036",
+  "from_layer": 0,
+  "to": "ch13-s1-p020-021"
+ },
+ {
+  "term": "mask",
+  "word": "masks",
+  "from": "ch04-s2-p030-044",
+  "from_layer": 0,
+  "to": "ch17-s2-p070-072"
+ },
+ {
+  "term": "mask",
+  "word": "masks",
+  "from": "ch11-s3-p056-065",
+  "from_layer": 0,
+  "to": "ch17-s2-p070-072"
+ },
+ {
+  "term": "mirror",
+  "word": "mirrors",
+  "from": "ch01-s1-p010-013",
+  "from_layer": 0,
+  "to": "ch16-s4-p011-011"
+ },
+ {
+  "term": "moon",
+  "word": "moon",
+  "from": "ch01-s1-p010-013",
+  "from_layer": 0,
+  "to": "ep-s2-p015-015"
+ },
+ {
+  "term": "moon",
+  "word": "moon",
+  "from": "ch10-s7-p009-012",
+  "from_layer": 0,
+  "to": "ch14-s1-p005-005"
+ },
+ {
+  "term": "moon",
+  "word": "Moon",
+  "from": "ch14-s1-p027-029",
+  "from_layer": 0,
+  "to": "ch05-s2-p015-017"
+ },
+ {
+  "term": "Morris",
+  "word": "Morris",
+  "from": "ch04-s2-p030-044",
+  "from_layer": 0,
+  "to": "ch14-s1-p007-008"
+ },
+ {
+  "term": "Morris",
+  "word": "Morris",
+  "from": "ch07-s1-p019-021",
+  "from_layer": 0,
+  "to": "ch15-s1-p039-040"
+ },
+ {
+  "term": "Morris",
+  "word": "Morris",
+  "from": "ch09-s1-p021-039",
+  "from_layer": 0,
+  "to": "ch04-s2-p020-024"
+ },
+ {
+  "term": "Morris",
+  "word": "Morris",
+  "from": "ch15-s1-p021-025",
+  "from_layer": 0,
+  "to": "ch16-s1-p048-048"
+ },
+ {
+  "term": "Morris",
+  "word": "Morris",
+  "from": "ch18-s1-p004-006",
+  "from_layer": 0,
+  "to": "ch17-s1-p049-052"
+ },
+ {
+  "term": "Puck",
+  "word": "puck",
+  "from": "ch17-s1-p005-014",
+  "from_layer": 0,
+  "to": "ch05-s3-p015-015"
+ },
+ {
+  "term": "Rudy",
+  "word": "Rudy",
+  "from": "ch18-s1-p004-006",
+  "from_layer": 0,
+  "to": "ch04-s3-p010-011"
+ },
+ {
+  "term": "schizophrenia",
+  "word": "schizophrenia",
+  "from": "ch13-s5-p003-005",
+  "from_layer": 0,
+  "to": "ch04-s2-p000-001"
+ },
+ {
+  "term": "sea",
+  "word": "waves",
+  "from": "ch01-s1-p010-013",
+  "from_layer": 0,
+  "to": "ch02-s3-p001-001"
+ },
+ {
+  "term": "sea",
+  "word": "waves",
+  "from": "ch06-s2-p000-003",
+  "from_layer": 0,
+  "to": "ch16-s1-p049-049"
+ },
+ {
+  "term": "sea",
+  "word": "sea",
+  "from": "ch13-s5-p003-005",
+  "from_layer": 0,
+  "to": "ch02-s2-p001-004"
+ },
+ {
+  "term": "sea",
+  "word": "waves",
+  "from": "ch16-s3-p007-028",
+  "from_layer": 0,
+  "to": "ch03-s7-p001-003"
+ },
+ {
+  "term": "shadow",
+  "word": "shadow",
+  "from": "ch11-s3-p056-065",
+  "from_layer": 0,
+  "to": "ch01-s1-p005-005"
+ },
+ {
+  "term": "star",
+  "word": "stars",
+  "from": "ch01-s1-p010-013",
+  "from_layer": 0,
+  "to": "ch14-s1-p014-014"
+ },
+ {
+  "term": "star",
+  "word": "stars",
+  "from": "ch05-s1-p102-117",
+  "from_layer": 0,
+  "to": "ch01-s1-p006-006"
+ },
+ {
+  "term": "star",
+  "word": "star",
+  "from": "ch06-s2-p000-003",
+  "from_layer": 0,
+  "to": "ep-s1-p026-029"
+ },
+ {
+  "term": "star",
+  "word": "stars",
+  "from": "ch15-s1-p021-025",
+  "from_layer": 0,
+  "to": "ch01-s1-p010-013"
+ },
+ {
+  "term": "star",
+  "word": "star",
+  "from": "ch17-s1-p005-014",
+  "from_layer": 0,
+  "to": "ch10-s8-p022-022"
+ },
+ {
+  "term": "Stella",
+  "word": "Stella",
+  "from": "ch15-s1-p021-025",
+  "from_layer": 0,
+  "to": "ch15-s1-p016-017"
+ },
+ {
+  "term": "Tuoath",
+  "word": "Tuoath",
+  "from": "ch03-s8-p029-036",
+  "from_layer": 0,
+  "to": "ch03-s1-p031-032"
+ },
+ {
+  "term": "void",
+  "word": "void",
+  "from": "ch11-s3-p056-065",
+  "from_layer": 0,
+  "to": "ch02-s1-p000-001"
+ }
+]
