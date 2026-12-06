@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
 """Rare links out of the maze into the Model Wars novel, *Let Us Make Us a Name*.
 
-    python3 bin/model_wars.py [--rate R] [--layers 0,1] [--seed S] [--dry-run]
+    python3 bin/model_wars.py [--rate R] [--seed S] [--dry-run]
 
-Sprinkles links onto existing pages: each page in the given layers that has an
+Sprinkles links onto existing pages: each page that has an
 indexed term not yet linked, with chance R (default 0.06), gets one extra link on an indexed term that the public Model Wars
 site also uses. The link lands on a paragraph there containing the same term,
 using a text-fragment URL (page.html#:~:text=...) so the browser scrolls to and
 highlights the passage. Only the PUBLIC site (gcallah/ModelWarsPublic) is used.
 
-link_pages.py imports far_link() from here for its --far option, so new layers
-also occasionally wander off.
+link_pages.py imports far_link() from here for its --far option, so as the web
+grows it also occasionally wanders off.
 """
 import argparse
 import html
@@ -94,17 +94,15 @@ def main():
     from link_pages import add_links
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[1])
     ap.add_argument("--rate", type=float, default=0.06)
-    ap.add_argument("--layers", default="0,1")
     ap.add_argument("--seed", type=int, default=2034)
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
     rng = random.Random(args.seed)
     terms = json.loads((ROOT / "index" / "terms.json").read_text(encoding="utf-8"))
-    layers = {int(x) for x in args.layers.split(",")}
     n = 0
     for path in sorted(PAGES.glob("*.md")):
         page = read_page(path)
-        if page["layer"] not in layers or any(t.startswith("http") for _, t in page["links"]):
+        if any(t.startswith("http") for _, t in page["links"]):
             continue
         text = "\n\n".join(page["paras"])
         linked = {t for t, _ in page["links"]}

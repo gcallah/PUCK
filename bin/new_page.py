@@ -20,7 +20,7 @@ def main(slug, section, first, last):
     if out.exists():
         sys.exit(f"{out.name} exists; edit it instead")
     PAGES.mkdir(exist_ok=True)
-    head = f"source: {slug}#{section}:{first}-{last}\nlayer: 0\n"
+    head = f"source: {slug}#{section}:{first}-{last}\n"
     out.write_text(head + "---\n" + "\n\n".join(paras[first:last + 1]) + "\n", encoding="utf-8")
     print(out.relative_to(PAGES.parent))
 

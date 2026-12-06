@@ -15,12 +15,14 @@
   const poster = document.querySelector(".poster");
   const glow = document.querySelector(".cell-glow");
   if (grid && poster) {
+    // each cell holds all its chapter's ways in; choose one per cell for this visit
+    const chosen = grid.cells.map(c => c && c.length ? c[Math.floor(Math.random() * c.length)] : null);
     const cellAt = (x, y) => {
       const r = poster.getBoundingClientRect();
       const clamp = (v, n) => Math.min(n - 1, Math.max(0, Math.floor(v * n)));
       const col = clamp((x - r.left) / r.width, grid.cols);
       const row = clamp((y - r.top) / r.height, grid.rows);
-      return { row, col, r, href: grid.cells[row * grid.cols + col] };
+      return { row, col, r, href: chosen[row * grid.cols + col] };
     };
     document.body.classList.add("has-regions");
     addEventListener("click", e => {

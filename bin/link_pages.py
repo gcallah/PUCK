@@ -1,22 +1,23 @@
 #!/usr/bin/env python3
-"""Grow the semiotic maze by one layer.
+"""Grow the web of fragments: give links to pages that need them.
 
-    python3 bin/link_pages.py [--layer N] [--per-page K] [--seed S] [--dry-run]
+    python3 bin/link_pages.py [--limit N] [--per-page K] [--seed S] [--dry-run] [pages...]
 
-For every page in pages/ at layer N (default: the shallowest layer with unlinked
-pages) that has fewer links than its quota (--per-page, fewer on short pages, at
-least 2), find terms from index/terms.json that occur in its text. For each, pick
-another place in the novel that *happens* to contain the same term: chance decides
-whether it is far away, in the same chapter (--near), or the next paragraph; and
-sometimes (--loop) it is a page that already exists, so links run backwards and
-form loops. A new place is excerpted as a new page at layer N+1 (no links of its
-own yet). Each link is a line
+The site is one web of textual fragments, entered anywhere and followed anywhere.
+Every page in pages/ with fewer links than its quota (--per-page, fewer on short
+pages, at least 2) gets more: find terms from index/terms.json in its text, and for
+each pick another place in the novel that *happens* to contain the same term.
+Chance decides whether that place is far away, in the same chapter (--near), or the
+next paragraph; sometimes (--loop) it is a page already in the web, so links run
+back on themselves and form loops; very rarely (--far) it leaves for a passage in
+the Model Wars novel. A place not yet on a page becomes a new page, which gets its
+own links on a later run. Each link is a line
 
-    link: <term> -> <page name>
+    link: <term> -> <page name or URL>
 
-in the source page's header. build.py turns the first occurrence of the term in
-the page into a link. Re-running tops pages up; run it again to grow the next layer.
-Every page also leads back to the mandala, so no loop is ever a trap.
+in the page's header; build.py turns the first occurrence of the term into a link.
+Name pages on the command line to link only those; --limit caps how many pages one
+run links. Every page also leads back to the mandala, so no loop is ever a trap.
 """
 import argparse
 import json
@@ -52,10 +53,10 @@ def covered(pages):
     return out
 
 
-def write_page(slug, sec, first, last, layer):
+def write_page(slug, sec, first, last):
     paras = section_paragraphs(slug, sec)[first:last + 1]
     name = page_name(slug, sec, first, last)
-    head = f"source: {slug}#{sec}:{first}-{last}\nlayer: {layer}\n"
+    head = f"source: {slug}#{sec}:{first}-{last}\n"
     (PAGES / f"{name}.md").write_text(head + "---\n" + "\n\n".join(paras) + "\n", encoding="utf-8")
     return name
 
@@ -73,7 +74,6 @@ def quota(page, per_page, density):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[1])
-    ap.add_argument("--layer", type=int, help="layer to link (default: shallowest with unlinked pages)")
     ap.add_argument("--per-page", type=int, default=8, help="most links on one page")
     ap.add_argument("--density", type=int, default=30, help="at most one link per this many words")
     ap.add_argument("--loop", type=float, default=0.3,
@@ -83,23 +83,19 @@ def main():
     ap.add_argument("--far", type=float, default=0.02,
                     help="chance a link leaves the maze for a passage in the Model Wars novel")
     ap.add_argument("--seed", type=int, default=1990)
+    ap.add_argument("--limit", type=int, help="link at most this many pages in one run")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("pages", nargs="*", help="only link these pages (names without .md)")
     args = ap.parse_args()
     rng = random.Random(args.seed)
 
     pages = [read_page(p) for p in sorted(PAGES.glob("*.md"))]
-    if args.layer is not None:
-        layer = args.layer
-    else:
-        todo = sorted({p["layer"] for p in pages if not p["links"]})
-        if not todo:
-            sys.exit("nothing to link")
-        layer = todo[0]
-    # pages at this layer that are below their quota (so re-running tops pages up)
-    sources = [p for p in pages if p["layer"] == layer
-               and len(p["links"]) < quota(p, args.per_page, args.density)]
+    sources = [p for p in pages if len(p["links"]) < quota(p, args.per_page, args.density)
+               and (not args.pages or p["name"] in args.pages)]
+    if args.limit:
+        sources = sources[:args.limit]
     if not sources:
-        sys.exit(f"layer {layer}: every page has its links")
+        sys.exit("every page has its links")
     held = covered(pages)
     slugs = unit_slugs()
     made = 0
@@ -156,7 +152,7 @@ def main():
                     last += 1
                 target = page_name(slug, sec, i, last)
                 if not args.dry_run:
-                    write_page(slug, sec, i, last, layer + 1)
+                    write_page(slug, sec, i, last)
                 for j in range(i, last + 1):
                     held[(slug, sec, j)] = target
                 made += 1
@@ -167,8 +163,9 @@ def main():
         page["links"] += links
         if links and not args.dry_run:
             add_links(PAGES / f"{page['name']}.md", links)
-    thin = [p["name"] for p in pages if p["layer"] == layer and len(p["links"]) < 2]
-    print(f"layer {layer} -> {layer + 1}: {made} new pages"
+    unlinked = sum(1 for p in pages if not p["links"]) + made
+    thin = [p["name"] for p in sources if len(p["links"]) < 2]
+    print(f"linked {len(sources)} pages; {made} new pages; {unlinked} pages still without links"
           + (f"; fewer than 2 ways on from: {', '.join(thin)}" if thin else ""))
 
 
