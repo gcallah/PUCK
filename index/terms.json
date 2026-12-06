@@ -1,0 +1,513 @@
+[
+ {
+  "term": "Morris",
+  "kind": "name",
+  "gloss": "Dr. Morris Fitzmaurice, scientist who cured schizophrenia; the 'you' of the San Francisco prologue.",
+  "source": "",
+  "variants": [
+   "Fitzmaurice",
+   "Morrises"
+  ],
+  "see": [
+   "Puck",
+   "Ann"
+  ]
+ },
+ {
+  "term": "Hartomes",
+  "kind": "name",
+  "gloss": "Mercenary held in Solyp Tower in the world of Ea.",
+  "source": "",
+  "variants": [],
+  "see": [
+   "Costa",
+   "Solyp Tower"
+  ]
+ },
+ {
+  "term": "Costa",
+  "kind": "name",
+  "gloss": "Hartomes' fellow mercenary; later Lord Mayor of Hurdlesford.",
+  "source": "",
+  "variants": [],
+  "see": [
+   "Hartomes"
+  ]
+ },
+ {
+  "term": "Seth",
+  "kind": "name",
+  "gloss": "Wizard manipulating Aimota.",
+  "source": "Seth/Set, Egyptian god of chaos (likely)",
+  "variants": [],
+  "see": [
+   "Zehuti"
+  ]
+ },
+ {
+  "term": "Zehuti",
+  "kind": "name",
+  "gloss": "",
+  "source": "Djehuti = Thoth, Egyptian god of writing and wisdom (likely)",
+  "variants": [],
+  "see": [
+   "Seth"
+  ]
+ },
+ {
+  "term": "Aimota",
+  "kind": "name",
+  "gloss": "Chief Priestess of Tun.",
+  "source": "",
+  "variants": [],
+  "see": [
+   "Tun"
+  ]
+ },
+ {
+  "term": "Tun",
+  "kind": "name",
+  "gloss": "Deity worshipped in Aimota's temples.",
+  "source": "",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Stella",
+  "kind": "name",
+  "gloss": "",
+  "source": "'Stella Blue', Grateful Dead song quoted near the end (likely)",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Esiro",
+  "kind": "name",
+  "gloss": "Duke Esiro of the Leth Forest.",
+  "source": "",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Guanhumara",
+  "kind": "name",
+  "gloss": "",
+  "source": "Guanhumara: Geoffrey of Monmouth's Latin name for Guinevere (likely)",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Artios",
+  "kind": "name",
+  "gloss": "",
+  "source": "Artio, Celtic bear goddess; cf. Arthur (guess)",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Ann",
+  "kind": "name",
+  "gloss": "Morris's wife.",
+  "source": "",
+  "variants": [],
+  "see": [
+   "Isa",
+   "Rudy"
+  ]
+ },
+ {
+  "term": "Isa",
+  "kind": "name",
+  "gloss": "Morris and Ann's daughter.",
+  "source": "",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Rudy",
+  "kind": "name",
+  "gloss": "Morris and Ann's son.",
+  "source": "",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Doc Block",
+  "kind": "name",
+  "gloss": "Morris's friend and co-worker; propounder of the Block Principle.",
+  "source": "",
+  "variants": [
+   "Doc",
+   "Block Principle"
+  ],
+  "see": []
+ },
+ {
+  "term": "Tom",
+  "kind": "name",
+  "gloss": "",
+  "source": "",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Ea",
+  "kind": "place",
+  "gloss": "The fantasy world.",
+  "source": "Ea, Babylonian god of water and wisdom; cf. Le Guin's Earthsea (guess)",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Tuoath",
+  "kind": "place",
+  "gloss": "Kingdom in Ea.",
+  "source": "Tuatha Dé Danann, Irish mythic race (likely; 'Danann' also appears)",
+  "variants": [
+   "Tuoathian",
+   "Tuoathians"
+  ],
+  "see": [
+   "Danann"
+  ]
+ },
+ {
+  "term": "Danann",
+  "kind": "people",
+  "gloss": "",
+  "source": "Tuatha Dé Danann, Irish mythology",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Albayon",
+  "kind": "place",
+  "gloss": "",
+  "source": "Albion, old name for Britain (likely)",
+  "variants": [
+   "Albayonian"
+  ],
+  "see": []
+ },
+ {
+  "term": "Asuralf",
+  "kind": "people",
+  "gloss": "",
+  "source": "asura (Hindu demon) + alf/elf (guess)",
+  "variants": [
+   "Asuralfs"
+  ],
+  "see": [
+   "Uthralf"
+  ]
+ },
+ {
+  "term": "Uthralf",
+  "kind": "name",
+  "gloss": "",
+  "source": "",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Angra",
+  "kind": "name",
+  "gloss": "",
+  "source": "Angra Mainyu (Ahriman), Zoroastrian destructive spirit (likely)",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Melchisedec",
+  "kind": "name",
+  "gloss": "",
+  "source": "Melchizedek, priest-king in Genesis 14 and Hebrews",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Benway",
+  "kind": "name",
+  "gloss": "",
+  "source": "Dr. Benway, William S. Burroughs, Naked Lunch (likely)",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Conmee",
+  "kind": "name",
+  "gloss": "",
+  "source": "Father Conmee, Joyce, Ulysses / A Portrait of the Artist (likely)",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Kernan",
+  "kind": "name",
+  "gloss": "",
+  "source": "Tom Kernan, Joyce, Dubliners ('Grace') / Ulysses (likely)",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Embla",
+  "kind": "name",
+  "gloss": "",
+  "source": "Embla, first woman in Norse myth",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Oxhaumphauser",
+  "kind": "name",
+  "gloss": "Professor whose voice interrupts chapter VI's word-play.",
+  "source": "",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Solyp Tower",
+  "kind": "place",
+  "gloss": "Where Hartomes is held captive.",
+  "source": "",
+  "variants": [
+   "Solyp"
+  ],
+  "see": [
+   "tower"
+  ]
+ },
+ {
+  "term": "Simdemon",
+  "kind": "place",
+  "gloss": "Beach below Solyp Tower.",
+  "source": "",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Hurdlesford",
+  "kind": "place",
+  "gloss": "Town of which Costa becomes Lord Mayor.",
+  "source": "",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Leth Forest",
+  "kind": "place",
+  "gloss": "",
+  "source": "Lethe, river of forgetting (guess)",
+  "variants": [
+   "Leth"
+  ],
+  "see": []
+ },
+ {
+  "term": "Norwalk",
+  "kind": "place",
+  "gloss": "Real-world place in the Morris frame.",
+  "source": "",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Copenhagen",
+  "kind": "place",
+  "gloss": "Real-world place in the Morris frame.",
+  "source": "",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Exeter",
+  "kind": "place",
+  "gloss": "Real-world place in the Morris frame.",
+  "source": "",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "San Francisco",
+  "kind": "place",
+  "gloss": "Real-world place in the Morris frame.",
+  "source": "",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Manhattan",
+  "kind": "place",
+  "gloss": "Real-world place in the Morris frame.",
+  "source": "",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Prague",
+  "kind": "place",
+  "gloss": "Real-world place in the Morris frame.",
+  "source": "",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Puck you",
+  "kind": "lexicon",
+  "gloss": "Morris's curse; the title's sign turned into an expletive.",
+  "source": "Puck, A Midsummer Night's Dream; 'Fuck you'",
+  "variants": [
+   "Puck you all"
+  ],
+  "see": [
+   "Puck"
+  ]
+ },
+ {
+  "term": "fargin",
+  "kind": "lexicon",
+  "gloss": "Mock-curse.",
+  "source": "Johnny Dangerously (1984, Michael Keaton): 'fargin iceholes'",
+  "variants": [
+   "farg",
+   "fargin'",
+   "Fargin'"
+  ],
+  "see": []
+ },
+ {
+  "term": "Block Principle",
+  "kind": "lexicon",
+  "gloss": "No situation is so bad that a police officer cannot make it worse.",
+  "source": "",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Puck",
+  "kind": "motif",
+  "gloss": "Shakespeare's trickster spirit; title, curse and frame.",
+  "source": "A Midsummer Night's Dream",
+  "variants": [
+   "Robin Goodfellow",
+   "Hobgoblin"
+  ],
+  "see": []
+ },
+ {
+  "term": "tower",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "towers"
+  ],
+  "see": [
+   "Solyp Tower"
+  ]
+ },
+ {
+  "term": "dream",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "dreams",
+   "dreamed",
+   "dreaming",
+   "dreamt",
+   "dreamer",
+   "dreamers"
+  ],
+  "see": []
+ },
+ {
+  "term": "shadow",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "shadows",
+   "shadowed",
+   "shadowy"
+  ],
+  "see": []
+ },
+ {
+  "term": "mirror",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "mirrors"
+  ],
+  "see": []
+ },
+ {
+  "term": "cloud",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "clouds",
+   "fog",
+   "mist",
+   "snow",
+   "snowfall"
+  ],
+  "see": []
+ },
+ {
+  "term": "sea",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "seas",
+   "ocean",
+   "waves"
+  ],
+  "see": []
+ },
+ {
+  "term": "eye",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "eyes",
+   "Eye"
+  ],
+  "see": []
+ },
+ {
+  "term": "schizophrenia",
+  "kind": "motif",
+  "gloss": "Morris's cure; the divided self.",
+  "source": "",
+  "variants": [
+   "schizophrenic",
+   "schizophrenics"
+  ],
+  "see": []
+ },
+ {
+  "term": "ether",
+  "kind": "motif",
+  "gloss": "Morris's binge drug; also the luminiferous medium.",
+  "source": "",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "photon",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "photons",
+   "photonic"
+  ],
+  "see": []
+ }
+]

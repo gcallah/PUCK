@@ -1,0 +1,186 @@
+[
+ {
+  "slug": "front-matter",
+  "file": "00-front-matter.md",
+  "kind": "front",
+  "number": null,
+  "title": "Front Matter",
+  "part": null
+ },
+ {
+  "slug": "prologue",
+  "file": "01-prologue.md",
+  "kind": "interlude",
+  "number": null,
+  "title": "Prologue",
+  "part": null
+ },
+ {
+  "slug": "i-the-tower",
+  "file": "02-i-the-tower.md",
+  "kind": "chapter",
+  "number": "I",
+  "title": "The Tower",
+  "part": "Part I"
+ },
+ {
+  "slug": "ii-the-elder",
+  "file": "03-ii-the-elder.md",
+  "kind": "chapter",
+  "number": "II",
+  "title": "The Elder",
+  "part": null
+ },
+ {
+  "slug": "iii-change",
+  "file": "04-iii-change.md",
+  "kind": "chapter",
+  "number": "III",
+  "title": "Change",
+  "part": null
+ },
+ {
+  "slug": "iv-life-smiles-on-the-rich-and-famous",
+  "file": "05-iv-life-smiles-on-the-rich-and-famous.md",
+  "kind": "chapter",
+  "number": "IV",
+  "title": "Life Smiles on the Rich and Famous",
+  "part": "Part II"
+ },
+ {
+  "slug": "v-welcome-to-the-jungle-life",
+  "file": "06-v-welcome-to-the-jungle-life.md",
+  "kind": "chapter",
+  "number": "V",
+  "title": "Welcome to the Jungle Life",
+  "part": null
+ },
+ {
+  "slug": "vi-fun-for-all",
+  "file": "07-vi-fun-for-all.md",
+  "kind": "chapter",
+  "number": "VI",
+  "title": "Fun for All",
+  "part": null
+ },
+ {
+  "slug": "vii-the-daze-of-our-lives",
+  "file": "08-vii-the-daze-of-our-lives.md",
+  "kind": "chapter",
+  "number": "VII",
+  "title": "The Daze of Our Lives",
+  "part": null
+ },
+ {
+  "slug": "viii-take-me-out-to-the-ball-game-taddy",
+  "file": "09-viii-take-me-out-to-the-ball-game-taddy.md",
+  "kind": "chapter",
+  "number": "VIII",
+  "title": "Take Me Out to the Ball Game, Taddy",
+  "part": null
+ },
+ {
+  "slug": "ix-bombs-away",
+  "file": "10-ix-bombs-away.md",
+  "kind": "chapter",
+  "number": "IX",
+  "title": "Bombs Away!",
+  "part": null
+ },
+ {
+  "slug": "intermission",
+  "file": "11-intermission.md",
+  "kind": "interlude",
+  "number": null,
+  "title": "Intermission",
+  "part": null
+ },
+ {
+  "slug": "x-shifting-sands",
+  "file": "12-x-shifting-sands.md",
+  "kind": "chapter",
+  "number": "X",
+  "title": "Shifting Sands",
+  "part": "Part III"
+ },
+ {
+  "slug": "xi-waking-up-is-hard-to-do",
+  "file": "13-xi-waking-up-is-hard-to-do.md",
+  "kind": "chapter",
+  "number": "XI",
+  "title": "Waking Up is Hard to Do",
+  "part": null
+ },
+ {
+  "slug": "xii-the-cave-of-the-ice-queen",
+  "file": "14-xii-the-cave-of-the-ice-queen.md",
+  "kind": "chapter",
+  "number": "XII",
+  "title": "The Cave of the Ice Queen",
+  "part": null
+ },
+ {
+  "slug": "xiii-a-little-help-from-my-friends",
+  "file": "15-xiii-a-little-help-from-my-friends.md",
+  "kind": "chapter",
+  "number": "XIII",
+  "title": "A Little Help From My Friends",
+  "part": null
+ },
+ {
+  "slug": "xiv-ungud",
+  "file": "16-xiv-ungud.md",
+  "kind": "chapter",
+  "number": "XIV",
+  "title": "Ungud",
+  "part": null
+ },
+ {
+  "slug": "xv-octopet-for-tenderfeet",
+  "file": "17-xv-octopet-for-tenderfeet.md",
+  "kind": "chapter",
+  "number": "XV",
+  "title": "Octopet for Tenderfeet",
+  "part": null
+ },
+ {
+  "slug": "xvi-comes-a-time",
+  "file": "18-xvi-comes-a-time.md",
+  "kind": "chapter",
+  "number": "XVI",
+  "title": "Comes a Time",
+  "part": "Part IV"
+ },
+ {
+  "slug": "xvii-home-at-last",
+  "file": "19-xvii-home-at-last.md",
+  "kind": "chapter",
+  "number": "XVII",
+  "title": "Home at Last",
+  "part": null
+ },
+ {
+  "slug": "xviii-dreams",
+  "file": "20-xviii-dreams.md",
+  "kind": "chapter",
+  "number": "XVIII",
+  "title": "Dreams",
+  "part": null
+ },
+ {
+  "slug": "epilogue",
+  "file": "21-epilogue.md",
+  "kind": "interlude",
+  "number": null,
+  "title": "Epilogue",
+  "part": null
+ },
+ {
+  "slug": "appendix-a",
+  "file": "22-appendix-a.md",
+  "kind": "appendix",
+  "number": null,
+  "title": "Appendix A",
+  "part": null
+ }
+]

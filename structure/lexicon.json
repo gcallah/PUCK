@@ -1,0 +1,2048 @@
+[
+ {
+  "token": "Morris",
+  "count": 474,
+  "units": 13,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 99,
+   "xvii-home-at-last": 89,
+   "v-welcome-to-the-jungle-life": 59,
+   "xvi-comes-a-time": 55,
+   "xv-octopet-for-tenderfeet": 37,
+   "xiv-ungud": 33,
+   "vii-the-daze-of-our-lives": 31,
+   "vi-fun-for-all": 24,
+   "ix-bombs-away": 22,
+   "xiii-a-little-help-from-my-friends": 10,
+   "viii-take-me-out-to-the-ball-game-taddy": 9,
+   "prologue": 3,
+   "xviii-dreams": 3
+  }
+ },
+ {
+  "token": "Hartomes",
+  "count": 301,
+  "units": 8,
+  "by_unit": {
+   "iii-change": 107,
+   "ii-the-elder": 52,
+   "xiii-a-little-help-from-my-friends": 44,
+   "x-shifting-sands": 43,
+   "xvi-comes-a-time": 20,
+   "xv-octopet-for-tenderfeet": 14,
+   "i-the-tower": 12,
+   "epilogue": 9
+  }
+ },
+ {
+  "token": "Costa",
+  "count": 193,
+  "units": 8,
+  "by_unit": {
+   "ii-the-elder": 47,
+   "iii-change": 43,
+   "xiii-a-little-help-from-my-friends": 33,
+   "xv-octopet-for-tenderfeet": 22,
+   "epilogue": 17,
+   "xvi-comes-a-time": 14,
+   "x-shifting-sands": 10,
+   "i-the-tower": 7
+  }
+ },
+ {
+  "token": "Seth",
+  "count": 131,
+  "units": 10,
+  "by_unit": {
+   "ii-the-elder": 27,
+   "iii-change": 27,
+   "xvi-comes-a-time": 19,
+   "i-the-tower": 18,
+   "x-shifting-sands": 16,
+   "xiii-a-little-help-from-my-friends": 11,
+   "xi-waking-up-is-hard-to-do": 5,
+   "intermission": 3,
+   "xv-octopet-for-tenderfeet": 3,
+   "prologue": 2
+  }
+ },
+ {
+  "token": "Stella",
+  "count": 128,
+  "units": 9,
+  "by_unit": {
+   "xv-octopet-for-tenderfeet": 39,
+   "xvi-comes-a-time": 30,
+   "xiv-ungud": 26,
+   "i-the-tower": 8,
+   "ii-the-elder": 8,
+   "iii-change": 5,
+   "xiii-a-little-help-from-my-friends": 5,
+   "epilogue": 4,
+   "x-shifting-sands": 3
+  }
+ },
+ {
+  "token": "Esiro",
+  "count": 103,
+  "units": 6,
+  "by_unit": {
+   "xi-waking-up-is-hard-to-do": 57,
+   "xii-the-cave-of-the-ice-queen": 25,
+   "iii-change": 11,
+   "xvi-comes-a-time": 4,
+   "intermission": 3,
+   "xiii-a-little-help-from-my-friends": 3
+  }
+ },
+ {
+  "token": "Guanhumara",
+  "count": 97,
+  "units": 6,
+  "by_unit": {
+   "x-shifting-sands": 37,
+   "iii-change": 30,
+   "xiii-a-little-help-from-my-friends": 14,
+   "xvi-comes-a-time": 9,
+   "epilogue": 4,
+   "xv-octopet-for-tenderfeet": 3
+  }
+ },
+ {
+  "token": "Tom",
+  "count": 79,
+  "units": 8,
+  "by_unit": {
+   "vii-the-daze-of-our-lives": 22,
+   "xvi-comes-a-time": 15,
+   "v-welcome-to-the-jungle-life": 11,
+   "viii-take-me-out-to-the-ball-game-taddy": 10,
+   "vi-fun-for-all": 8,
+   "xvii-home-at-last": 7,
+   "iv-life-smiles-on-the-rich-and-famous": 5,
+   "ix-bombs-away": 1
+  }
+ },
+ {
+  "token": "Artios",
+  "count": 74,
+  "units": 6,
+  "by_unit": {
+   "x-shifting-sands": 28,
+   "iii-change": 23,
+   "xiii-a-little-help-from-my-friends": 10,
+   "xvi-comes-a-time": 6,
+   "epilogue": 4,
+   "xv-octopet-for-tenderfeet": 3
+  }
+ },
+ {
+  "token": "Ann",
+  "count": 65,
+  "units": 8,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 43,
+   "xvii-home-at-last": 11,
+   "vi-fun-for-all": 3,
+   "epilogue": 3,
+   "xiii-a-little-help-from-my-friends": 2,
+   "v-welcome-to-the-jungle-life": 1,
+   "xvi-comes-a-time": 1,
+   "xviii-dreams": 1
+  }
+ },
+ {
+  "token": "Ea",
+  "count": 63,
+  "units": 10,
+  "by_unit": {
+   "x-shifting-sands": 12,
+   "xvi-comes-a-time": 11,
+   "i-the-tower": 9,
+   "iii-change": 8,
+   "xi-waking-up-is-hard-to-do": 6,
+   "xiii-a-little-help-from-my-friends": 6,
+   "xiv-ungud": 6,
+   "xv-octopet-for-tenderfeet": 2,
+   "epilogue": 2,
+   "ii-the-elder": 1
+  }
+ },
+ {
+  "token": "Tuoath",
+  "count": 51,
+  "units": 8,
+  "by_unit": {
+   "iii-change": 25,
+   "xiii-a-little-help-from-my-friends": 6,
+   "xvi-comes-a-time": 6,
+   "x-shifting-sands": 5,
+   "epilogue": 4,
+   "xv-octopet-for-tenderfeet": 3,
+   "i-the-tower": 1,
+   "xiv-ungud": 1
+  }
+ },
+ {
+  "token": "Zehuti",
+  "count": 45,
+  "units": 4,
+  "by_unit": {
+   "xvi-comes-a-time": 39,
+   "xiv-ungud": 3,
+   "xv-octopet-for-tenderfeet": 2,
+   "iii-change": 1
+  }
+ },
+ {
+  "token": "Albayon",
+  "count": 36,
+  "units": 6,
+  "by_unit": {
+   "xiii-a-little-help-from-my-friends": 14,
+   "iii-change": 6,
+   "xi-waking-up-is-hard-to-do": 6,
+   "xvi-comes-a-time": 6,
+   "ii-the-elder": 2,
+   "xv-octopet-for-tenderfeet": 2
+  }
+ },
+ {
+  "token": "Naegar",
+  "count": 35,
+  "units": 6,
+  "by_unit": {
+   "xi-waking-up-is-hard-to-do": 17,
+   "iii-change": 8,
+   "xiii-a-little-help-from-my-friends": 4,
+   "xvi-comes-a-time": 4,
+   "i-the-tower": 1,
+   "ii-the-elder": 1
+  }
+ },
+ {
+  "token": "Jast",
+  "count": 32,
+  "units": 2,
+  "by_unit": {
+   "iii-change": 22,
+   "x-shifting-sands": 10
+  }
+ },
+ {
+  "token": "Shogar",
+  "count": 30,
+  "units": 3,
+  "by_unit": {
+   "ii-the-elder": 27,
+   "iii-change": 2,
+   "xiii-a-little-help-from-my-friends": 1
+  }
+ },
+ {
+  "token": "Angra",
+  "count": 29,
+  "units": 4,
+  "by_unit": {
+   "xi-waking-up-is-hard-to-do": 18,
+   "iii-change": 6,
+   "xvi-comes-a-time": 4,
+   "xiii-a-little-help-from-my-friends": 1
+  }
+ },
+ {
+  "token": "Jim",
+  "count": 29,
+  "units": 4,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 22,
+   "iv-life-smiles-on-the-rich-and-famous": 3,
+   "epilogue": 3,
+   "xvii-home-at-last": 1
+  }
+ },
+ {
+  "token": "Bhanessa",
+  "count": 29,
+  "units": 2,
+  "by_unit": {
+   "xi-waking-up-is-hard-to-do": 23,
+   "xiii-a-little-help-from-my-friends": 6
+  }
+ },
+ {
+  "token": "Inapatua",
+  "count": 27,
+  "units": 2,
+  "by_unit": {
+   "xiv-ungud": 26,
+   "xv-octopet-for-tenderfeet": 1
+  }
+ },
+ {
+  "token": "Render",
+  "count": 26,
+  "units": 6,
+  "by_unit": {
+   "i-the-tower": 13,
+   "x-shifting-sands": 8,
+   "iii-change": 2,
+   "ii-the-elder": 1,
+   "xv-octopet-for-tenderfeet": 1,
+   "xvi-comes-a-time": 1
+  }
+ },
+ {
+  "token": "Asuralf",
+  "count": 24,
+  "units": 6,
+  "by_unit": {
+   "xvi-comes-a-time": 7,
+   "i-the-tower": 6,
+   "x-shifting-sands": 6,
+   "xii-the-cave-of-the-ice-queen": 2,
+   "xiii-a-little-help-from-my-friends": 2,
+   "ii-the-elder": 1
+  }
+ },
+ {
+  "token": "Neprow",
+  "count": 24,
+  "units": 2,
+  "by_unit": {
+   "iii-change": 12,
+   "x-shifting-sands": 12
+  }
+ },
+ {
+  "token": "Temuir",
+  "count": 24,
+  "units": 5,
+  "by_unit": {
+   "iii-change": 9,
+   "xiii-a-little-help-from-my-friends": 6,
+   "x-shifting-sands": 4,
+   "xvi-comes-a-time": 4,
+   "epilogue": 1
+  }
+ },
+ {
+  "token": "Norwalk",
+  "count": 21,
+  "units": 2,
+  "by_unit": {
+   "xvii-home-at-last": 17,
+   "iv-life-smiles-on-the-rich-and-famous": 4
+  }
+ },
+ {
+  "token": "Fitzmaurice",
+  "count": 19,
+  "units": 6,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 7,
+   "xvii-home-at-last": 7,
+   "iv-life-smiles-on-the-rich-and-famous": 2,
+   "prologue": 1,
+   "vii-the-daze-of-our-lives": 1,
+   "viii-take-me-out-to-the-ball-game-taddy": 1
+  }
+ },
+ {
+  "token": "Uthralf",
+  "count": 18,
+  "units": 7,
+  "by_unit": {
+   "xvi-comes-a-time": 4,
+   "i-the-tower": 3,
+   "x-shifting-sands": 3,
+   "xiii-a-little-help-from-my-friends": 3,
+   "ii-the-elder": 2,
+   "xii-the-cave-of-the-ice-queen": 2,
+   "xv-octopet-for-tenderfeet": 1
+  }
+ },
+ {
+  "token": "Miome",
+  "count": 18,
+  "units": 5,
+  "by_unit": {
+   "epilogue": 8,
+   "iii-change": 4,
+   "xiii-a-little-help-from-my-friends": 3,
+   "x-shifting-sands": 2,
+   "xvi-comes-a-time": 1
+  }
+ },
+ {
+  "token": "Neref",
+  "count": 17,
+  "units": 4,
+  "by_unit": {
+   "ii-the-elder": 11,
+   "iii-change": 4,
+   "x-shifting-sands": 1,
+   "xiii-a-little-help-from-my-friends": 1
+  }
+ },
+ {
+  "token": "Lorea",
+  "count": 15,
+  "units": 2,
+  "by_unit": {
+   "ii-the-elder": 14,
+   "iii-change": 1
+  }
+ },
+ {
+  "token": "Tuoathians",
+  "count": 15,
+  "units": 4,
+  "by_unit": {
+   "iii-change": 9,
+   "x-shifting-sands": 2,
+   "xi-waking-up-is-hard-to-do": 2,
+   "xv-octopet-for-tenderfeet": 2
+  }
+ },
+ {
+  "token": "Copenhagen",
+  "count": 15,
+  "units": 5,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 7,
+   "vi-fun-for-all": 3,
+   "viii-take-me-out-to-the-ball-game-taddy": 2,
+   "xvii-home-at-last": 2,
+   "xvi-comes-a-time": 1
+  }
+ },
+ {
+  "token": "Harry",
+  "count": 14,
+  "units": 2,
+  "by_unit": {
+   "vii-the-daze-of-our-lives": 10,
+   "iv-life-smiles-on-the-rich-and-famous": 4
+  }
+ },
+ {
+  "token": "Bannik",
+  "count": 14,
+  "units": 1,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 14
+  }
+ },
+ {
+  "token": "Benway",
+  "count": 14,
+  "units": 2,
+  "by_unit": {
+   "xvii-home-at-last": 13,
+   "xvi-comes-a-time": 1
+  }
+ },
+ {
+  "token": "Exeter",
+  "count": 13,
+  "units": 4,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 7,
+   "xvii-home-at-last": 3,
+   "vii-the-daze-of-our-lives": 2,
+   "xiv-ungud": 1
+  }
+ },
+ {
+  "token": "Arced",
+  "count": 12,
+  "units": 7,
+  "by_unit": {
+   "iii-change": 3,
+   "xiii-a-little-help-from-my-friends": 3,
+   "xvi-comes-a-time": 2,
+   "x-shifting-sands": 1,
+   "xi-waking-up-is-hard-to-do": 1,
+   "xii-the-cave-of-the-ice-queen": 1,
+   "xv-octopet-for-tenderfeet": 1
+  }
+ },
+ {
+  "token": "Isa",
+  "count": 12,
+  "units": 4,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 7,
+   "xviii-dreams": 3,
+   "vi-fun-for-all": 1,
+   "xvii-home-at-last": 1
+  }
+ },
+ {
+  "token": "Birfolg",
+  "count": 11,
+  "units": 2,
+  "by_unit": {
+   "iii-change": 10,
+   "x-shifting-sands": 1
+  }
+ },
+ {
+  "token": "Albayonian",
+  "count": 11,
+  "units": 3,
+  "by_unit": {
+   "xiii-a-little-help-from-my-friends": 8,
+   "xvi-comes-a-time": 2,
+   "iii-change": 1
+  }
+ },
+ {
+  "token": "Morrises",
+  "count": 11,
+  "units": 1,
+  "by_unit": {
+   "ix-bombs-away": 11
+  }
+ },
+ {
+  "token": "Aimota",
+  "count": 9,
+  "units": 5,
+  "by_unit": {
+   "prologue": 4,
+   "i-the-tower": 2,
+   "ii-the-elder": 1,
+   "iii-change": 1,
+   "xvi-comes-a-time": 1
+  }
+ },
+ {
+  "token": "Hi",
+  "count": 9,
+  "units": 5,
+  "by_unit": {
+   "xvii-home-at-last": 5,
+   "ii-the-elder": 1,
+   "v-welcome-to-the-jungle-life": 1,
+   "vii-the-daze-of-our-lives": 1,
+   "ix-bombs-away": 1
+  }
+ },
+ {
+  "token": "Tuoathian",
+  "count": 9,
+  "units": 4,
+  "by_unit": {
+   "iii-change": 4,
+   "x-shifting-sands": 3,
+   "xiii-a-little-help-from-my-friends": 1,
+   "epilogue": 1
+  }
+ },
+ {
+  "token": "Washington",
+  "count": 9,
+  "units": 2,
+  "by_unit": {
+   "xvii-home-at-last": 8,
+   "v-welcome-to-the-jungle-life": 1
+  }
+ },
+ {
+  "token": "Guido",
+  "count": 9,
+  "units": 3,
+  "by_unit": {
+   "viii-take-me-out-to-the-ball-game-taddy": 5,
+   "vi-fun-for-all": 3,
+   "vii-the-daze-of-our-lives": 1
+  }
+ },
+ {
+  "token": "Danann",
+  "count": 9,
+  "units": 2,
+  "by_unit": {
+   "xi-waking-up-is-hard-to-do": 8,
+   "xiii-a-little-help-from-my-friends": 1
+  }
+ },
+ {
+  "token": "Thessalia",
+  "count": 8,
+  "units": 4,
+  "by_unit": {
+   "ii-the-elder": 3,
+   "iii-change": 3,
+   "i-the-tower": 1,
+   "x-shifting-sands": 1
+  }
+ },
+ {
+  "token": "Asja",
+  "count": 8,
+  "units": 4,
+  "by_unit": {
+   "iii-change": 5,
+   "x-shifting-sands": 1,
+   "xiii-a-little-help-from-my-friends": 1,
+   "xvi-comes-a-time": 1
+  }
+ },
+ {
+  "token": "Syzvuravni",
+  "count": 8,
+  "units": 1,
+  "by_unit": {
+   "xii-the-cave-of-the-ice-queen": 8
+  }
+ },
+ {
+  "token": "Tun",
+  "count": 7,
+  "units": 3,
+  "by_unit": {
+   "i-the-tower": 4,
+   "xi-waking-up-is-hard-to-do": 2,
+   "prologue": 1
+  }
+ },
+ {
+  "token": "Benuit",
+  "count": 7,
+  "units": 4,
+  "by_unit": {
+   "xvi-comes-a-time": 3,
+   "xv-octopet-for-tenderfeet": 2,
+   "iii-change": 1,
+   "xiv-ungud": 1
+  }
+ },
+ {
+  "token": "Rudy",
+  "count": 7,
+  "units": 3,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 4,
+   "xviii-dreams": 2,
+   "xvi-comes-a-time": 1
+  }
+ },
+ {
+  "token": "Das",
+  "count": 7,
+  "units": 1,
+  "by_unit": {
+   "vi-fun-for-all": 7
+  }
+ },
+ {
+  "token": "Melchisedec",
+  "count": 7,
+  "units": 1,
+  "by_unit": {
+   "xvii-home-at-last": 7
+  }
+ },
+ {
+  "token": "Yngu",
+  "count": 6,
+  "units": 4,
+  "by_unit": {
+   "xiv-ungud": 3,
+   "ii-the-elder": 1,
+   "iii-change": 1,
+   "xii-the-cave-of-the-ice-queen": 1
+  }
+ },
+ {
+  "token": "Jesus",
+  "count": 6,
+  "units": 3,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 3,
+   "vii-the-daze-of-our-lives": 2,
+   "v-welcome-to-the-jungle-life": 1
+  }
+ },
+ {
+  "token": "Christ",
+  "count": 6,
+  "units": 3,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 4,
+   "v-welcome-to-the-jungle-life": 1,
+   "vii-the-daze-of-our-lives": 1
+  }
+ },
+ {
+  "token": "Oto",
+  "count": 6,
+  "units": 2,
+  "by_unit": {
+   "viii-take-me-out-to-the-ball-game-taddy": 4,
+   "v-welcome-to-the-jungle-life": 2
+  }
+ },
+ {
+  "token": "Buddha",
+  "count": 6,
+  "units": 2,
+  "by_unit": {
+   "xvi-comes-a-time": 5,
+   "vii-the-daze-of-our-lives": 1
+  }
+ },
+ {
+  "token": "Catholic",
+  "count": 6,
+  "units": 1,
+  "by_unit": {
+   "vii-the-daze-of-our-lives": 6
+  }
+ },
+ {
+  "token": "Garam",
+  "count": 6,
+  "units": 1,
+  "by_unit": {
+   "viii-take-me-out-to-the-ball-game-taddy": 6
+  }
+ },
+ {
+  "token": "San",
+  "count": 5,
+  "units": 4,
+  "by_unit": {
+   "prologue": 2,
+   "v-welcome-to-the-jungle-life": 1,
+   "vi-fun-for-all": 1,
+   "xvii-home-at-last": 1
+  }
+ },
+ {
+  "token": "Francisco",
+  "count": 5,
+  "units": 4,
+  "by_unit": {
+   "prologue": 2,
+   "v-welcome-to-the-jungle-life": 1,
+   "vi-fun-for-all": 1,
+   "xvii-home-at-last": 1
+  }
+ },
+ {
+  "token": "Asuralfs",
+  "count": 5,
+  "units": 4,
+  "by_unit": {
+   "x-shifting-sands": 2,
+   "i-the-tower": 1,
+   "xiii-a-little-help-from-my-friends": 1,
+   "epilogue": 1
+  }
+ },
+ {
+  "token": "Uxlan",
+  "count": 5,
+  "units": 1,
+  "by_unit": {
+   "ii-the-elder": 5
+  }
+ },
+ {
+  "token": "Amal",
+  "count": 5,
+  "units": 1,
+  "by_unit": {
+   "iii-change": 5
+  }
+ },
+ {
+  "token": "York",
+  "count": 5,
+  "units": 5,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 1,
+   "v-welcome-to-the-jungle-life": 1,
+   "viii-take-me-out-to-the-ball-game-taddy": 1,
+   "xvii-home-at-last": 1,
+   "epilogue": 1
+  }
+ },
+ {
+  "token": "Italian",
+  "count": 5,
+  "units": 3,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 2,
+   "xvii-home-at-last": 2,
+   "vii-the-daze-of-our-lives": 1
+  }
+ },
+ {
+  "token": "Fellini",
+  "count": 5,
+  "units": 2,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 4,
+   "xvii-home-at-last": 1
+  }
+ },
+ {
+  "token": "Kernan",
+  "count": 5,
+  "units": 4,
+  "by_unit": {
+   "xvii-home-at-last": 2,
+   "iv-life-smiles-on-the-rich-and-famous": 1,
+   "v-welcome-to-the-jungle-life": 1,
+   "vii-the-daze-of-our-lives": 1
+  }
+ },
+ {
+  "token": "Helen",
+  "count": 5,
+  "units": 1,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 5
+  }
+ },
+ {
+  "token": "Ahem",
+  "count": 5,
+  "units": 3,
+  "by_unit": {
+   "vi-fun-for-all": 3,
+   "vii-the-daze-of-our-lives": 1,
+   "xvii-home-at-last": 1
+  }
+ },
+ {
+  "token": "Rumford",
+  "count": 5,
+  "units": 1,
+  "by_unit": {
+   "ix-bombs-away": 5
+  }
+ },
+ {
+  "token": "Martin",
+  "count": 5,
+  "units": 2,
+  "by_unit": {
+   "epilogue": 4,
+   "xvii-home-at-last": 1
+  }
+ },
+ {
+  "token": "Leth",
+  "count": 4,
+  "units": 4,
+  "by_unit": {
+   "iii-change": 1,
+   "intermission": 1,
+   "xi-waking-up-is-hard-to-do": 1,
+   "xvi-comes-a-time": 1
+  }
+ },
+ {
+  "token": "Hello",
+  "count": 4,
+  "units": 3,
+  "by_unit": {
+   "vi-fun-for-all": 2,
+   "iv-life-smiles-on-the-rich-and-famous": 1,
+   "x-shifting-sands": 1
+  }
+ },
+ {
+  "token": "Orion",
+  "count": 4,
+  "units": 2,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 3,
+   "vii-the-daze-of-our-lives": 1
+  }
+ },
+ {
+  "token": "Prague",
+  "count": 4,
+  "units": 1,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 4
+  }
+ },
+ {
+  "token": "Jews",
+  "count": 4,
+  "units": 1,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 4
+  }
+ },
+ {
+  "token": "Jewish",
+  "count": 4,
+  "units": 2,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 3,
+   "vii-the-daze-of-our-lives": 1
+  }
+ },
+ {
+  "token": "Christian",
+  "count": 4,
+  "units": 1,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 4
+  }
+ },
+ {
+  "token": "Oxhaumphauser",
+  "count": 4,
+  "units": 3,
+  "by_unit": {
+   "vi-fun-for-all": 2,
+   "vii-the-daze-of-our-lives": 1,
+   "ix-bombs-away": 1
+  }
+ },
+ {
+  "token": "Jah",
+  "count": 4,
+  "units": 2,
+  "by_unit": {
+   "xvii-home-at-last": 3,
+   "vii-the-daze-of-our-lives": 1
+  }
+ },
+ {
+  "token": "Krisna",
+  "count": 4,
+  "units": 1,
+  "by_unit": {
+   "vii-the-daze-of-our-lives": 4
+  }
+ },
+ {
+  "token": "Captain",
+  "count": 4,
+  "units": 2,
+  "by_unit": {
+   "ix-bombs-away": 3,
+   "xvii-home-at-last": 1
+  }
+ },
+ {
+  "token": "Ket",
+  "count": 4,
+  "units": 1,
+  "by_unit": {
+   "ix-bombs-away": 4
+  }
+ },
+ {
+  "token": "Hapless",
+  "count": 4,
+  "units": 1,
+  "by_unit": {
+   "ix-bombs-away": 4
+  }
+ },
+ {
+  "token": "Conmee",
+  "count": 4,
+  "units": 2,
+  "by_unit": {
+   "x-shifting-sands": 3,
+   "xiii-a-little-help-from-my-friends": 1
+  }
+ },
+ {
+  "token": "Zumat",
+  "count": 4,
+  "units": 1,
+  "by_unit": {
+   "x-shifting-sands": 4
+  }
+ },
+ {
+  "token": "Lesa",
+  "count": 4,
+  "units": 1,
+  "by_unit": {
+   "x-shifting-sands": 4
+  }
+ },
+ {
+  "token": "Hovath",
+  "count": 4,
+  "units": 1,
+  "by_unit": {
+   "xi-waking-up-is-hard-to-do": 4
+  }
+ },
+ {
+  "token": "Clemen",
+  "count": 4,
+  "units": 1,
+  "by_unit": {
+   "xiii-a-little-help-from-my-friends": 4
+  }
+ },
+ {
+  "token": "Aldathron",
+  "count": 4,
+  "units": 1,
+  "by_unit": {
+   "xiii-a-little-help-from-my-friends": 4
+  }
+ },
+ {
+  "token": "Laurie",
+  "count": 4,
+  "units": 1,
+  "by_unit": {
+   "xvii-home-at-last": 4
+  }
+ },
+ {
+  "token": "Graphic",
+  "count": 3,
+  "units": 2,
+  "by_unit": {
+   "vii-the-daze-of-our-lives": 2,
+   "front-matter": 1
+  }
+ },
+ {
+  "token": "David",
+  "count": 3,
+  "units": 3,
+  "by_unit": {
+   "front-matter": 1,
+   "ix-bombs-away": 1,
+   "xvii-home-at-last": 1
+  }
+ },
+ {
+  "token": "Siannan",
+  "count": 3,
+  "units": 2,
+  "by_unit": {
+   "i-the-tower": 2,
+   "ii-the-elder": 1
+  }
+ },
+ {
+  "token": "Pyrus",
+  "count": 3,
+  "units": 2,
+  "by_unit": {
+   "ii-the-elder": 2,
+   "xvi-comes-a-time": 1
+  }
+ },
+ {
+  "token": "Hurdlesford",
+  "count": 3,
+  "units": 2,
+  "by_unit": {
+   "epilogue": 2,
+   "ii-the-elder": 1
+  }
+ },
+ {
+  "token": "Chismar",
+  "count": 3,
+  "units": 1,
+  "by_unit": {
+   "iii-change": 3
+  }
+ },
+ {
+  "token": "Hindani",
+  "count": 3,
+  "units": 3,
+  "by_unit": {
+   "iii-change": 1,
+   "xiii-a-little-help-from-my-friends": 1,
+   "epilogue": 1
+  }
+ },
+ {
+  "token": "Godhead",
+  "count": 3,
+  "units": 2,
+  "by_unit": {
+   "vii-the-daze-of-our-lives": 2,
+   "iii-change": 1
+  }
+ },
+ {
+  "token": "Emirseve",
+  "count": 3,
+  "units": 2,
+  "by_unit": {
+   "iii-change": 2,
+   "xi-waking-up-is-hard-to-do": 1
+  }
+ },
+ {
+  "token": "Manhattan",
+  "count": 3,
+  "units": 3,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 1,
+   "vi-fun-for-all": 1,
+   "viii-take-me-out-to-the-ball-game-taddy": 1
+  }
+ },
+ {
+  "token": "St",
+  "count": 3,
+  "units": 1,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 3
+  }
+ },
+ {
+  "token": "John",
+  "count": 3,
+  "units": 2,
+  "by_unit": {
+   "xvii-home-at-last": 2,
+   "iv-life-smiles-on-the-rich-and-famous": 1
+  }
+ },
+ {
+  "token": "Bronx",
+  "count": 3,
+  "units": 1,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 3
+  }
+ },
+ {
+  "token": "Nobel",
+  "count": 3,
+  "units": 2,
+  "by_unit": {
+   "vii-the-daze-of-our-lives": 2,
+   "iv-life-smiles-on-the-rich-and-famous": 1
+  }
+ },
+ {
+  "token": "Hmmm",
+  "count": 3,
+  "units": 3,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 1,
+   "v-welcome-to-the-jungle-life": 1,
+   "xvii-home-at-last": 1
+  }
+ },
+ {
+  "token": "Charles",
+  "count": 3,
+  "units": 2,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 2,
+   "v-welcome-to-the-jungle-life": 1
+  }
+ },
+ {
+  "token": "Tony",
+  "count": 3,
+  "units": 1,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 3
+  }
+ },
+ {
+  "token": "Robinson",
+  "count": 3,
+  "units": 1,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 3
+  }
+ },
+ {
+  "token": "Joan",
+  "count": 3,
+  "units": 1,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 3
+  }
+ },
+ {
+  "token": "Roger",
+  "count": 3,
+  "units": 1,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 3
+  }
+ },
+ {
+  "token": "Nebet",
+  "count": 3,
+  "units": 1,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 3
+  }
+ },
+ {
+  "token": "June",
+  "count": 3,
+  "units": 2,
+  "by_unit": {
+   "xvii-home-at-last": 2,
+   "v-welcome-to-the-jungle-life": 1
+  }
+ },
+ {
+  "token": "Franz",
+  "count": 3,
+  "units": 1,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 3
+  }
+ },
+ {
+  "token": "Romans",
+  "count": 3,
+  "units": 1,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 3
+  }
+ },
+ {
+  "token": "Cabala",
+  "count": 3,
+  "units": 1,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 3
+  }
+ },
+ {
+  "token": "German",
+  "count": 3,
+  "units": 3,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 1,
+   "vii-the-daze-of-our-lives": 1,
+   "xvii-home-at-last": 1
+  }
+ },
+ {
+  "token": "Sophia",
+  "count": 3,
+  "units": 1,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 3
+  }
+ },
+ {
+  "token": "Hrumphf",
+  "count": 3,
+  "units": 1,
+  "by_unit": {
+   "vi-fun-for-all": 3
+  }
+ },
+ {
+  "token": "Russell",
+  "count": 3,
+  "units": 2,
+  "by_unit": {
+   "vi-fun-for-all": 2,
+   "ix-bombs-away": 1
+  }
+ },
+ {
+  "token": "Maroni",
+  "count": 3,
+  "units": 3,
+  "by_unit": {
+   "vi-fun-for-all": 1,
+   "vii-the-daze-of-our-lives": 1,
+   "viii-take-me-out-to-the-ball-game-taddy": 1
+  }
+ },
+ {
+  "token": "Friday",
+  "count": 3,
+  "units": 2,
+  "by_unit": {
+   "xvi-comes-a-time": 2,
+   "vi-fun-for-all": 1
+  }
+ },
+ {
+  "token": "Rastafari",
+  "count": 3,
+  "units": 2,
+  "by_unit": {
+   "vii-the-daze-of-our-lives": 2,
+   "xvii-home-at-last": 1
+  }
+ },
+ {
+  "token": "Allah",
+  "count": 3,
+  "units": 2,
+  "by_unit": {
+   "vii-the-daze-of-our-lives": 2,
+   "xii-the-cave-of-the-ice-queen": 1
+  }
+ },
+ {
+  "token": "Eddie",
+  "count": 3,
+  "units": 2,
+  "by_unit": {
+   "vii-the-daze-of-our-lives": 2,
+   "xvii-home-at-last": 1
+  }
+ },
+ {
+  "token": "Dick",
+  "count": 3,
+  "units": 2,
+  "by_unit": {
+   "viii-take-me-out-to-the-ball-game-taddy": 2,
+   "vii-the-daze-of-our-lives": 1
+  }
+ },
+ {
+  "token": "Ga",
+  "count": 3,
+  "units": 2,
+  "by_unit": {
+   "vii-the-daze-of-our-lives": 2,
+   "viii-take-me-out-to-the-ball-game-taddy": 1
+  }
+ },
+ {
+  "token": "Director",
+  "count": 3,
+  "units": 1,
+  "by_unit": {
+   "vii-the-daze-of-our-lives": 3
+  }
+ },
+ {
+  "token": "Ix",
+  "count": 3,
+  "units": 1,
+  "by_unit": {
+   "viii-take-me-out-to-the-ball-game-taddy": 3
+  }
+ },
+ {
+  "token": "Runner",
+  "count": 3,
+  "units": 3,
+  "by_unit": {
+   "viii-take-me-out-to-the-ball-game-taddy": 1,
+   "ix-bombs-away": 1,
+   "xvi-comes-a-time": 1
+  }
+ },
+ {
+  "token": "Guidance",
+  "count": 3,
+  "units": 2,
+  "by_unit": {
+   "x-shifting-sands": 2,
+   "xvii-home-at-last": 1
+  }
+ },
+ {
+  "token": "Nepthy",
+  "count": 3,
+  "units": 2,
+  "by_unit": {
+   "xi-waking-up-is-hard-to-do": 2,
+   "xii-the-cave-of-the-ice-queen": 1
+  }
+ },
+ {
+  "token": "Aitlantea",
+  "count": 3,
+  "units": 1,
+  "by_unit": {
+   "xiii-a-little-help-from-my-friends": 3
+  }
+ },
+ {
+  "token": "Mt",
+  "count": 3,
+  "units": 2,
+  "by_unit": {
+   "xvi-comes-a-time": 2,
+   "xv-octopet-for-tenderfeet": 1
+  }
+ },
+ {
+  "token": "Siddhartha",
+  "count": 3,
+  "units": 1,
+  "by_unit": {
+   "xvi-comes-a-time": 3
+  }
+ },
+ {
+  "token": "Gloria",
+  "count": 3,
+  "units": 1,
+  "by_unit": {
+   "xvii-home-at-last": 3
+  }
+ },
+ {
+  "token": "Rodriguez",
+  "count": 3,
+  "units": 1,
+  "by_unit": {
+   "xvii-home-at-last": 3
+  }
+ },
+ {
+  "token": "Rowayton",
+  "count": 3,
+  "units": 1,
+  "by_unit": {
+   "xvii-home-at-last": 3
+  }
+ },
+ {
+  "token": "Santucci",
+  "count": 3,
+  "units": 1,
+  "by_unit": {
+   "xvii-home-at-last": 3
+  }
+ },
+ {
+  "token": "Julie",
+  "count": 3,
+  "units": 1,
+  "by_unit": {
+   "xvii-home-at-last": 3
+  }
+ },
+ {
+  "token": "Holgar",
+  "count": 3,
+  "units": 1,
+  "by_unit": {
+   "xvii-home-at-last": 3
+  }
+ },
+ {
+  "token": "Callahan",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "front-matter": 1,
+   "xvii-home-at-last": 1
+  }
+ },
+ {
+  "token": "Ed",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "front-matter": 1,
+   "v-welcome-to-the-jungle-life": 1
+  }
+ },
+ {
+  "token": "Wilton",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "front-matter": 1,
+   "xvii-home-at-last": 1
+  }
+ },
+ {
+  "token": "El",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "prologue": 1,
+   "xvii-home-at-last": 1
+  }
+ },
+ {
+  "token": "Svartheim",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "i-the-tower": 1,
+   "x-shifting-sands": 1
+  }
+ },
+ {
+  "token": "Ovic",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "ii-the-elder": 1,
+   "xiv-ungud": 1
+  }
+ },
+ {
+  "token": "Evidently",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "ii-the-elder": 1,
+   "xi-waking-up-is-hard-to-do": 1
+  }
+ },
+ {
+  "token": "Manannan",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "iii-change": 1,
+   "x-shifting-sands": 1
+  }
+ },
+ {
+  "token": "Menelvagor",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "iii-change": 1,
+   "intermission": 1
+  }
+ },
+ {
+  "token": "Albayonians",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "iii-change": 1,
+   "xiii-a-little-help-from-my-friends": 1
+  }
+ },
+ {
+  "token": "Indian",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 1,
+   "xvii-home-at-last": 1
+  }
+ },
+ {
+  "token": "Paul",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 2
+  }
+ },
+ {
+  "token": "Jamaica",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 1,
+   "xvii-home-at-last": 1
+  }
+ },
+ {
+  "token": "Inchinn",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 1,
+   "intermission": 1
+  }
+ },
+ {
+  "token": "Bolg",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 1,
+   "intermission": 1
+  }
+ },
+ {
+  "token": "Duan",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 1,
+   "intermission": 1
+  }
+ },
+ {
+  "token": "Fuil",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 1,
+   "intermission": 1
+  }
+ },
+ {
+  "token": "Scamhog",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 1,
+   "intermission": 1
+  }
+ },
+ {
+  "token": "Triuch",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 1,
+   "intermission": 1
+  }
+ },
+ {
+  "token": "Thomas",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 2
+  }
+ },
+ {
+  "token": "Maria",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 2
+  }
+ },
+ {
+  "token": "Snatches",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 1,
+   "xiii-a-little-help-from-my-friends": 1
+  }
+ },
+ {
+  "token": "Jehovah",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 1,
+   "vii-the-daze-of-our-lives": 1
+  }
+ },
+ {
+  "token": "Abraham",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 1,
+   "v-welcome-to-the-jungle-life": 1
+  }
+ },
+ {
+  "token": "Judaism",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 1,
+   "vii-the-daze-of-our-lives": 1
+  }
+ },
+ {
+  "token": "African",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 1,
+   "xvii-home-at-last": 1
+  }
+ },
+ {
+  "token": "Wesleyan",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 2
+  }
+ },
+ {
+  "token": "Calf",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "iv-life-smiles-on-the-rich-and-famous": 1,
+   "viii-take-me-out-to-the-ball-game-taddy": 1
+  }
+ },
+ {
+  "token": "Unfortunately",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 1,
+   "viii-take-me-out-to-the-ball-game-taddy": 1
+  }
+ },
+ {
+  "token": "Greenwich",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 2
+  }
+ },
+ {
+  "token": "Inc",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 2
+  }
+ },
+ {
+  "token": "Pacific",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 1,
+   "ix-bombs-away": 1
+  }
+ },
+ {
+  "token": "January",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 1,
+   "vi-fun-for-all": 1
+  }
+ },
+ {
+  "token": "Monday",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 1,
+   "xvi-comes-a-time": 1
+  }
+ },
+ {
+  "token": "California",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 1,
+   "vii-the-daze-of-our-lives": 1
+  }
+ },
+ {
+  "token": "Russian",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 2
+  }
+ },
+ {
+  "token": "Russians",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 2
+  }
+ },
+ {
+  "token": "America",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 1,
+   "xiv-ungud": 1
+  }
+ },
+ {
+  "token": "Czechoslovakia",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 2
+  }
+ },
+ {
+  "token": "Nazi",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 2
+  }
+ },
+ {
+  "token": "Galilean",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 2
+  }
+ },
+ {
+  "token": "Wah",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "v-welcome-to-the-jungle-life": 2
+  }
+ },
+ {
+  "token": "Interestingly",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "vii-the-daze-of-our-lives": 1,
+   "viii-take-me-out-to-the-ball-game-taddy": 1
+  }
+ },
+ {
+  "token": "Scientology",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "vii-the-daze-of-our-lives": 2
+  }
+ },
+ {
+  "token": "Rastaman",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "vii-the-daze-of-our-lives": 2
+  }
+ },
+ {
+  "token": "Gabriel",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "vii-the-daze-of-our-lives": 2
+  }
+ },
+ {
+  "token": "Runners",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "vii-the-daze-of-our-lives": 2
+  }
+ },
+ {
+  "token": "George",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "vii-the-daze-of-our-lives": 2
+  }
+ },
+ {
+  "token": "Qwxyl",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "viii-take-me-out-to-the-ball-game-taddy": 2
+  }
+ },
+ {
+  "token": "Alpha",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "viii-take-me-out-to-the-ball-game-taddy": 2
+  }
+ },
+ {
+  "token": "Omega",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "viii-take-me-out-to-the-ball-game-taddy": 2
+  }
+ },
+ {
+  "token": "Julya",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "x-shifting-sands": 2
+  }
+ },
+ {
+  "token": "Madame",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "xi-waking-up-is-hard-to-do": 1,
+   "appendix-a": 1
+  }
+ },
+ {
+  "token": "Jonzo",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "xi-waking-up-is-hard-to-do": 2
+  }
+ },
+ {
+  "token": "Rainyu",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "xi-waking-up-is-hard-to-do": 2
+  }
+ },
+ {
+  "token": "Highness",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "xi-waking-up-is-hard-to-do": 2
+  }
+ },
+ {
+  "token": "Unlikely",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "xiii-a-little-help-from-my-friends": 1,
+   "appendix-a": 1
+  }
+ },
+ {
+  "token": "Inis",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "xiii-a-little-help-from-my-friends": 2
+  }
+ },
+ {
+  "token": "Saint",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "xvi-comes-a-time": 2
+  }
+ },
+ {
+  "token": "Pilgrim",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "xvi-comes-a-time": 2
+  }
+ },
+ {
+  "token": "Eblana",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "xvi-comes-a-time": 2
+  }
+ },
+ {
+  "token": "Babylon",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "xvi-comes-a-time": 2
+  }
+ },
+ {
+  "token": "Hispanic",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "xvii-home-at-last": 2
+  }
+ },
+ {
+  "token": "Scaring",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "xvii-home-at-last": 2
+  }
+ },
+ {
+  "token": "Wednesday",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "xvii-home-at-last": 2
+  }
+ },
+ {
+  "token": "Afro",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "xvii-home-at-last": 2
+  }
+ },
+ {
+  "token": "Indians",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "xvii-home-at-last": 2
+  }
+ },
+ {
+  "token": "Boulevard",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "xvii-home-at-last": 2
+  }
+ },
+ {
+  "token": "Mayor",
+  "count": 2,
+  "units": 2,
+  "by_unit": {
+   "xvii-home-at-last": 1,
+   "epilogue": 1
+  }
+ },
+ {
+  "token": "Gail",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "xvii-home-at-last": 2
+  }
+ },
+ {
+  "token": "Althea",
+  "count": 2,
+  "units": 1,
+  "by_unit": {
+   "epilogue": 2
+  }
+ }
+]

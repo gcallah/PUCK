@@ -1,0 +1,1576 @@
+[
+ {
+  "id": "front-matter#0",
+  "slug": "front-matter",
+  "section": "0",
+  "paragraphs": 10,
+  "words": 145,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "PUCK",
+  "motifs": {
+   "puck": 1,
+   "mind": 1,
+   "death": 1
+  }
+ },
+ {
+  "id": "prologue#1",
+  "slug": "prologue",
+  "section": "1",
+  "paragraphs": 33,
+  "words": 993,
+  "voice": "second-person",
+  "you_per_1000": 37.3,
+  "second_person_paragraphs": [
+   1,
+   2,
+   3,
+   4,
+   7,
+   8,
+   9,
+   17,
+   21,
+   31,
+   32
+  ],
+  "opening": "Awake, and you see before you a world, substantial, ineluctable. In bright sunshine forms, oak growing in park, a family of ducks on a pond.",
+  "motifs": {
+   "dream": 1,
+   "eye/look": 14,
+   "sea/water": 7,
+   "cloud/fog/snow": 7,
+   "shadow": 3,
+   "puck": 4,
+   "mind": 1,
+   "drugs": 3,
+   "computing": 6,
+   "light": 2
+  }
+ },
+ {
+  "id": "prologue#2",
+  "slug": "prologue",
+  "section": "2",
+  "paragraphs": 12,
+  "words": 408,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "In the infinite halls and caverns of the universe whirl and spin countless worlds of numberless beings ceaselessly weaving dream nets, spinn",
+  "motifs": {
+   "dream": 1,
+   "eye/look": 1,
+   "sea/water": 1,
+   "mind": 4,
+   "money": 2
+  }
+ },
+ {
+  "id": "i-the-tower#1",
+  "slug": "i-the-tower",
+  "section": "1",
+  "paragraphs": 19,
+  "words": 1928,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "Months now (six? seven?) Hartomes had dwelt captive in Solyp Tower, watching, through his narrow slit of a window, watching the waves lap at",
+  "motifs": {
+   "tower": 1,
+   "dream": 1,
+   "eye/look": 18,
+   "sea/water": 8,
+   "cloud/fog/snow": 3,
+   "shadow": 1,
+   "mind": 2,
+   "drugs": 2,
+   "music": 1,
+   "light": 10,
+   "death": 9,
+   "sex": 3,
+   "money": 3
+  }
+ },
+ {
+  "id": "i-the-tower#2",
+  "slug": "i-the-tower",
+  "section": "2",
+  "paragraphs": 12,
+  "words": 449,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "The old woman was worried about her youngest daughter, Stella. Here she was, twenty-one, with almost no interest in men. Her three sisters h",
+  "motifs": {
+   "eye/look": 2,
+   "sex": 1
+  }
+ },
+ {
+  "id": "i-the-tower#3",
+  "slug": "i-the-tower",
+  "section": "3",
+  "paragraphs": 6,
+  "words": 1161,
+  "voice": "third-person",
+  "you_per_1000": 4.3,
+  "second_person_paragraphs": [],
+  "opening": "A lone black hawk cut the crystalline blue sky. Black sapphire tumbling through light, glint on gleaming black wing, high over river, over f",
+  "motifs": {
+   "dream": 1,
+   "eye/look": 5,
+   "sea/water": 1,
+   "shadow": 1,
+   "mind": 1,
+   "drugs": 2,
+   "computing": 1,
+   "light": 4,
+   "death": 1
+  }
+ },
+ {
+  "id": "ii-the-elder#1",
+  "slug": "ii-the-elder",
+  "section": "1",
+  "paragraphs": 12,
+  "words": 1189,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": ". . .he had felt the pull, weakly at first, then ever stronger and more insistent. It was not long before he realized what it was—he was bei",
+  "motifs": {
+   "eye/look": 8,
+   "sea/water": 2,
+   "mind": 1,
+   "drugs": 1,
+   "music": 1,
+   "death": 2
+  }
+ },
+ {
+  "id": "ii-the-elder#2",
+  "slug": "ii-the-elder",
+  "section": "2",
+  "paragraphs": 73,
+  "words": 2634,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "Once outside the tower, Hartomes stopped to stare at the leaking bodies of his ex-captors, which littered the sand in front of the door. Cos",
+  "motifs": {
+   "tower": 4,
+   "dream": 2,
+   "eye/look": 19,
+   "sea/water": 3,
+   "cloud/fog/snow": 3,
+   "shadow": 1,
+   "music": 1,
+   "light": 5,
+   "sex": 1,
+   "money": 9
+  }
+ },
+ {
+  "id": "ii-the-elder#3",
+  "slug": "ii-the-elder",
+  "section": "3",
+  "paragraphs": 22,
+  "words": 710,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "Stella made her way through the village as in a dream. What was it but a dream to her, this endless waiting, this life on a diet of memories",
+  "motifs": {
+   "dream": 3,
+   "eye/look": 5,
+   "sea/water": 1,
+   "shadow": 1,
+   "mind": 1,
+   "music": 1,
+   "death": 1,
+   "sex": 2
+  }
+ },
+ {
+  "id": "ii-the-elder#4",
+  "slug": "ii-the-elder",
+  "section": "4",
+  "paragraphs": 21,
+  "words": 1179,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [
+   15
+  ],
+  "opening": "Hartomes awoke to find the morning bright and the sky crystal clear. Lorea was still asleep next to him, but when he poked his head out of t",
+  "motifs": {
+   "dream": 1,
+   "eye/look": 10,
+   "cloud/fog/snow": 1,
+   "mind": 7,
+   "light": 6,
+   "death": 1
+  }
+ },
+ {
+  "id": "iii-change#1",
+  "slug": "iii-change",
+  "section": "1",
+  "paragraphs": 46,
+  "words": 1858,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "South of Tuoath, in  the land known as the Amal-hekep, the headwaters of the River Asja collected. Farther south stood the Arced Mountains, ",
+  "motifs": {
+   "dream": 1,
+   "eye/look": 10,
+   "sea/water": 13,
+   "cloud/fog/snow": 7,
+   "shadow": 1,
+   "drugs": 2,
+   "music": 4,
+   "light": 1
+  }
+ },
+ {
+  "id": "iii-change#2",
+  "slug": "iii-change",
+  "section": "2",
+  "paragraphs": 42,
+  "words": 1271,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "The two uninjured Tuoathians rushed to their fallen companion as soon as Costa cut their bonds. When they found he was dead both of their fa",
+  "motifs": {
+   "eye/look": 7,
+   "sea/water": 1,
+   "mind": 2,
+   "light": 11,
+   "death": 4
+  }
+ },
+ {
+  "id": "iii-change#3",
+  "slug": "iii-change",
+  "section": "3",
+  "paragraphs": 16,
+  "words": 459,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "By the time they reached the place where the herb grew, Hartomes was hallucinating wildly. He so gone that it was difficult for Jast to pers",
+  "motifs": {
+   "eye/look": 5,
+   "drugs": 1
+  }
+ },
+ {
+  "id": "iii-change#4",
+  "slug": "iii-change",
+  "section": "4",
+  "paragraphs": 38,
+  "words": 1673,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "Seth had several tasks to accomplish that day, the first of which was to have a chat with Duke Esiro. The King was the Duke’s maternal uncle",
+  "motifs": {
+   "eye/look": 13,
+   "mind": 3,
+   "drugs": 1,
+   "light": 2,
+   "sex": 1,
+   "money": 1
+  }
+ },
+ {
+  "id": "iii-change#5",
+  "slug": "iii-change",
+  "section": "5",
+  "paragraphs": 40,
+  "words": 1309,
+  "voice": "third-person",
+  "you_per_1000": 0.8,
+  "second_person_paragraphs": [],
+  "opening": "Hartomes was beside a wall. On the side on which he stood there were flowers in bloom, young-leafed trees, a warm breeze, a soft half-moon s",
+  "motifs": {
+   "dream": 2,
+   "eye/look": 15,
+   "sea/water": 1,
+   "shadow": 1,
+   "mind": 5,
+   "light": 10,
+   "money": 3
+  }
+ },
+ {
+  "id": "iii-change#6",
+  "slug": "iii-change",
+  "section": "6",
+  "paragraphs": 3,
+  "words": 693,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "Over the next several weeks Hartomes recuperated and planned. As the effect of the poison wore off, he put on another fifteen pounds and beg",
+  "motifs": {
+   "eye/look": 2,
+   "sea/water": 3,
+   "drugs": 1,
+   "music": 3,
+   "money": 1
+  }
+ },
+ {
+  "id": "iii-change#7",
+  "slug": "iii-change",
+  "section": "7",
+  "paragraphs": 22,
+  "words": 610,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "Stella walked on despite the wind whipping wildly through her hair. An autumn storm had blown in from the ocean, hurling leaves around her h",
+  "motifs": {
+   "dream": 1,
+   "eye/look": 1,
+   "sea/water": 4,
+   "cloud/fog/snow": 1,
+   "mind": 3,
+   "light": 1
+  }
+ },
+ {
+  "id": "iii-change#8",
+  "slug": "iii-change",
+  "section": "8",
+  "paragraphs": 39,
+  "words": 1040,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "One night when Artios was away from Temuir on a tour of the border defenses, Hartomes decided to go up onto the palace walls after dinner. T",
+  "motifs": {
+   "tower": 1,
+   "eye/look": 6,
+   "sea/water": 2,
+   "mind": 4,
+   "light": 3,
+   "death": 2
+  }
+ },
+ {
+  "id": "iii-change#9",
+  "slug": "iii-change",
+  "section": "9",
+  "paragraphs": 35,
+  "words": 944,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "Early the next morning, Hartomes was eating breakfast when someone knocked on his door. When he said,  “Come in!” Guanhumara entered, wearin",
+  "motifs": {
+   "eye/look": 6,
+   "sea/water": 1,
+   "mind": 3,
+   "drugs": 1,
+   "death": 2,
+   "sex": 1,
+   "money": 1
+  }
+ },
+ {
+  "id": "iii-change#10",
+  "slug": "iii-change",
+  "section": "10",
+  "paragraphs": 13,
+  "words": 537,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "The council session wore on until the early morning. After it had formally broken off, Artios, Hartomes, and several of the king's advisors ",
+  "motifs": {
+   "eye/look": 6,
+   "death": 2,
+   "money": 1
+  }
+ },
+ {
+  "id": "iv-life-smiles-on-the-rich-and-famous#1",
+  "slug": "iv-life-smiles-on-the-rich-and-famous",
+  "section": "1",
+  "paragraphs": 72,
+  "words": 1746,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "Dr. Morris Fitzmaurice ate with relish and mustard a microwaved hot dog. He liked cheese sandwiches grilled with a little garlic and butter;",
+  "motifs": {
+   "eye/look": 13,
+   "sea/water": 1,
+   "mind": 4,
+   "drugs": 1,
+   "computing": 1,
+   "light": 10,
+   "death": 1,
+   "money": 5
+  }
+ },
+ {
+  "id": "iv-life-smiles-on-the-rich-and-famous#2",
+  "slug": "iv-life-smiles-on-the-rich-and-famous",
+  "section": "2",
+  "paragraphs": 50,
+  "words": 2788,
+  "voice": "third-person",
+  "you_per_1000": 9.0,
+  "second_person_paragraphs": [
+   4,
+   10,
+   11,
+   12,
+   13,
+   14,
+   28
+  ],
+  "opening": "Morris, in the kitchen, was grabbing a late afternoon snack. He had to go to an eight o’clock award dinner at Quinnipiac College. It would b",
+  "motifs": {
+   "dream": 1,
+   "eye/look": 20,
+   "sea/water": 7,
+   "cloud/fog/snow": 2,
+   "mind": 2,
+   "drugs": 9,
+   "music": 8,
+   "computing": 1,
+   "light": 9,
+   "sex": 2,
+   "money": 2
+  }
+ },
+ {
+  "id": "iv-life-smiles-on-the-rich-and-famous#3",
+  "slug": "iv-life-smiles-on-the-rich-and-famous",
+  "section": "3",
+  "paragraphs": 29,
+  "words": 1733,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "The snow fell slowly but steadily onto the streets of Norwalk. It ran boney fingers along branches, spider's web amongst the trees. Softly i",
+  "motifs": {
+   "dream": 1,
+   "eye/look": 17,
+   "sea/water": 2,
+   "cloud/fog/snow": 3,
+   "mind": 4,
+   "music": 1,
+   "computing": 1,
+   "light": 1,
+   "money": 1
+  }
+ },
+ {
+  "id": "iv-life-smiles-on-the-rich-and-famous#4",
+  "slug": "iv-life-smiles-on-the-rich-and-famous",
+  "section": "4",
+  "paragraphs": 6,
+  "words": 566,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "“Christ has died, Christ has risen, Christ will come again.” The congregation repeated these words in chorus, then sat, filling the church w",
+  "motifs": {
+   "eye/look": 2,
+   "cloud/fog/snow": 1,
+   "shadow": 1,
+   "mind": 1,
+   "light": 2,
+   "death": 2
+  }
+ },
+ {
+  "id": "iv-life-smiles-on-the-rich-and-famous#5",
+  "slug": "iv-life-smiles-on-the-rich-and-famous",
+  "section": "5",
+  "paragraphs": 27,
+  "words": 1923,
+  "voice": "third-person",
+  "you_per_1000": 0.5,
+  "second_person_paragraphs": [],
+  "opening": "Morris stood at the top of the stairs in the second floor hallway. He gazed out the window at an icicle that murmured faintly of the soft gr",
+  "motifs": {
+   "eye/look": 22,
+   "sea/water": 2,
+   "cloud/fog/snow": 5,
+   "shadow": 1,
+   "mind": 7,
+   "drugs": 1,
+   "music": 1,
+   "light": 5,
+   "death": 4,
+   "money": 1
+  }
+ },
+ {
+  "id": "v-welcome-to-the-jungle-life#1",
+  "slug": "v-welcome-to-the-jungle-life",
+  "section": "1",
+  "paragraphs": 118,
+  "words": 2009,
+  "voice": "third-person",
+  "you_per_1000": 1.5,
+  "second_person_paragraphs": [
+   101
+  ],
+  "opening": "Morris and Doc stood outside the door to the bar, trying to see if their friend Jim was inside. The bouncer stared at Doc, then asked, “Can ",
+  "motifs": {
+   "eye/look": 25,
+   "sea/water": 3,
+   "cloud/fog/snow": 1,
+   "mind": 8,
+   "drugs": 1,
+   "music": 24,
+   "light": 1,
+   "death": 2,
+   "sex": 1,
+   "money": 2
+  }
+ },
+ {
+  "id": "v-welcome-to-the-jungle-life#2",
+  "slug": "v-welcome-to-the-jungle-life",
+  "section": "2",
+  "paragraphs": 31,
+  "words": 1597,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "The great love of Dr. Morris Fitzmaurice’s early life had been producing new drugs. That was why he had become a chemist. But he also had gr",
+  "motifs": {
+   "eye/look": 4,
+   "mind": 3,
+   "drugs": 7,
+   "light": 1,
+   "death": 3,
+   "money": 3
+  }
+ },
+ {
+  "id": "v-welcome-to-the-jungle-life#3",
+  "slug": "v-welcome-to-the-jungle-life",
+  "section": "3",
+  "paragraphs": 29,
+  "words": 1367,
+  "voice": "third-person",
+  "you_per_1000": 0.7,
+  "second_person_paragraphs": [],
+  "opening": "Pick, pack, pock, puck!",
+  "motifs": {
+   "dream": 2,
+   "eye/look": 5,
+   "sea/water": 1,
+   "puck": 15,
+   "drugs": 4,
+   "light": 1,
+   "money": 5
+  }
+ },
+ {
+  "id": "v-welcome-to-the-jungle-life#4",
+  "slug": "v-welcome-to-the-jungle-life",
+  "section": "4",
+  "paragraphs": 43,
+  "words": 3040,
+  "voice": "third-person",
+  "you_per_1000": 1.6,
+  "second_person_paragraphs": [
+   10,
+   11
+  ],
+  "opening": "Doc Block was explaining the doctrine of the Holy Confusion to his co-worker, Tom Kernan III.",
+  "motifs": {
+   "eye/look": 18,
+   "puck": 1,
+   "mind": 4,
+   "drugs": 4,
+   "computing": 2,
+   "light": 1,
+   "death": 3,
+   "money": 2
+  }
+ },
+ {
+  "id": "vi-fun-for-all#1",
+  "slug": "vi-fun-for-all",
+  "section": "1",
+  "paragraphs": 27,
+  "words": 1847,
+  "voice": "third-person",
+  "you_per_1000": 9.2,
+  "second_person_paragraphs": [
+   2,
+   13,
+   15,
+   16,
+   19,
+   20
+  ],
+  "opening": "Tonight’s program:",
+  "motifs": {
+   "dream": 7,
+   "eye/look": 9,
+   "sea/water": 2,
+   "cloud/fog/snow": 3,
+   "puck": 1,
+   "mind": 2,
+   "drugs": 4,
+   "music": 1,
+   "computing": 4,
+   "light": 9,
+   "money": 4
+  }
+ },
+ {
+  "id": "vi-fun-for-all#2",
+  "slug": "vi-fun-for-all",
+  "section": "2",
+  "paragraphs": 32,
+  "words": 1022,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "Tubes, tubes blue and pink, tubes purple, vials of orange and fuschia and azure, silverine sleek forms, dialbudding, undulating amber waves,",
+  "motifs": {
+   "eye/look": 8,
+   "sea/water": 2,
+   "cloud/fog/snow": 1,
+   "mind": 4,
+   "drugs": 7,
+   "light": 1,
+   "death": 3,
+   "money": 1
+  }
+ },
+ {
+  "id": "vii-the-daze-of-our-lives#1",
+  "slug": "vii-the-daze-of-our-lives",
+  "section": "1",
+  "paragraphs": 66,
+  "words": 3358,
+  "voice": "third-person",
+  "you_per_1000": 0.3,
+  "second_person_paragraphs": [
+   26,
+   54,
+   55,
+   58
+  ],
+  "opening": "Helpless, Morris felt his coffin bobbing in a river of vast fantastic spaces, spaces unlike space as humans consider it—a meta-space river, ",
+  "motifs": {
+   "dream": 1,
+   "eye/look": 20,
+   "sea/water": 6,
+   "cloud/fog/snow": 1,
+   "mind": 2,
+   "drugs": 4,
+   "light": 13,
+   "death": 3,
+   "sex": 1,
+   "money": 4
+  }
+ },
+ {
+  "id": "vii-the-daze-of-our-lives#2",
+  "slug": "vii-the-daze-of-our-lives",
+  "section": "2",
+  "paragraphs": 59,
+  "words": 2106,
+  "voice": "third-person",
+  "you_per_1000": 1.9,
+  "second_person_paragraphs": [
+   6,
+   7,
+   17,
+   19,
+   21
+  ],
+  "opening": "“This one will get them pissed off.”",
+  "motifs": {
+   "eye/look": 13,
+   "puck": 10,
+   "mind": 2,
+   "drugs": 1,
+   "music": 3,
+   "computing": 20,
+   "light": 2,
+   "money": 3
+  }
+ },
+ {
+  "id": "viii-take-me-out-to-the-ball-game-taddy#1",
+  "slug": "viii-take-me-out-to-the-ball-game-taddy",
+  "section": "1",
+  "paragraphs": 11,
+  "words": 1061,
+  "voice": "third-person",
+  "you_per_1000": 19.8,
+  "second_person_paragraphs": [
+   1
+  ],
+  "opening": "Morris’ progress down the tunnel slowed, and he was able to read a page of the opalescent book:",
+  "motifs": {
+   "eye/look": 4,
+   "cloud/fog/snow": 1,
+   "music": 1
+  }
+ },
+ {
+  "id": "viii-take-me-out-to-the-ball-game-taddy#2",
+  "slug": "viii-take-me-out-to-the-ball-game-taddy",
+  "section": "2",
+  "paragraphs": 22,
+  "words": 929,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "Tom and Doc were dining at the Golden Calf, having confirmed by phone that it would be very crowded and noisy that evening. This was necessa",
+  "motifs": {
+   "eye/look": 7,
+   "puck": 3,
+   "mind": 1,
+   "drugs": 7,
+   "light": 2,
+   "money": 1
+  }
+ },
+ {
+  "id": "ix-bombs-away#1",
+  "slug": "ix-bombs-away",
+  "section": "1",
+  "paragraphs": 95,
+  "words": 3665,
+  "voice": "third-person",
+  "you_per_1000": 4.1,
+  "second_person_paragraphs": [
+   59,
+   83,
+   86,
+   92
+  ],
+  "opening": "Ξ",
+  "motifs": {
+   "eye/look": 12,
+   "sea/water": 2,
+   "cloud/fog/snow": 1,
+   "puck": 1,
+   "mind": 3,
+   "drugs": 5,
+   "music": 1,
+   "light": 3,
+   "death": 14,
+   "sex": 1,
+   "money": 4
+  }
+ },
+ {
+  "id": "intermission#1",
+  "slug": "intermission",
+  "section": "1",
+  "paragraphs": 3,
+  "words": 326,
+  "voice": "third-person",
+  "you_per_1000": 9.2,
+  "second_person_paragraphs": [
+   0
+  ],
+  "opening": "Look, look and see moonlight streaming over ancient pines, bouncing off icy black water, cold silver waves piercing the eye, long-distance w",
+  "motifs": {
+   "eye/look": 4,
+   "sea/water": 2,
+   "shadow": 1,
+   "light": 4
+  }
+ },
+ {
+  "id": "intermission#2",
+  "slug": "intermission",
+  "section": "2",
+  "paragraphs": 6,
+  "words": 366,
+  "voice": "second-person",
+  "you_per_1000": 82.0,
+  "second_person_paragraphs": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "opening": "A world before you, substantial, dazzling, sparkling, a mountain of gems—the city of nine gates. Deep, deep you dwelt in that city, far you ",
+  "motifs": {
+   "sea/water": 2,
+   "shadow": 1,
+   "drugs": 1,
+   "music": 1,
+   "light": 5,
+   "sex": 2
+  }
+ },
+ {
+  "id": "x-shifting-sands#1",
+  "slug": "x-shifting-sands",
+  "section": "1",
+  "paragraphs": 20,
+  "words": 880,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "The battle was over in twenty minutes. Seth wondered if it had even been worth his while to leave his fortress in Svartheim for such paltry ",
+  "motifs": {
+   "eye/look": 6,
+   "cloud/fog/snow": 4,
+   "mind": 1,
+   "death": 2
+  }
+ },
+ {
+  "id": "x-shifting-sands#2",
+  "slug": "x-shifting-sands",
+  "section": "2",
+  "paragraphs": 20,
+  "words": 1139,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "This death he faced was clearly his punishment for loving her. It would have been easier to accept if she had spurned him, if she were cruel",
+  "motifs": {
+   "dream": 1,
+   "eye/look": 9,
+   "cloud/fog/snow": 7,
+   "mind": 3,
+   "light": 2,
+   "death": 5,
+   "money": 2
+  }
+ },
+ {
+  "id": "x-shifting-sands#3",
+  "slug": "x-shifting-sands",
+  "section": "3",
+  "paragraphs": 2,
+  "words": 490,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "Atop a snow-covered peak on the eastern fringe of the Arced Mountains, the High One had called the Uthralf together. Gathered around him in ",
+  "motifs": {
+   "eye/look": 3,
+   "cloud/fog/snow": 1,
+   "mind": 2,
+   "drugs": 3,
+   "music": 3,
+   "light": 1
+  }
+ },
+ {
+  "id": "x-shifting-sands#4",
+  "slug": "x-shifting-sands",
+  "section": "4",
+  "paragraphs": 3,
+  "words": 572,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "Guanhumara moved through the palace gardens early in the morning on the third day after Hartomes' return. She had woken up a couple of hours",
+  "motifs": {
+   "eye/look": 1,
+   "sea/water": 2,
+   "cloud/fog/snow": 1,
+   "mind": 2,
+   "light": 1,
+   "sex": 2
+  }
+ },
+ {
+  "id": "x-shifting-sands#5",
+  "slug": "x-shifting-sands",
+  "section": "5",
+  "paragraphs": 24,
+  "words": 1211,
+  "voice": "third-person",
+  "you_per_1000": 6.6,
+  "second_person_paragraphs": [
+   18
+  ],
+  "opening": "Two figures moved across the pink sand dunes of Conmee, one of them talking to the other as if he were giving a guided tour. But he was not ",
+  "motifs": {
+   "dream": 1,
+   "eye/look": 11,
+   "sea/water": 3,
+   "light": 3,
+   "money": 1
+  }
+ },
+ {
+  "id": "x-shifting-sands#6",
+  "slug": "x-shifting-sands",
+  "section": "6",
+  "paragraphs": 6,
+  "words": 642,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "The next day Guanhumara found that the time had come for her to act, as her moon was again dark—the time of beginnings. In the morning she a",
+  "motifs": {
+   "eye/look": 3,
+   "mind": 1,
+   "drugs": 1,
+   "light": 4,
+   "sex": 1
+  }
+ },
+ {
+  "id": "x-shifting-sands#7",
+  "slug": "x-shifting-sands",
+  "section": "7",
+  "paragraphs": 16,
+  "words": 1737,
+  "voice": "third-person",
+  "you_per_1000": 1.2,
+  "second_person_paragraphs": [
+   10
+  ],
+  "opening": "Sullen grey clouds bunched in tight fists were pushed slowly across the sky by the winds sweeping in from the Manannan Sea. From the rise wh",
+  "motifs": {
+   "dream": 1,
+   "eye/look": 18,
+   "sea/water": 6,
+   "cloud/fog/snow": 4,
+   "mind": 2,
+   "music": 2,
+   "light": 7,
+   "death": 3,
+   "sex": 1
+  }
+ },
+ {
+  "id": "x-shifting-sands#8",
+  "slug": "x-shifting-sands",
+  "section": "8",
+  "paragraphs": 32,
+  "words": 2313,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "Hartomes found Guanhumara occupying his thoughts more each day. He had returned from recovering the thirteenth fragment of the book burning ",
+  "motifs": {
+   "eye/look": 14,
+   "sea/water": 5,
+   "mind": 7,
+   "music": 4,
+   "light": 9,
+   "death": 1,
+   "sex": 14,
+   "money": 1
+  }
+ },
+ {
+  "id": "x-shifting-sands#9",
+  "slug": "x-shifting-sands",
+  "section": "9",
+  "paragraphs": 16,
+  "words": 440,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "Stella was kneading bread in the kitchen when she heard her mother’s call. She quickly wiped off her hands and ran to the back door of the c",
+  "motifs": {
+   "eye/look": 2,
+   "sea/water": 1,
+   "mind": 1,
+   "light": 1,
+   "money": 1
+  }
+ },
+ {
+  "id": "xi-waking-up-is-hard-to-do#1",
+  "slug": "xi-waking-up-is-hard-to-do",
+  "section": "1",
+  "paragraphs": 44,
+  "words": 1771,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "Duke Esiro lay back on the couch in which he had been sitting. Ydennek stretched her upper body across his torso. She pursed her lips and ki",
+  "motifs": {
+   "dream": 1,
+   "eye/look": 12,
+   "mind": 1,
+   "drugs": 2,
+   "light": 2,
+   "sex": 3
+  }
+ },
+ {
+  "id": "xi-waking-up-is-hard-to-do#2",
+  "slug": "xi-waking-up-is-hard-to-do",
+  "section": "2",
+  "paragraphs": 56,
+  "words": 1326,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "The Duke lay with his head upon his writing table. An overturned pipe of haoma lay beside him, as did his diary, in which he had been strugg",
+  "motifs": {
+   "eye/look": 7,
+   "light": 4,
+   "sex": 2,
+   "money": 2
+  }
+ },
+ {
+  "id": "xi-waking-up-is-hard-to-do#3",
+  "slug": "xi-waking-up-is-hard-to-do",
+  "section": "3",
+  "paragraphs": 92,
+  "words": 3323,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "That night, the Duke had strange dreams. He found himself trapped in a large shell or bubble, hurling past trees at great speed. All he coul",
+  "motifs": {
+   "dream": 1,
+   "eye/look": 23,
+   "sea/water": 4,
+   "cloud/fog/snow": 1,
+   "shadow": 2,
+   "mind": 6,
+   "drugs": 4,
+   "music": 11,
+   "light": 9,
+   "death": 2,
+   "sex": 4,
+   "money": 2
+  }
+ },
+ {
+  "id": "xi-waking-up-is-hard-to-do#4",
+  "slug": "xi-waking-up-is-hard-to-do",
+  "section": "4",
+  "paragraphs": 19,
+  "words": 1077,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "Puck-clop",
+  "motifs": {
+   "eye/look": 11,
+   "sea/water": 2,
+   "shadow": 1,
+   "puck": 2,
+   "mind": 1,
+   "drugs": 1,
+   "music": 2,
+   "light": 4,
+   "death": 3,
+   "money": 1
+  }
+ },
+ {
+  "id": "xii-the-cave-of-the-ice-queen#1",
+  "slug": "xii-the-cave-of-the-ice-queen",
+  "section": "1",
+  "paragraphs": 64,
+  "words": 3486,
+  "voice": "third-person",
+  "you_per_1000": 5.2,
+  "second_person_paragraphs": [
+   3,
+   5,
+   11,
+   13,
+   15
+  ],
+  "opening": "Echoes, blue spirals. Cold and lonely. Glistening spider webs of light, icy breeze of time ordinated to the geometry of a cold perfection. S",
+  "motifs": {
+   "dream": 6,
+   "eye/look": 22,
+   "sea/water": 7,
+   "cloud/fog/snow": 6,
+   "puck": 1,
+   "mind": 6,
+   "drugs": 3,
+   "music": 4,
+   "light": 10,
+   "sex": 7,
+   "money": 3
+  }
+ },
+ {
+  "id": "xiii-a-little-help-from-my-friends#1",
+  "slug": "xiii-a-little-help-from-my-friends",
+  "section": "1",
+  "paragraphs": 24,
+  "words": 1089,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "Down upon the land the sun poured golden honey; huge drops of it glistened on the surface of the river. Hartomes and Guanhumara sat on a hig",
+  "motifs": {
+   "dream": 1,
+   "eye/look": 16,
+   "sea/water": 3,
+   "mind": 2,
+   "drugs": 1,
+   "music": 1,
+   "light": 6,
+   "money": 2
+  }
+ },
+ {
+  "id": "xiii-a-little-help-from-my-friends#2",
+  "slug": "xiii-a-little-help-from-my-friends",
+  "section": "2",
+  "paragraphs": 30,
+  "words": 794,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "The sky was a crystalline blue, the sort of blue that looks as though it's filled with swarms of translucent pearls, and long chains of diam",
+  "motifs": {
+   "dream": 2,
+   "eye/look": 6,
+   "cloud/fog/snow": 2,
+   "shadow": 1,
+   "mind": 5,
+   "drugs": 1,
+   "music": 4,
+   "light": 2,
+   "sex": 2
+  }
+ },
+ {
+  "id": "xiii-a-little-help-from-my-friends#3",
+  "slug": "xiii-a-little-help-from-my-friends",
+  "section": "3",
+  "paragraphs": 4,
+  "words": 427,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "Rain turned his trail to mud; roiling thunderheads staggered across the sky. Esiro had made it to the western edge of the southern Arced Mou",
+  "motifs": {
+   "eye/look": 2,
+   "sea/water": 3,
+   "mind": 2,
+   "drugs": 1,
+   "music": 1,
+   "light": 1,
+   "death": 1
+  }
+ },
+ {
+  "id": "xiii-a-little-help-from-my-friends#4",
+  "slug": "xiii-a-little-help-from-my-friends",
+  "section": "4",
+  "paragraphs": 46,
+  "words": 2007,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "Hartomes and Costa were walking down into the Valley of Albayon from the foothills of the Arced Mountains. The river running through the cen",
+  "motifs": {
+   "tower": 1,
+   "dream": 1,
+   "eye/look": 9,
+   "sea/water": 1,
+   "mind": 2,
+   "drugs": 1,
+   "light": 1,
+   "death": 3,
+   "money": 1
+  }
+ },
+ {
+  "id": "xiii-a-little-help-from-my-friends#5",
+  "slug": "xiii-a-little-help-from-my-friends",
+  "section": "5",
+  "paragraphs": 68,
+  "words": 2938,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "As she walked along the canyon trail she anxiously sought her quarry. She had his trail for so many days; to lose him into the river now wou",
+  "motifs": {
+   "tower": 1,
+   "dream": 1,
+   "eye/look": 21,
+   "sea/water": 6,
+   "cloud/fog/snow": 2,
+   "shadow": 1,
+   "mind": 5,
+   "drugs": 5,
+   "music": 1,
+   "light": 6,
+   "death": 7,
+   "sex": 3
+  }
+ },
+ {
+  "id": "xiii-a-little-help-from-my-friends#6",
+  "slug": "xiii-a-little-help-from-my-friends",
+  "section": "6",
+  "paragraphs": 7,
+  "words": 382,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "Artios was back from the north; she had to tell him at the first moment they were alone; any other course would be cruel. Yet she feared wha",
+  "motifs": {
+   "eye/look": 5,
+   "sea/water": 1,
+   "cloud/fog/snow": 1,
+   "death": 1
+  }
+ },
+ {
+  "id": "xiv-ungud#1",
+  "slug": "xiv-ungud",
+  "section": "1",
+  "paragraphs": 33,
+  "words": 2793,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "On the morning after Stella had found Morris at the bottom of the slope, the two of them crossed into Ungud, the wild hill country of wester",
+  "motifs": {
+   "dream": 2,
+   "eye/look": 21,
+   "sea/water": 8,
+   "mind": 5,
+   "drugs": 2,
+   "music": 3,
+   "light": 12,
+   "death": 5,
+   "sex": 2,
+   "money": 2
+  }
+ },
+ {
+  "id": "xv-octopet-for-tenderfeet#1",
+  "slug": "xv-octopet-for-tenderfeet",
+  "section": "1",
+  "paragraphs": 59,
+  "words": 3219,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "It had begun raining, a drip here and there, the first evening they had emerged from the forest, and had gradually built up in intensity, on",
+  "motifs": {
+   "dream": 8,
+   "eye/look": 40,
+   "sea/water": 3,
+   "cloud/fog/snow": 4,
+   "puck": 2,
+   "mind": 7,
+   "drugs": 1,
+   "music": 3,
+   "light": 16,
+   "death": 2,
+   "sex": 5
+  }
+ },
+ {
+  "id": "xv-octopet-for-tenderfeet#2",
+  "slug": "xv-octopet-for-tenderfeet",
+  "section": "2",
+  "paragraphs": 14,
+  "words": 1151,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "Hartomes and Costa had finally taken the only option open to them short of killing Stella and Morris—they would accompany the pair on their ",
+  "motifs": {
+   "dream": 1,
+   "eye/look": 3,
+   "mind": 2,
+   "music": 2,
+   "light": 2,
+   "death": 1,
+   "sex": 1
+  }
+ },
+ {
+  "id": "xvi-comes-a-time#1",
+  "slug": "xvi-comes-a-time",
+  "section": "1",
+  "paragraphs": 89,
+  "words": 3196,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "“Listen!”",
+  "motifs": {
+   "eye/look": 28,
+   "sea/water": 7,
+   "mind": 7,
+   "drugs": 5,
+   "music": 1,
+   "light": 2,
+   "death": 1,
+   "money": 1
+  }
+ },
+ {
+  "id": "xvi-comes-a-time#2",
+  "slug": "xvi-comes-a-time",
+  "section": "2",
+  "paragraphs": 34,
+  "words": 3731,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "Morris came down the hillside slowly, each step pushing through a wall of loss and pain. When he turned the corner, he found that Stella was",
+  "motifs": {
+   "dream": 2,
+   "eye/look": 19,
+   "sea/water": 15,
+   "mind": 18,
+   "drugs": 4,
+   "music": 3,
+   "light": 29,
+   "death": 10,
+   "sex": 6,
+   "money": 1
+  }
+ },
+ {
+  "id": "xvi-comes-a-time#3",
+  "slug": "xvi-comes-a-time",
+  "section": "3",
+  "paragraphs": 48,
+  "words": 2435,
+  "voice": "third-person",
+  "you_per_1000": 0.8,
+  "second_person_paragraphs": [],
+  "opening": "Hartomes and his companions, Costa, Zehuti, and Stella, descended the slope of Mt. Benuit, Stella far removed from them in her grief. As the",
+  "motifs": {
+   "dream": 5,
+   "eye/look": 23,
+   "sea/water": 15,
+   "cloud/fog/snow": 4,
+   "mind": 4,
+   "drugs": 2,
+   "music": 6,
+   "light": 8,
+   "death": 4
+  }
+ },
+ {
+  "id": "xvi-comes-a-time#4",
+  "slug": "xvi-comes-a-time",
+  "section": "4",
+  "paragraphs": 18,
+  "words": 1140,
+  "voice": "third-person",
+  "you_per_1000": 0.0,
+  "second_person_paragraphs": [],
+  "opening": "Doc and Tom squatted behind a beat up blue Chevy, atop a hill just up the street from the Eblana Private Care Home of Babylon, Long Island, ",
+  "motifs": {
+   "eye/look": 9,
+   "sea/water": 1,
+   "cloud/fog/snow": 1,
+   "mind": 1,
+   "computing": 2,
+   "light": 2,
+   "death": 1,
+   "money": 1
+  }
+ },
+ {
+  "id": "xvii-home-at-last#1",
+  "slug": "xvii-home-at-last",
+  "section": "1",
+  "paragraphs": 77,
+  "words": 2890,
+  "voice": "third-person",
+  "you_per_1000": 0.3,
+  "second_person_paragraphs": [],
+  "opening": "“I think, Dr. Benway, that we had signs of improvement last night.” The nurse, Gloria Rodriguez, was a tall Hispanic who made the doctor ner",
+  "motifs": {
+   "dream": 5,
+   "eye/look": 28,
+   "sea/water": 2,
+   "puck": 5,
+   "mind": 5,
+   "drugs": 6,
+   "light": 4,
+   "death": 2
+  }
+ },
+ {
+  "id": "xvii-home-at-last#2",
+  "slug": "xvii-home-at-last",
+  "section": "2",
+  "paragraphs": 126,
+  "words": 5045,
+  "voice": "third-person",
+  "you_per_1000": 0.6,
+  "second_person_paragraphs": [
+   44
+  ],
+  "opening": "It was a beautiful Wednesday in mid-June, and Morris was beginning a walking tour of Norwalk, the town he had lived in most of his life. His",
+  "motifs": {
+   "tower": 4,
+   "dream": 3,
+   "eye/look": 38,
+   "sea/water": 13,
+   "shadow": 1,
+   "mind": 11,
+   "drugs": 6,
+   "music": 5,
+   "computing": 5,
+   "light": 6,
+   "death": 2,
+   "sex": 2,
+   "money": 5
+  }
+ },
+ {
+  "id": "xviii-dreams#1",
+  "slug": "xviii-dreams",
+  "section": "1",
+  "paragraphs": 9,
+  "words": 1506,
+  "voice": "third-person",
+  "you_per_1000": 18.6,
+  "second_person_paragraphs": [
+   7
+  ],
+  "opening": "Veni, vidi, vici. Vae victis!",
+  "motifs": {
+   "dream": 6,
+   "eye/look": 8,
+   "sea/water": 4,
+   "cloud/fog/snow": 1,
+   "mind": 2,
+   "drugs": 4,
+   "light": 3,
+   "death": 1,
+   "sex": 3,
+   "money": 1
+  }
+ },
+ {
+  "id": "epilogue#1",
+  "slug": "epilogue",
+  "section": "1",
+  "paragraphs": 30,
+  "words": 1480,
+  "voice": "third-person",
+  "you_per_1000": 4.7,
+  "second_person_paragraphs": [
+   0
+  ],
+  "opening": "Eye that sees, come, come and look, across pale-clouded sky, look on, on beyond the rich green of a leaf, farther than the edge of the night",
+  "motifs": {
+   "dream": 1,
+   "eye/look": 14,
+   "sea/water": 3,
+   "cloud/fog/snow": 3,
+   "shadow": 3,
+   "mind": 6,
+   "drugs": 2,
+   "light": 8,
+   "death": 5,
+   "money": 3
+  }
+ },
+ {
+  "id": "epilogue#2",
+  "slug": "epilogue",
+  "section": "2",
+  "paragraphs": 37,
+  "words": 917,
+  "voice": "second-person",
+  "you_per_1000": 86.2,
+  "second_person_paragraphs": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12,
+   14,
+   15,
+   28,
+   36
+  ],
+  "opening": "You awake gradually. Snowflakes are falling obliquely against the windowpane. In the pale light from the street lamp, Ann's figure is a vagu",
+  "motifs": {
+   "dream": 4,
+   "eye/look": 16,
+   "sea/water": 1,
+   "cloud/fog/snow": 1,
+   "mind": 2,
+   "drugs": 1,
+   "music": 7,
+   "light": 2,
+   "death": 1,
+   "money": 1
+  }
+ },
+ {
+  "id": "appendix-a#0",
+  "slug": "appendix-a",
+  "section": "0",
+  "paragraphs": 29,
+  "words": 1308,
+  "voice": "third-person",
+  "you_per_1000": 19.9,
+  "second_person_paragraphs": [
+   0,
+   1,
+   3,
+   5,
+   6,
+   10,
+   11,
+   13,
+   15,
+   16,
+   17,
+   18,
+   20,
+   24,
+   27,
+   28
+  ],
+  "opening": "Lazies and genitalmen! We’ve reached the end of Volume I. Some of you, at this point, may wish to go and get a beer, or some popcorn, while ",
+  "motifs": {
+   "tower": 1,
+   "dream": 1,
+   "eye/look": 2,
+   "sea/water": 1,
+   "shadow": 2,
+   "mind": 3,
+   "drugs": 1,
+   "music": 3,
+   "computing": 2,
+   "light": 2,
+   "money": 2
+  }
+ }
+]
