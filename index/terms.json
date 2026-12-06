@@ -1326,5 +1326,194 @@
    "Jah-agent"
   ],
   "see": []
+ },
+ {
+  "term": "Neref",
+  "kind": "name",
+  "gloss": "",
+  "source": "",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "Duke",
+  "kind": "name",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "Dukes"
+  ],
+  "see": []
+ },
+ {
+  "term": "caravan",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "caravans"
+  ],
+  "see": []
+ },
+ {
+  "term": "son",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "sons"
+  ],
+  "see": []
+ },
+ {
+  "term": "divorce",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "divorced"
+  ],
+  "see": []
+ },
+ {
+  "term": "prison",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "prisons",
+   "prisoner",
+   "prisoners"
+  ],
+  "see": []
+ },
+ {
+  "term": "alien",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "aliens"
+  ],
+  "see": []
+ },
+ {
+  "term": "castle",
+  "kind": "place",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "Castle",
+   "castles"
+  ],
+  "see": []
+ },
+ {
+  "term": "friend",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "friends",
+   "friendship"
+  ],
+  "see": []
+ },
+ {
+  "term": "love",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "lover",
+   "lovers",
+   "loved",
+   "loves",
+   "loving"
+  ],
+  "see": []
+ },
+ {
+  "term": "memory",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "memories",
+   "remember",
+   "remembered",
+   "remembers"
+  ],
+  "see": []
+ },
+ {
+  "term": "play",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "played",
+   "playing",
+   "plays",
+   "player",
+   "players"
+  ],
+  "see": []
+ },
+ {
+  "term": "body",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "bodies"
+  ],
+  "see": []
+ },
+ {
+  "term": "sorry",
+  "kind": "lexicon",
+  "gloss": "",
+  "source": "",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "smile",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "smiles",
+   "smiled",
+   "smiling"
+  ],
+  "see": []
+ },
+ {
+  "term": "fall",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "fell",
+   "falling",
+   "falls",
+   "fallen"
+  ],
+  "see": []
+ },
+ {
+  "term": "knowledge",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "know",
+   "knew",
+   "known",
+   "knows"
+  ],
+  "see": []
  }
 ]

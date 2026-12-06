@@ -9,7 +9,6 @@
 - Render (26 in 6 units)
 - Neprow (24 in 2 units)
 - Miome (18 in 5 units)
-- Neref (17 in 4 units)
 - Lorea (15 in 2 units)
 - Harry (14 in 2 units)
 - Bannik (14 in 1 units)
