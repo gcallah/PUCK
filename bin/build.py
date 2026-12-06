@@ -50,7 +50,7 @@ SITE_TITLE = "PUCK"
 AUTHOR = "Gene Callahan"
 AUTHOR_URL = "https://gcallah.github.io/"   # the author's name always links home
 FONTS_URL = ("https://fonts.googleapis.com/css2?family=Federant&family=Metamorphous"
-             "&family=IM+Fell+English:ital@0;1&display=swap")
+             "&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap")
 PRESENTER = "The Parallel Universal Consciousness Kompany presents"
 HOME_EPIGRAPH = (
     "I have had a dream, past the wit of man to say what dream it was. Man is but "
@@ -58,7 +58,7 @@ HOME_EPIGRAPH = (
     "A Midsummer Night’s Dream",
 )
 RING_TEXT = "gate gate pāragate pārasaṃgate bodhi svāhā om ✦ " * 2
-FOOTER = f"PUCK © 1990 {AUTHOR}. All rights reserved."  # plain text; linked in billing
+FOOTER = f"PUCK © 2003 {AUTHOR}. All rights reserved."  # plain text; linked in billing
 
 
 def petal(r1, r2, w, curl):
@@ -180,7 +180,7 @@ def index_page():
   <blockquote class="epigraph">{esc(quote)}<cite>{esc(cite)}</cite></blockquote>
   <p class="billing"><span>an interactive novel by</span> <a href="{AUTHOR_URL}">{esc(AUTHOR)}</a></p>
   <p class="begin">Click anywhere to begin</p>
-  <p class="puck-u"><a href="puck-u.html">PUCK U</a></p>
+  <p class="puck-u"><span class="star">✦</span><a href="puck-u.html">PUCK U</a><span class="star">✦</span><a href="quiz.html">Take the Quiz</a><span class="star">✦</span></p>
 </main>
 <footer class="colophon">{esc(FOOTER)}</footer>
 <div class="cell-glow" aria-hidden="true"></div>
@@ -485,6 +485,140 @@ document.querySelectorAll(".drip-word").forEach(a => a.addEventListener("click",
 """
 
 
+# The quiz at the end of the book (Appendix A), as a page of its own: the reader may
+# answer every question and hand it in, and is told "How you did:" with a quotation
+# from The Book of Night (book-of-night.md), drawn at random, cycling through them all.
+QUIZ_PAGE = "quiz"
+
+
+def book_of_night_quotes(pages):
+    """The quotations, each checked word for word against the novel, with the fragment
+    page that holds it (if one does) so the verdict can lead back into the web."""
+    body = (ROOT / "book-of-night.md").read_text(encoding="utf-8").split("\n---\n", 1)[1]
+    flat = lambda t: re.sub(r"\s+", " ", re.sub(r"\[\^\d+\]", "", t)).strip()
+    novel = flat(" ".join(f.read_text(encoding="utf-8") for f in sorted(TEXT.glob("*.md"))))
+    held = {p["name"]: flat(" ".join(p["paras"])) for p in pages}
+    quotes = []
+    for block in re.split(r"\n\s*\n", body.strip()):
+        core = flat(block).strip("…")
+        if core not in novel:
+            sys.exit(f"book-of-night.md: not found in the novel: {block[:60]}")
+        page = next((n for n, t in held.items() if core in t), None)
+        quotes.append({"text": block.strip(), "page": page})
+    return quotes
+
+
+def quiz_page(pages):
+    head, body = unit_file("appendix-a").read_text(encoding="utf-8").split("\n---\n", 1)
+    body, _, notes = body.partition("\n[^1]:")
+    notes = "[^1]:" + notes
+
+    def inline(t):
+        t = esc(t)
+        return re.sub(r"\[\^(\d+)\]", r'<sup><a href="#note-\1" id="ref-\1">\1</a></sup>', t)
+
+    # paragraphs, keeping a fenced code block whole
+    blocks, code = [], None
+    for chunk in re.split(r"\n\s*\n", body.strip()):
+        if code is not None:
+            code += "\n\n" + chunk
+            if chunk.rstrip().endswith("```"):
+                blocks.append(code); code = None
+        elif chunk.startswith("```") and not chunk.rstrip().endswith("```", 3):
+            code = chunk
+        else:
+            blocks.append(chunk)
+    # group into the intro and the questions; a question runs until the next one starts
+    intro, items = [], []
+    for b in blocks:
+        if re.match(r"^(\d+|[a-e])\)", b):
+            items.append([b])
+        elif items:
+            items[-1].append(b)
+        else:
+            intro.append(b)
+
+    def render(b):
+        if b.startswith("```"):
+            return f'<pre><code>{esc(b.strip("`").strip())}</code></pre>'
+        return f"<p>{inline(b)}</p>"
+    qs = []
+    for k, item in enumerate(items):
+        label = re.match(r"^(\d+|[a-e])\)", item[0]).group(1)
+        sub = " sub" if label.isalpha() else ""
+        qs.append(f'<li class="q{sub}">' + "".join(render(b) for b in item)
+                  + f'<textarea name="a{k}" rows="3" aria-label="Your answer to {label})"></textarea></li>')
+    footnotes = []
+    for m in re.finditer(r"\[\^(\d+)\]:(.*?)(?=\n\[\^\d+\]:|\Z)", notes, re.S):
+        n, text = m.group(1), m.group(2).strip()
+        lines = [esc(l.strip()) for l in text.splitlines() if l.strip()]
+        footnotes.append(f'<li id="note-{n}">' + "<br>".join(lines) + f' <a href="#ref-{n}" aria-label="back">↩</a></li>')
+    quotes = json.dumps(book_of_night_quotes(pages), ensure_ascii=False)
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Quiz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{FONTS_URL}">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="fragment-page quiz-page">
+<main class="poster fragment">
+  {"".join(frame_corner(c) for c in ("tl", "tr", "bl", "br"))}
+  <article class="fragment-text puck-u-text quiz-text">
+    <h1>The Quiz</h1>
+    <p class="subtitle">a little spotty test of your gullahbility</p>
+    {"".join(render(b) for b in intro)}
+    <form class="quiz">
+      <ol class="questions">{"".join(qs)}</ol>
+      <p class="hand-in"><button type="submit">Hand it in</button></p>
+    </form>
+    <section class="verdict" hidden aria-live="polite">
+      <h2>How you did:</h2>
+      <blockquote class="verdict-quote"></blockquote>
+      <p class="verdict-again"><button type="button">Try again</button></p>
+    </section>
+    <ol class="footnotes">{"".join(footnotes)}</ol>
+  </article>
+  <p class="return"><span class="star">✦</span><a href="index.html">Home</a><span class="star">✦</span><a href="puck-u.html">PUCK U</a><span class="star">✦</span></p>
+</main>
+<script>
+// The verdict: a quotation from The Book of Night, dealt from a shuffled deck kept
+// between visits, so every one comes round before any repeats.
+const QUOTES = {quotes};
+function deal() {{
+  let deck = [];
+  try {{ deck = JSON.parse(localStorage.getItem("puck-quiz-deck") || "[]"); }} catch (e) {{}}
+  deck = deck.filter(i => i < QUOTES.length);
+  if (!deck.length) {{
+    deck = QUOTES.map((_, i) => i);
+    for (let i = deck.length - 1; i > 0; i--) {{ const j = Math.floor(Math.random() * (i + 1)); [deck[i], deck[j]] = [deck[j], deck[i]]; }}
+  }}
+  const i = deck.pop();
+  try {{ localStorage.setItem("puck-quiz-deck", JSON.stringify(deck)); }} catch (e) {{}}
+  return QUOTES[i];
+}}
+const form = document.querySelector(".quiz"), verdict = document.querySelector(".verdict");
+form.addEventListener("submit", e => {{
+  e.preventDefault();
+  const q = deal(), box = verdict.querySelector(".verdict-quote");
+  const text = q.text.split("\\n").map(l => l.replace(/[&<>]/g, c => ({{"&": "&amp;", "<": "&lt;", ">": "&gt;"}})[c])).join("<br>");
+  box.innerHTML = q.page ? `<a class="sign" href="pages/${{q.page}}.html">${{text}}</a>` : text;
+  form.hidden = true; verdict.hidden = false;
+  verdict.scrollIntoView({{ behavior: "smooth", block: "start" }});
+}});
+verdict.querySelector("button").addEventListener("click", () => {{
+  verdict.hidden = true; form.hidden = false; form.scrollIntoView({{ behavior: "smooth" }});
+}});
+</script>
+</body>
+</html>
+"""
+
+
 def main():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -514,6 +648,7 @@ def main():
     (OUT / "index.html").write_text(index_page(), encoding="utf-8")
     (OUT / "puck-u.html").write_text(puck_u_page(), encoding="utf-8")
     (OUT / f"{DRIP_PAGE}.html").write_text(drip_page(pages), encoding="utf-8")
+    (OUT / f"{QUIZ_PAGE}.html").write_text(quiz_page(pages), encoding="utf-8")
     (OUT / "search.js").write_text(
         "// generated by bin/build.py: the text of every fragment, for PUCK U's search\n"
         "window.PUCK_SEARCH = " + json.dumps(

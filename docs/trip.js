@@ -25,13 +25,31 @@
       return { row, col, r, href: chosen[row * grid.cols + col] };
     };
     document.body.classList.add("has-regions");
+    const go = (x, y) => { const c = cellAt(x, y); if (c.href) location.href = c.href; };
+    // mouse: an ordinary click
     addEventListener("click", e => {
-      if (e.target.closest("a")) return;
-      const c = cellAt(e.clientX, e.clientY);
-      if (c.href) location.href = c.href;
+      if (e.target.closest("a") || e.pointerType === "touch" || e.pointerType === "pen") return;
+      go(e.clientX, e.clientY);
     });
+    // touch (iPad, phones): Safari only sends "click" for taps on things it thinks
+    // are clickable, so watch the tap itself: a quick touch that barely moved is a
+    // tap anywhere on the poster; a drag or a scroll is not
+    let down = null;
+    addEventListener("pointerdown", e => {
+      down = e.pointerType === "mouse" || e.target.closest("a") ? null
+           : { x: e.clientX, y: e.clientY, t: e.timeStamp, id: e.pointerId };
+    });
+    addEventListener("pointerup", e => {
+      const d = down; down = null;
+      if (!d || e.pointerId !== d.id) return;
+      if (Math.hypot(e.clientX - d.x, e.clientY - d.y) < 12 && e.timeStamp - d.t < 600) go(e.clientX, e.clientY);
+    });
+    addEventListener("pointercancel", () => { down = null; });
+    addEventListener("scroll", () => { down = null; }, { passive: true });
+    // the glow over the cell under the mouse; never for touch, where Safari would
+    // treat a tap that changes the page as a hover rather than a tap
     addEventListener("pointermove", e => {
-      if (!glow) return;
+      if (!glow || e.pointerType !== "mouse") return;
       const c = cellAt(e.clientX, e.clientY), w = c.r.width / grid.cols, h = c.r.height / grid.rows;
       Object.assign(glow.style, { left: c.r.left + c.col * w + "px", top: c.r.top + c.row * h + "px",
                                   width: w + "px", height: h + "px" });

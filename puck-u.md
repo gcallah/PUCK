@@ -1,7 +1,7 @@
 title: PUCK U
 subtitle: Puck University: an orientation, for those who want one
 ---
-*PUCK* is a novel by Gene Callahan, written in 1990. You will not find it here as a book. The book has been broken.
+*PUCK* is a novel by Gene Callahan, published in 2003. You will not find it here as a book. The book has been broken.
 
 ## The fracture
 

@@ -23,7 +23,7 @@
   --red-deep: #b0281a;
   --font-billing: "Federant", "Metamorphous", Georgia, serif;
   --font-caps: "Metamorphous", Georgia, serif;
-  --font-text: "IM Fell English", Georgia, serif;
+  --font-text: "Atkinson Hyperlegible", "Helvetica Neue", Arial, sans-serif;   /* clean and legible */
   --poster-width: 46rem;
   --spin: 240s;
   --pulse-period: 48s;     /* one full swing of the gradient, gold to blue and back */            /* mandala rotation: slow enough to feel, never to flash */
@@ -167,6 +167,7 @@ body {
 /* the way to PUCK U, just under "click anywhere to begin" */
 .puck-u { position: relative; margin: 0 0 .3rem; font: .8rem var(--font-caps); letter-spacing: .3em; }
 .puck-u a { color: var(--sign); text-decoration: none; }
+.puck-u .star { color: var(--gold); margin: 0 .6em; }
 .puck-u a:hover, .puck-u a:focus-visible { color: #fff7d6; text-decoration: underline 1px; text-underline-offset: .2em; }
 .begin {
   position: relative;
@@ -196,11 +197,12 @@ body {
 .backdrop, .backdrop-tint { position: fixed; inset: 0; z-index: -2; }
 .backdrop { background-size: cover; background-position: center; }
 .backdrop-tint { z-index: -1; mix-blend-mode: multiply; }
+.fragment-page .poster { max-width: 56rem; }   /* a wider frame for the larger reading text */
 .has-backdrop .poster.fragment { background: none; }
 .fragment { text-align: left; padding: 3.5rem 3.5rem 2.5rem; }
 .fragment-text {
   position: relative;
-  max-width: 38rem;
+  max-width: 46rem;      /* about 65 characters a line at this size */
   margin: 0 auto;
   padding: 2rem 2.2rem;
   background: var(--fragment-panel);
@@ -208,7 +210,7 @@ body {
   border: 2px solid var(--gold);
   backdrop-filter: blur(3px);
   border-radius: 1.2rem;
-  font: 1.38rem/1.85 var(--font-text);   /* large and airy, for easy reading */
+  font: 1.56rem/1.7 var(--font-text);   /* large and airy, for easy reading */
 }
 .fragment-text p { margin: 0 0 1.1em; }
 
@@ -259,6 +261,35 @@ body {
 }
 .drip-quote cite { display: block; margin-top: .4rem; font: inherit; color: var(--gold); }
 .drip .return { position: absolute; left: 0; right: 0; bottom: 1.5rem; margin: 0; }
+
+/* the quiz: Appendix A, answerable */
+.questions { list-style: none; margin: 1.4rem 0 0; padding: 0; }
+.questions .q { margin: 0 0 1.4rem; }
+.questions .q.sub { margin-left: 1.6rem; }
+.questions p { margin: 0 0 .5em; }
+.questions pre { margin: 0 0 .6em; padding: .7rem 1rem; overflow-x: auto; font-size: .85rem; line-height: 1.4;
+  background: rgba(0, 0, 0, .35); border-radius: .5rem; }
+.quiz textarea {
+  display: block; width: 100%; box-sizing: border-box; padding: .5rem .8rem; resize: vertical;
+  font: 1.05rem/1.5 var(--font-text); color: var(--paper);
+  background: rgba(0, 0, 0, .35); border: 1px solid color-mix(in srgb, var(--gold) 60%, transparent); border-radius: .6rem;
+}
+.quiz textarea:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 2px var(--sign-glow); }
+.quiz-text button {
+  font: 1rem var(--font-caps); letter-spacing: .16em; text-transform: uppercase; cursor: pointer;
+  color: var(--ink); background: var(--gold); border: 0; border-radius: 2rem; padding: .6rem 1.6rem;
+  box-shadow: 0 0 1rem var(--sign-glow);
+}
+.quiz-text button:hover, .quiz-text button:focus-visible { background: #fff0b0; outline: none; }
+.quiz-text .hand-in { text-align: center; margin: 1.6rem 0 0; }
+.quiz-text .verdict-again { text-align: center; margin: 3rem 0 0; }   /* room after the verdict */
+.verdict h2 { text-align: center; font-size: 1.5rem; margin-top: 1rem; }
+.verdict-quote { margin: 1.2rem 0 0; padding: 0 1rem; font-style: italic; font-size: 1.3rem; text-align: center; }
+.quiz-text .verdict-quote a.sign { text-decoration: none; }
+.footnotes { margin: 2.5rem 0 0; padding: 1rem 0 0 1.2rem; font-size: .9rem; line-height: 1.5;
+  border-top: 1px solid color-mix(in srgb, var(--gold) 35%, transparent); }
+.footnotes li { margin-bottom: .6em; }
+.quiz-text sup a, .footnotes a { color: var(--gold); text-decoration: none; }
 
 /* PUCK U: the optional orientation page */
 .puck-u-text h1, .puck-u-text h2 { font-family: var(--font-caps); font-weight: normal; color: var(--gold); }
