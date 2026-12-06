@@ -82,7 +82,7 @@ body {
 
 .presenter, .epigraph, .billing { position: relative; }
 /* a soft ink halo keeps the pale lettering legible whichever colour pulses past */
-.presenter, .epigraph, .billing span, .begin, .puck-u a {
+.presenter, .epigraph, .billing span, .begin, .puck-u a, .return {
   text-shadow: 0 0 2px rgba(29, 18, 32, .9), 0 0 8px rgba(29, 18, 32, .75);
 }
 .presenter {
@@ -239,6 +239,7 @@ body {
           letter-spacing: .2em; text-transform: uppercase; }
 .return a { color: var(--gold); text-decoration: none; }
 .return a:hover { color: var(--paper); }
+.return .star { color: var(--gold); margin: 0 .6em; }
 
 .colophon {
   text-align: center;
@@ -252,11 +253,7 @@ body {
   .poster { padding: 1.5rem 1rem 2rem; border-width: 6px; }
   .corner { width: 3rem; height: 3rem; }
   .presenter, .epigraph, .billing { position: relative; }
-/* a soft ink halo keeps the pale lettering legible whichever colour pulses past */
-.presenter, .epigraph, .billing span, .begin {
-  text-shadow: 0 0 2px rgba(29, 18, 32, .9), 0 0 8px rgba(29, 18, 32, .75);
-}
-.presenter { margin: .5rem 1.5rem 0; font-size: .75rem; }
+  .presenter { margin: .5rem 1.5rem 0; font-size: .75rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {

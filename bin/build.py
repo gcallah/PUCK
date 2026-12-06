@@ -342,7 +342,7 @@ def fragment_page(page):
   <article class="fragment-text">
 {body}
   </article>
-  <p class="return"><a href="../index.html">✦ return to the mandala ✦</a></p>
+  <p class="return"><span class="star">✦</span><a href="../index.html">Home</a><span class="star">✦</span><a href="../puck-u.html">PUCK U</a><span class="star">✦</span></p>
 </main>
 </body>
 </html>
@@ -381,7 +381,7 @@ def puck_u_page():
     <p class="subtitle">{esc(meta["subtitle"])}</p>
     {chr(10).join(out)}
   </article>
-  <p class="return"><a href="index.html">✦ return to the mandala ✦</a></p>
+  <p class="return"><span class="star">✦</span><a href="index.html">Home</a><span class="star">✦</span></p>
 </main>
 </body>
 </html>
