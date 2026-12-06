@@ -11,7 +11,6 @@ mandala emblem whose centre is a live kaleidoscopic fractal (trip.js).
 The novel's text lives in text/ (written once by bin/import.py) as raw
 material for the maze; it is deliberately not published as chapter pages.
 """
-import hashlib
 import html
 import json
 import math
@@ -24,23 +23,21 @@ OUT = ROOT / "docs"
 STATIC = ["style.css", "trip.js"]
 TEXT = ROOT / "text"
 
-# The home page is divided into len(REGIONS) wedges radiating from the mandala's
-# centre, clockwise from twelve o'clock; clicking in a wedge opens its fragment.
-# Add entries to add regions. Each fragment is a run of paragraphs:
-#   text: (unit slug, section, first paragraph, last paragraph or None for end of section)
-#         counted as in structure/scenes.json (body paragraphs only, from 0)
-#   bg:   background image in graphics/bg/ (credited in graphics/bg/SOURCES.md)
-#   mood: CSS filter applied to the image, and a tint laid over it
-REGIONS = [
-    {"text": ("prologue", "1", 1, None),       # the San Francisco crash: "Puck you all!"
-     "bg": None, "mood": "", "tint": "transparent"},
-    {"text": ("i-the-tower", "1", 0, 2),       # Hartomes captive in Solyp Tower
-     "bg": None, "mood": "", "tint": "transparent"},
-    {"text": ("intermission", "2", 0, 5),      # "you" wake in a body: "Welcome back"
-     "bg": None, "mood": "", "tint": "transparent"},
-    {"text": ("epilogue", "2", 0, None),       # the Stella Blue ending
-     "bg": None, "mood": "", "tint": "transparent"},
-]
+PAGES = ROOT / "pages"
+
+# The home page's clickable surface is a ROWS x COLS grid; cells are numbered row by
+# row from 1, and cell n opens a page excerpted from chapter n (the first such page in
+# pages/). Raise ROWS/COLS to make more, smaller cells.
+ROWS, COLS = 6, 3
+
+# Pages live in pages/ as chCC-sS-pAAA-BBB.md: chapter CC, section S, body paragraphs
+# AAA..BBB (counted from 0 as in structure/scenes.json). Make one with
+#   python3 bin/new_page.py <unit slug> <section> <first> <last>
+# Header lines (source:, chapter:, optional bg:, mood:, tint:) then '---' then the text.
+# bg is an image in graphics/bg/ (credited in graphics/bg/SOURCES.md); mood is a CSS
+# filter for it and tint a colour multiplied over it.
+ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X",
+         "XI", "XII", "XIII", "XIV", "XV", "XVI", "XVII", "XVIII"]
 
 SITE_TITLE = "PUCK"
 AUTHOR = "Gene Callahan"
@@ -200,7 +197,7 @@ def index_page():
   <p class="begin">Click anywhere to begin</p>
 </main>
 <footer class="colophon">{esc(FOOTER)}</footer>
-<div class="wedge" aria-hidden="true"></div>
+<div class="cell-glow" aria-hidden="true"></div>
 <script src="regions.js"></script>
 <script src="trip.js"></script>
 </body>
@@ -223,22 +220,38 @@ def section_paragraphs(slug, section):
     return paras.get(section, [])
 
 
-def fragment_href(region):
-    """Opaque file name, so nothing in the URL gives away the book's order."""
-    key = "{}#{}:{}-{}".format(*region["text"])
-    return "f/" + hashlib.sha1(key.encode()).hexdigest()[:10] + ".html"
+def unit_file(slug):
+    return next(TEXT.glob(f"[0-9][0-9]-{slug}.md"))
 
 
-def fragment_page(region):
-    slug, section, first, last = region["text"]
+def chapter_number(slug):
+    """1..18 for chapters I..XVIII, 0 for anything else (prologue, intermission...)."""
+    head = unit_file(slug).read_text(encoding="utf-8").split("\n---\n", 1)[0]
+    m = re.search(r"^number: (\w+)$", head, re.M)
+    return ROMAN.index(m.group(1)) + 1 if m and m.group(1) in ROMAN else 0
+
+
+def page_name(slug, section, first, last):
+    return f"ch{chapter_number(slug):02d}-s{section}-p{first:03d}-{last:03d}"
+
+
+def read_page(path):
+    head, text = path.read_text(encoding="utf-8").split("\n---\n", 1)
+    meta = dict(l.split(": ", 1) for l in head.splitlines() if ": " in l)
+    meta["paras"] = [p for p in re.split(r"\n\s*\n", text.strip()) if p]
+    meta["name"] = path.stem
+    meta["chapter"] = int(path.stem[2:4])
+    return meta
+
+
+def fragment_page(page):
     backdrop = ""
-    if region.get("bg"):
-        backdrop = (f'<div class="backdrop" aria-hidden="true" style="background-image: url(../bg/{region["bg"]}); '
-                    f'filter: {region.get("mood") or "none"};"></div>'
-                    f'<div class="backdrop-tint" aria-hidden="true" style="background: {region.get("tint", "transparent")};"></div>')
-    paras = section_paragraphs(slug, section)[first:None if last is None else last + 1]
+    if page.get("bg"):
+        backdrop = (f'<div class="backdrop" aria-hidden="true" style="background-image: url(../bg/{page["bg"]}); '
+                    f'filter: {page.get("mood") or "none"};"></div>'
+                    f'<div class="backdrop-tint" aria-hidden="true" style="background: {page.get("tint", "transparent")};"></div>')
     body = "\n".join(
-        "<p>" + esc(re.sub(r"\[\^\d+\]", "", p)).replace("\n", "<br>\n") + "</p>" for p in paras)
+        "<p>" + esc(re.sub(r"\[\^\d+\]", "", p)).replace("\n", "<br>\n") + "</p>" for p in page["paras"])
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -250,7 +263,7 @@ def fragment_page(region):
 <link rel="stylesheet" href="{FONTS_URL}">
 <link rel="stylesheet" href="../style.css">
 </head>
-<body class="fragment-page">
+<body class="fragment-page{" has-backdrop" if backdrop else ""}">
 {backdrop}
 <main class="poster fragment">
   {"".join(frame_corner(c) for c in ("tl", "tr", "bl", "br"))}
@@ -268,20 +281,26 @@ def main():
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir()
-    (OUT / "f").mkdir()
-    for region in REGIONS:
-        (OUT / fragment_href(region)).write_text(fragment_page(region), encoding="utf-8")
+    (OUT / "pages").mkdir()
+    pages = [read_page(p) for p in sorted(PAGES.glob("ch*.md"))]
+    for page in pages:
+        (OUT / "pages" / f"{page['name']}.html").write_text(fragment_page(page), encoding="utf-8")
     if (ROOT / "graphics" / "bg").exists():
         shutil.copytree(ROOT / "graphics" / "bg", OUT / "bg",
                         ignore=shutil.ignore_patterns("*.md", "originals"))
+    cells = []
+    for n in range(1, ROWS * COLS + 1):
+        page = next((p for p in pages if p["chapter"] == n), None)
+        cells.append(f"pages/{page['name']}.html" if page else None)
     (OUT / "regions.js").write_text(
-        "// generated by bin/build.py from REGIONS: one fragment per wedge, clockwise from 12 o'clock\n"
-        f"window.PUCK_REGIONS = {json.dumps([fragment_href(r) for r in REGIONS])};\n", encoding="utf-8")
+        "// generated by bin/build.py: the home page grid, cells row by row; cell n -> chapter n\n"
+        f"window.PUCK_GRID = {json.dumps({'rows': ROWS, 'cols': COLS, 'cells': cells})};\n", encoding="utf-8")
     (OUT / "index.html").write_text(index_page(), encoding="utf-8")
     for f in STATIC:
         shutil.copy(ROOT / f, OUT / f)
     (OUT / ".nojekyll").write_text("")
-    print(f"built {OUT.relative_to(ROOT)}/index.html and {len(REGIONS)} fragments")
+    print(f"built {OUT.relative_to(ROOT)}/index.html, {len(pages)} pages, "
+          f"{sum(c is not None for c in cells)}/{ROWS * COLS} grid cells linked")
 
 
 if __name__ == "__main__":

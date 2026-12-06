@@ -11,7 +11,7 @@
   --green-deep: #17805c;
   --gold: #e9b52c;
   /* gradient in the spaces between the poster's rings, centre to edge */
-  --wedge-glow: rgba(255, 240, 200, .10);
+  --cell-glow: rgba(255, 240, 200, .16);
   --fragment-panel: rgba(29, 18, 32, .82);   /* ink, letting the painting breathe through */
   --between-1: #e9b52c;
   --between-2: #e0702a;
@@ -168,25 +168,23 @@ body {
 }
 @keyframes breathe { 50% { opacity: .45; } }
 
-/* clickable wedges: a faint glow marks the one under the pointer */
+/* clickable grid: a faint glow marks the cell under the pointer */
 .has-regions { cursor: pointer; }
-.wedge {
+.cell-glow {
   position: fixed;
-  inset: 0;
   pointer-events: none;
   opacity: 0;
-  transition: opacity .6s;
-  background: conic-gradient(from var(--from, 0deg) at var(--cx, 50%) var(--cy, 50%),
-                             var(--wedge-glow) 0 var(--span, 90deg), transparent 0);
+  transition: opacity .5s;
+  background: radial-gradient(closest-side, var(--cell-glow), transparent);
   mix-blend-mode: screen;
 }
-.wedge.on { opacity: 1; }
+.cell-glow.on { opacity: 1; }
 
 /* fragment pages: each sits on its own painting, treated to its mood */
 .backdrop, .backdrop-tint { position: fixed; inset: 0; z-index: -2; }
 .backdrop { background-size: cover; background-position: center; }
 .backdrop-tint { z-index: -1; mix-blend-mode: multiply; }
-.fragment-page .poster.fragment { background: none; }
+.has-backdrop .poster.fragment { background: none; }
 .fragment { text-align: left; padding: 3.5rem 3.5rem 2.5rem; }
 .fragment-text {
   position: relative;
@@ -223,5 +221,5 @@ body {
 
 @media (prefers-reduced-motion: reduce) {
   .spin-slow, .spin-back, .begin { animation: none; }
-  .wedge { transition: none; }
+  .cell-glow { transition: none; }
 }

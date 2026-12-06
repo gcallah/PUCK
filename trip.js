@@ -10,37 +10,33 @@
     return [0, 2, 4].map(i => parseInt(hex.slice(i, i + 2), 16) / 255);
   }
 
-  // ---- regions: the page is cut into wedges around the mandala's centre ----
-  const regions = window.PUCK_REGIONS || [];
-  const emblem = document.querySelector(".emblem");
-  const wedge = document.querySelector(".wedge");
-  if (regions.length && emblem) {
-    const n = regions.length, span = 360 / n;
-    const centre = () => {
-      const r = emblem.getBoundingClientRect();
-      return [r.left + r.width / 2, r.top + r.height / 2];
-    };
-    const sector = (x, y) => {
-      const [cx, cy] = centre();
-      const deg = (Math.atan2(x - cx, cy - y) * 180 / Math.PI + 360) % 360;   // 0 = 12 o'clock, clockwise
-      return Math.floor(deg / span) % n;
+  // ---- grid: the poster is cut into rows x cols cells; cell n opens a page ----
+  const grid = window.PUCK_GRID;
+  const poster = document.querySelector(".poster");
+  const glow = document.querySelector(".cell-glow");
+  if (grid && poster) {
+    const cellAt = (x, y) => {
+      const r = poster.getBoundingClientRect();
+      const clamp = (v, n) => Math.min(n - 1, Math.max(0, Math.floor(v * n)));
+      const col = clamp((x - r.left) / r.width, grid.cols);
+      const row = clamp((y - r.top) / r.height, grid.rows);
+      return { row, col, r, href: grid.cells[row * grid.cols + col] };
     };
     document.body.classList.add("has-regions");
     addEventListener("click", e => {
       if (e.target.closest("a")) return;
-      location.href = regions[sector(e.clientX, e.clientY)];
+      const c = cellAt(e.clientX, e.clientY);
+      if (c.href) location.href = c.href;
     });
     addEventListener("pointermove", e => {
-      if (!wedge) return;
-      const [cx, cy] = centre();
-      const k = sector(e.clientX, e.clientY);
-      wedge.style.setProperty("--cx", cx + "px");
-      wedge.style.setProperty("--cy", cy + "px");
-      wedge.style.setProperty("--from", k * span + "deg");
-      wedge.style.setProperty("--span", span + "deg");
-      wedge.classList.add("on");
+      if (!glow) return;
+      const c = cellAt(e.clientX, e.clientY), w = c.r.width / grid.cols, h = c.r.height / grid.rows;
+      Object.assign(glow.style, { left: c.r.left + c.col * w + "px", top: c.r.top + c.row * h + "px",
+                                  width: w + "px", height: h + "px" });
+      glow.classList.toggle("on", !!c.href);
     });
-    document.addEventListener("pointerleave", () => wedge && wedge.classList.remove("on"));
+    addEventListener("scroll", () => glow && glow.classList.remove("on"));
+    document.addEventListener("pointerleave", () => glow && glow.classList.remove("on"));
   }
 
   // ---- fractal eye ----
