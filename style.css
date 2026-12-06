@@ -23,9 +23,6 @@
   --between-4: #3b1f6b;
   --purple: #4a1f78;
   --red-deep: #b0281a;
-  --indigo: #23306e;
-  --verdigris: #0b4f3c;    /* a darker green ground for the P, distinct from the poster */       /* Kells woad/indigo ground */
-  --red-dot: #f05a3a;      /* red-lead dots around the initials */     /* Buddhas on the yellow inner flames: a darker vermilion */       /* Buddhas on the orange-red inner flames */
   --font-billing: "Federant", "Metamorphous", Georgia, serif;
   --font-caps: "Metamorphous", Georgia, serif;
   --font-text: "IM Fell English", Georgia, serif;
@@ -86,14 +83,8 @@ body {
 }
 
 .title { display: block; width: 100%; height: auto; margin: .2rem 0 -.6rem; }
+.yarn .ply { fill: none; stroke: #000; stroke-opacity: .28; stroke-dasharray: 1.1 2.1; }  /* the twist of the plies */
 /* Insular majuscules: interlace on pigment grounds, ink contour, red-lead dots */
-.kells-ink { fill: var(--ink); }
-.kells-body.k1 { fill: url(#kells-1); }
-.kells-body.k2 { fill: url(#kells-2); }
-.kells-body.k3 { fill: url(#kells-3); }
-.kells-body.k4 { fill: url(#kells-4); }
-.kells-inline { fill: none; stroke: var(--gold); stroke-width: 1.5; }
-.kells-rule { fill: none; stroke: var(--paper); stroke-width: .8; opacity: .7; }
 
 .emblem {
   position: relative;

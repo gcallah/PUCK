@@ -134,30 +134,9 @@ def mandala_svg():
 </svg>"""
 
 
-def interlace(pid, ground, band, size=14):
-    """A faint woven ground: thin tone-on-tone diagonal threads, over and under."""
-    t = size
-    diag = [(-2, -2, t + 2, t + 2), (-2, t - 2, 2, t + 2), (t - 2, -2, t + 2, 2)]
-    anti = [(-2, t / 2 + 2, t / 2 + 2, -2), (t / 2 - 2, t + 2, t + 2, t / 2 - 2)]
-    over = [(t * .75 - 2.5, t * .75 + 2.5, t * .75 + 2.5, t * .75 - 2.5)]
-
-    def rib(segs):
-        return "".join(f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{ground}" stroke-width="3"/>'
-                       f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{band}" stroke-width="1.4" '
-                       f'stroke-opacity=".28"/>' for x1, y1, x2, y2 in segs)
-    return (f'<pattern id="{pid}" width="{t}" height="{t}" patternUnits="userSpaceOnUse">'
-            f'<rect width="{t}" height="{t}" fill="{ground}"/>{rib(anti)}{rib(diag)}{rib(over)}</pattern>')
-
-
-# The PUCK title, drawn once by bin/make_kells_title.py (Insular majuscules with
-# ink contour and red-lead dots); fills come from the interlace patterns below.
-KELLS_TITLE = (ROOT / "graphics" / "kells-title.svg").read_text(encoding="utf-8")
-
-# Book of Kells pigments: each letter woven on its own ground
-KELLS_PATTERNS = (interlace("kells-1", "var(--ink)", "var(--gold)") +
-                  interlace("kells-2", "var(--red)", "var(--paper)") +
-                  interlace("kells-3", "var(--ink)", "var(--gold)") +
-                  interlace("kells-4", "var(--red)", "var(--paper)"))
+# The PUCK title, drawn once by bin/make_yarn_title.py as a Huichol yarn painting
+# (nierika): rows of yarn following each letter's outline on a purple ground.
+YARN_TITLE = (ROOT / "graphics" / "yarn-title.svg").read_text(encoding="utf-8")
 
 
 def frame_corner(cls):
@@ -191,8 +170,7 @@ def index_page():
   {corners}
   <p class="presenter">{esc(PRESENTER)}</p>
   <svg class="title" viewBox="0 10 1000 395" role="img" aria-label="PUCK">
-    <defs>{KELLS_PATTERNS}</defs>
-    {KELLS_TITLE}
+    {YARN_TITLE}
   </svg>
   <div class="emblem">
     <canvas class="fractal" aria-hidden="true"></canvas>
