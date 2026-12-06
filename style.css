@@ -212,6 +212,54 @@ body {
 }
 .fragment-text p { margin: 0 0 1.1em; }
 
+/* Pick, pack, pock, puck: a drop over still water, four yarn words in a row above it.
+   The photo hangs from the top of the window; its drop starts 26% of the way down
+   the picture, and the picture is 69vw tall (or 100vh when the window is narrow), so
+   the row sits halfway between the top of the window and the drop. */
+.drip-page { margin: 0; min-height: 100vh; background: #0c0718; }
+.drip-photo {
+  position: fixed; inset: 0;
+  background: url(bg/water-drop.jpg) center top / cover no-repeat;
+  filter: brightness(.8) contrast(1.15);
+}
+.drip-photo::after {      /* tint the grey water the deep purple-blue of the poster's rim */
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(59, 31, 107, .55), rgba(35, 48, 110, .7));
+  mix-blend-mode: color;
+}
+.drip { position: relative; min-height: 100vh; }
+.drip-words {
+  position: absolute; left: 0; right: 0; top: max(9vw, 13vh); transform: translateY(-50%);
+  margin: 0; display: flex; justify-content: center; gap: 1.2vw;
+}
+.drip-word { display: block; filter: drop-shadow(0 .4rem .8rem rgba(0, 0, 0, .6)); }
+.drip-word svg { display: block; height: min(9.5vw, 16vh); width: auto; transition: transform .3s; }
+/* the words fall one at a time, like drops, at 72 beats a minute. Each takes a beat
+   to fade in as it falls, a beat at full strength, a beat to fade out, and rests a
+   beat; starting a beat apart, one is always arriving, one full, and one leaving */
+.drip-words { --beat: calc(60s / 72); }
+.drip-word { animation: plink calc(var(--beat) * 4) linear infinite both; }
+.drip-word.w1 { animation-delay: var(--beat); }
+.drip-word.w2 { animation-delay: calc(var(--beat) * 2); }
+.drip-word.w3 { animation-delay: calc(var(--beat) * 3); }
+@keyframes plink {
+  0%   { opacity: 0; transform: translateY(-.5em); animation-timing-function: cubic-bezier(.45, 0, .9, .6); }
+  25%  { opacity: 1; transform: translateY(0); }
+  50%  { opacity: 1; transform: translateY(0); animation-timing-function: ease-in-out; }
+  75%  { opacity: 0; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(0); }
+}
+/* a word you reach for stays */
+.drip-word:hover, .drip-word:focus-visible { animation-play-state: paused; opacity: 1; outline: none; }
+.drip-word:hover svg, .drip-word:focus-visible svg { transform: scale(1.06); }
+.drip-quote {
+  position: absolute; left: 0; right: 0; bottom: 4.5rem; margin: 0;
+  text-align: center; font: italic 1.25rem/1.45 var(--font-text); color: var(--paper);
+  text-shadow: 0 0 2px rgba(12, 7, 24, .9), 0 0 10px rgba(12, 7, 24, .8);
+}
+.drip-quote cite { display: block; margin-top: .4rem; font: inherit; color: var(--gold); }
+.drip .return { position: absolute; left: 0; right: 0; bottom: 1.5rem; margin: 0; }
+
 /* PUCK U: the optional orientation page */
 .puck-u-text h1, .puck-u-text h2 { font-family: var(--font-caps); font-weight: normal; color: var(--gold); }
 .puck-u-text h1 { margin: 0; font-size: 2.2rem; letter-spacing: .12em; text-align: center; }
@@ -274,6 +322,6 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .spin-slow, .spin-back, .begin, .poster { animation: none; }
+  .spin-slow, .spin-back, .begin, .poster, .drip-word { animation: none; }
   .cell-glow { transition: none; }
 }

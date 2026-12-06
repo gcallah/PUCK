@@ -24,3 +24,4 @@ filter (`mood:`) and a multiplied colour (`tint:`) to suit the excerpt.
 | dore-arachne.jpg | Gustave Doré, illustration to Dante's *Purgatorio*, Canto 12 (Arachne), 1868. https://commons.wikimedia.org/wiki/File:Purgatorio_Canto_12_(148974491).jpg | ch15 |
 | hunt-strayed-sheep.jpg | William Holman Hunt, *Our English Coasts ("Strayed Sheep")*, 1852 (Tate). https://commons.wikimedia.org/wiki/File:William_Holman_Hunt_-_Our_English_Coasts,_1852_(%60Strayed_Sheep%27)_-_Google_Art_Project.jpg | ch17 |
 | hammershoi-bedroom.jpg | Vilhelm Hammershøi, *Bedroom* (Sovekammer), 1890. https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i_-_Sovekammer_(1890).jpg | ch18 |
+| water-drop.jpg | Skitterphoto, *Water Drop Before It Hits the Water* (photograph), CC0. https://commons.wikimedia.org/wiki/File:Water_Drop_Before_It_Hits_The_Water.jpg | pick-pack-pock-puck |

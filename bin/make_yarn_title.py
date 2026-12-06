@@ -84,7 +84,21 @@ class FlatPen(BasePen):
     _endPath = _closePath
 
 
-def glyph_shape(font, ch, scale, x0):
+def open_k(scale, x0):
+    """A k drawn from strokes, for the words (not the title): Uncial Antiqua's k has
+    so short an ascender that, swollen into yarn, it reads as an r. This one has a
+    tall stem and a clear, open arm and leg. Font units, y up, like the glyphs."""
+    def stroke(pts, w):
+        return LineString([(x0 + x * scale, BASELINE - y * scale) for x, y in pts]).buffer(w * scale / 2)
+    shape = unary_union([stroke([(200, 0), (200, 1640)], 250),             # stem, rising well above c and i
+                         stroke([(300, 500), (1080, 1060)], 210),           # arm, up to the x-height
+                         stroke([(470, 620), (1180, 0)], 230)])              # leg, down to the baseline
+    return shape, 1330 * scale
+
+
+def glyph_shape(font, ch, scale, x0, plain_k=True):
+    if ch == "k" and not plain_k:
+        return open_k(scale, x0)
     gs = font.getGlyphSet()
     pen = FlatPen(gs)
     gs[font.getBestCmap()[ord(ch)]].draw(pen)
@@ -95,16 +109,19 @@ def glyph_shape(font, ch, scale, x0):
     return shape, gs[font.getBestCmap()[ord(ch)]].width * scale
 
 
-def letters(font_path):
+def letters(font_path, word=WORD, target_w=TARGET_W):
+    """One swollen shape per character; target_w=None keeps the font's own widths."""
     font = TTFont(font_path)
     scale = CAP_H / (font["OS/2"].sCapHeight or font["head"].unitsPerEm * 0.7)
     shapes, x = [], 0.0
-    for ch in WORD:
-        g, adv = glyph_shape(font, ch, scale, x)
-        shapes.append(g)
+    for ch in word:
+        g, adv = glyph_shape(font, ch, scale, x, plain_k=word == WORD)
+        if g is not None:
+            shapes.append(g)
         x += adv * 1.12
     minx, _, maxx, _ = unary_union(shapes).bounds
-    sx, left = TARGET_W / (maxx - minx), (VIEW_W - TARGET_W) / 2
+    target_w = target_w or (maxx - minx)
+    sx, left = target_w / (maxx - minx), (VIEW_W - target_w) / 2
     return [affinity.translate(affinity.scale(s, xfact=sx, yfact=1, origin=(minx, BASELINE)), left - minx)
             .buffer(SWELL, join_style=1).buffer(-6, join_style=1).buffer(6, join_style=1)
             for s in shapes]
@@ -238,13 +255,16 @@ def eye(x, y, r):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--font", required=True)
+    ap.add_argument("--word", help="draw this word instead of the title, at the font's own widths")
+    ap.add_argument("--colors", type=int, default=0, help="start the letters' colour schemes here")
+    ap.add_argument("--out", help="write a standalone <svg> here (with --word)")
     ap.add_argument("--panel", action="store_true",
                     help="set the letters on a purple yarn ground with border, dots and flowers")
     args = ap.parse_args()
     rng = random.Random(SEED)
-    shapes = letters(args.font)
+    shapes = letters(args.font, args.word, None) if args.word else letters(args.font)
     union = unary_union(shapes)
-    body = "".join(f'<g class="yarn-letter">{nested(s, SCHEMES[i % len(SCHEMES)])}</g>'
+    body = "".join(f'<g class="yarn-letter">{nested(s, SCHEMES[(i + args.colors) % len(SCHEMES)])}</g>'
                    for i, s in enumerate(shapes))
     # dark outline under each letter, the maroon line that rings every figure
     halo = "".join(yarn(d_rings(s.buffer(ROW, join_style=1)), MAROON) for s in shapes)
@@ -254,8 +274,18 @@ def main():
                  ground(union), fillers(union, rng), border()] + parts
     svg = f'<g class="yarn" fill="none" stroke-linejoin="round">{"".join(parts)}</g>\n'
     out = ROOT / "graphics" / "yarn-title.svg"
+    if args.word:       # a standalone picture of the word, cropped to its outline
+        x0, _, x1, _ = union.buffer(ROW + 2).bounds
+        y0, y1 = 50, 370      # the same height for every word, so a row of them shares a baseline
+        svg = (f'<svg class="yarn-word" xmlns="http://www.w3.org/2000/svg" '
+               f'viewBox="{x0:.0f} {y0:.0f} {x1 - x0:.0f} {y1 - y0:.0f}">{svg}</svg>\n')
+        out = Path(args.out).resolve()
+    try:
+        shown = out.relative_to(ROOT)
+    except ValueError:
+        shown = out
     out.write_text(svg, encoding="utf-8")
-    print(f"wrote {out.relative_to(ROOT)} ({len(svg) // 1024} KB)")
+    print(f"wrote {shown} ({len(svg) // 1024} KB)")
 
 
 if __name__ == "__main__":
