@@ -10,6 +10,7 @@
   --green: #1f9a70;        /* ... vibrates against viridian at a similar value */
   --green-deep: #17805c;
   --gold: #e9b52c;
+  --purple: #4a1f78;       /* Buddhas on the orange-red inner flames */
   --font-title: "Chicle", "Federant", Georgia, serif;
   --font-billing: "Federant", "Metamorphous", Georgia, serif;
   --font-caps: "Metamorphous", Georgia, serif;
@@ -93,7 +94,9 @@ body {
 .mandala .petal-c { fill: var(--paper); stroke: var(--ink); stroke-width: 3; }
 .mandala .band { fill: none; stroke: var(--ink); stroke-width: 82; }
 .mandala .vein-a { fill: var(--gold); stroke: var(--ink); stroke-width: 3; }
-.mandala .vein-b { fill: var(--red); stroke: none; }
+.mandala .vein-b { fill: var(--red); stroke: var(--ink); stroke-width: 2; }
+.mandala .buddha-a { fill: var(--red); }
+.mandala .buddha-b { fill: var(--purple); }
 .mandala .scallop { fill: none; stroke: var(--ink); stroke-width: 5; }
 .mandala .rim-thin { fill: none; stroke: var(--paper); stroke-width: 2; }
 .mandala .ring-red { fill: none; stroke: var(--red); stroke-width: 28; }

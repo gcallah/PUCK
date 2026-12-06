@@ -65,15 +65,37 @@ def scallops(n, r, depth, cls):
     return f'<path class="{cls}" d="{" ".join(pts)}"/>'
 
 
+# A seated Buddha in meditation: ushnisha, head, shoulders and arms, hands in lap,
+# legs in lotus. Drawn in a 100 x 120 box, head up.
+BUDDHA_SYMBOL = """<symbol id="buddha" viewBox="0 0 100 120">
+    <circle cx="50" cy="9" r="7"/>
+    <ellipse cx="50" cy="26" rx="13" ry="15"/>
+    <path d="M 34,46 Q 50,39 66,46 Q 81,52 79,70 Q 77,84 70,89 L 30,89 Q 23,84 21,70 Q 19,52 34,46 Z"/>
+    <path d="M 4,106 Q 8,86 32,86 L 68,86 Q 92,86 96,106 Q 50,121 4,106 Z"/>
+  </symbol>"""
+
+
+def ring_of_use(n, cls, width, radius, offset=0.0):
+    """n Buddhas of the given width, centred at `radius` on each flame's axis."""
+    h = width * 1.2
+    return "".join(
+        f'<use class="{cls}" href="#buddha" x="{-width / 2:.1f}" y="{-radius - h / 2:.1f}" '
+        f'width="{width}" height="{h:.1f}" transform="rotate({offset + i * 360 / n:.3f})"/>'
+        for i in range(n))
+
+
 def mandala_svg():
     outer = ring_of(16, petal(318, 488, 30, 8), "petal-a")
-    vein = ring_of(16, petal(330, 450, 13, 3), "vein-a")
+    vein = ring_of(16, petal(330, 462, 21, 4), "vein-a")
     outer2 = ring_of(16, petal(318, 430, 18, 5), "petal-b", 360 / 32)
-    vein2 = ring_of(16, petal(326, 405, 6, 2), "vein-b", 360 / 32)
+    vein2 = ring_of(16, petal(324, 414, 13, 3), "vein-b", 360 / 32)
+    # a seated Buddha in each inner flame, scaled to the flame, head toward the tip
+    buddhas = (ring_of_use(16, "buddha-a", 34, 386) +
+               ring_of_use(16, "buddha-b", 22, 362, 360 / 32))
     inner = ring_of(32, petal(242, 276, 8, 2), "petal-c")
     return f"""<svg class="mandala" viewBox="-500 -500 1000 1000" aria-hidden="true">
-  <defs><path id="ring-path" d="M 0,-291 A 291,291 0 1 1 -0.1,-291"/></defs>
-  <g class="spin-slow">{outer}{vein}{outer2}{vein2}
+  <defs>{BUDDHA_SYMBOL}<path id="ring-path" d="M 0,-291 A 291,291 0 1 1 -0.1,-291"/></defs>
+  <g class="spin-slow">{outer}{vein}{outer2}{vein2}{buddhas}
     {scallops(48, 318, 16, "scallop")}</g>
   <circle class="band" r="277"/>
   <circle class="rim-thin" r="313"/>
