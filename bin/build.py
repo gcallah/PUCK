@@ -11,17 +11,40 @@ mandala emblem whose centre is a live kaleidoscopic fractal (trip.js).
 The novel's text lives in text/ (written once by bin/import.py) as raw
 material for the maze; it is deliberately not published as chapter pages.
 """
+import hashlib
 import html
+import json
 import math
+import re
 import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs"
 STATIC = ["style.css", "trip.js"]
+TEXT = ROOT / "text"
+
+# The home page is divided into len(REGIONS) wedges radiating from the mandala's
+# centre, clockwise from twelve o'clock; clicking in a wedge opens its fragment.
+# Add entries to add regions. Each fragment is a run of paragraphs:
+#   text: (unit slug, section, first paragraph, last paragraph or None for end of section)
+#         counted as in structure/scenes.json (body paragraphs only, from 0)
+#   bg:   background image in graphics/bg/ (credited in graphics/bg/SOURCES.md)
+#   mood: CSS filter applied to the image, and a tint laid over it
+REGIONS = [
+    {"text": ("prologue", "1", 1, None),       # the San Francisco crash: "Puck you all!"
+     "bg": None, "mood": "", "tint": "transparent"},
+    {"text": ("i-the-tower", "1", 0, 2),       # Hartomes captive in Solyp Tower
+     "bg": None, "mood": "", "tint": "transparent"},
+    {"text": ("intermission", "2", 0, 5),      # "you" wake in a body: "Welcome back"
+     "bg": None, "mood": "", "tint": "transparent"},
+    {"text": ("epilogue", "2", 0, None),       # the Stella Blue ending
+     "bg": None, "mood": "", "tint": "transparent"},
+]
 
 SITE_TITLE = "PUCK"
 AUTHOR = "Gene Callahan"
+AUTHOR_URL = "https://gcallah.github.io/"   # the author's name always links home
 FONTS_URL = ("https://fonts.googleapis.com/css2?family=Federant&family=Metamorphous"
              "&family=IM+Fell+English:ital@0;1&display=swap")
 PRESENTER = "The Parallel Universal Consciousness Kompany presents"
@@ -31,7 +54,7 @@ HOME_EPIGRAPH = (
     "A Midsummer Night’s Dream",
 )
 RING_TEXT = "gate gate pāragate pārasaṃgate bodhi svāhā om ✦ " * 2
-FOOTER = f"PUCK © 1990 {AUTHOR}. All rights reserved."
+FOOTER = f"PUCK © 1990 {AUTHOR}. All rights reserved."  # plain text; linked in billing
 
 
 def petal(r1, r2, w, curl):
@@ -173,10 +196,69 @@ def index_page():
     {mandala_svg()}
   </div>
   <blockquote class="epigraph">{esc(quote)}<cite>{esc(cite)}</cite></blockquote>
-  <p class="billing"><span>an interactive novel by</span> {esc(AUTHOR)}</p>
+  <p class="billing"><span>an interactive novel by</span> <a href="{AUTHOR_URL}">{esc(AUTHOR)}</a></p>
+  <p class="begin">Click anywhere to begin</p>
 </main>
 <footer class="colophon">{esc(FOOTER)}</footer>
+<div class="wedge" aria-hidden="true"></div>
+<script src="regions.js"></script>
 <script src="trip.js"></script>
+</body>
+</html>
+"""
+
+
+def section_paragraphs(slug, section):
+    """Body paragraphs of one '## n' section of text/NN-slug.md (same rule as scenes.json)."""
+    path = next(TEXT.glob(f"[0-9][0-9]-{slug}.md"))
+    body = path.read_text(encoding="utf-8").split("\n---\n", 1)[1]
+    sec, paras = "0", {}
+    for b in re.split(r"\n\s*\n", body.strip()):
+        if m := re.match(r"^## (\d+)$", b):
+            sec = m.group(1)
+        elif b.startswith((">", "part-heading: ", "[^")) or re.match(r"^\*[\s*]+$", b):
+            continue
+        else:
+            paras.setdefault(sec, []).append(b)
+    return paras.get(section, [])
+
+
+def fragment_href(region):
+    """Opaque file name, so nothing in the URL gives away the book's order."""
+    key = "{}#{}:{}-{}".format(*region["text"])
+    return "f/" + hashlib.sha1(key.encode()).hexdigest()[:10] + ".html"
+
+
+def fragment_page(region):
+    slug, section, first, last = region["text"]
+    backdrop = ""
+    if region.get("bg"):
+        backdrop = (f'<div class="backdrop" aria-hidden="true" style="background-image: url(../bg/{region["bg"]}); '
+                    f'filter: {region.get("mood") or "none"};"></div>'
+                    f'<div class="backdrop-tint" aria-hidden="true" style="background: {region.get("tint", "transparent")};"></div>')
+    paras = section_paragraphs(slug, section)[first:None if last is None else last + 1]
+    body = "\n".join(
+        "<p>" + esc(re.sub(r"\[\^\d+\]", "", p)).replace("\n", "<br>\n") + "</p>" for p in paras)
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{SITE_TITLE}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{FONTS_URL}">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="fragment-page">
+{backdrop}
+<main class="poster fragment">
+  {"".join(frame_corner(c) for c in ("tl", "tr", "bl", "br"))}
+  <article class="fragment-text">
+{body}
+  </article>
+  <p class="return"><a href="../index.html">✦ return to the mandala ✦</a></p>
+</main>
 </body>
 </html>
 """
@@ -186,11 +268,20 @@ def main():
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir()
+    (OUT / "f").mkdir()
+    for region in REGIONS:
+        (OUT / fragment_href(region)).write_text(fragment_page(region), encoding="utf-8")
+    if (ROOT / "graphics" / "bg").exists():
+        shutil.copytree(ROOT / "graphics" / "bg", OUT / "bg",
+                        ignore=shutil.ignore_patterns("*.md", "originals"))
+    (OUT / "regions.js").write_text(
+        "// generated by bin/build.py from REGIONS: one fragment per wedge, clockwise from 12 o'clock\n"
+        f"window.PUCK_REGIONS = {json.dumps([fragment_href(r) for r in REGIONS])};\n", encoding="utf-8")
     (OUT / "index.html").write_text(index_page(), encoding="utf-8")
     for f in STATIC:
         shutil.copy(ROOT / f, OUT / f)
     (OUT / ".nojekyll").write_text("")
-    print(f"built {OUT.relative_to(ROOT)}/index.html")
+    print(f"built {OUT.relative_to(ROOT)}/index.html and {len(REGIONS)} fragments")
 
 
 if __name__ == "__main__":

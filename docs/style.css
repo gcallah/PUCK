@@ -11,6 +11,8 @@
   --green-deep: #17805c;
   --gold: #e9b52c;
   /* gradient in the spaces between the poster's rings, centre to edge */
+  --wedge-glow: rgba(255, 240, 200, .10);
+  --fragment-panel: rgba(29, 18, 32, .82);   /* ink, letting the painting breathe through */
   --between-1: #e9b52c;
   --between-2: #e0702a;
   --between-3: #1f9a70;
@@ -131,11 +133,9 @@ body {
 }
 .epigraph cite {
   display: block;
-  margin-top: .4rem;
-  font: .8rem var(--font-caps);
+  margin-top: .3rem;
+  font: inherit;            /* same face and size as the quotation */
   font-style: normal;
-  letter-spacing: .15em;
-  text-transform: uppercase;
   color: var(--gold);
 }
 
@@ -145,6 +145,8 @@ body {
   color: var(--red);
   text-shadow: 3px 3px 0 var(--ink);
 }
+.billing a { color: inherit; text-decoration: none; }
+.billing a:hover { color: var(--gold); }
 .billing span {
   display: block;
   font: .85rem var(--font-caps);
@@ -153,6 +155,55 @@ body {
   color: var(--paper);
   text-shadow: none;
 }
+
+.begin {
+  position: relative;
+  margin: .6rem 0 .3rem;
+  font: .95rem var(--font-caps);
+  letter-spacing: .25em;
+  text-transform: uppercase;
+  color: var(--gold);
+  animation: breathe 5s ease-in-out infinite;
+}
+@keyframes breathe { 50% { opacity: .45; } }
+
+/* clickable wedges: a faint glow marks the one under the pointer */
+.has-regions { cursor: pointer; }
+.wedge {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity .6s;
+  background: conic-gradient(from var(--from, 0deg) at var(--cx, 50%) var(--cy, 50%),
+                             var(--wedge-glow) 0 var(--span, 90deg), transparent 0);
+  mix-blend-mode: screen;
+}
+.wedge.on { opacity: 1; }
+
+/* fragment pages: each sits on its own painting, treated to its mood */
+.backdrop, .backdrop-tint { position: fixed; inset: 0; z-index: -2; }
+.backdrop { background-size: cover; background-position: center; }
+.backdrop-tint { z-index: -1; mix-blend-mode: multiply; }
+.fragment-page .poster.fragment { background: none; }
+.fragment { text-align: left; padding: 3.5rem 3.5rem 2.5rem; }
+.fragment-text {
+  position: relative;
+  max-width: 34rem;
+  margin: 0 auto;
+  padding: 2rem 2.2rem;
+  background: var(--fragment-panel);
+  color: var(--paper);
+  border: 2px solid var(--gold);
+  backdrop-filter: blur(3px);
+  border-radius: 1.2rem;
+  font: 1.15rem/1.65 var(--font-text);
+}
+.fragment-text p { margin: 0 0 .9em; }
+.return { position: relative; text-align: center; margin: 1.6rem 0 0; font: .9rem var(--font-caps);
+          letter-spacing: .2em; text-transform: uppercase; }
+.return a { color: var(--gold); text-decoration: none; }
+.return a:hover { color: var(--paper); }
 
 .colophon {
   text-align: center;
@@ -170,5 +221,6 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .spin-slow, .spin-back { animation: none; }
+  .spin-slow, .spin-back, .begin { animation: none; }
+  .wedge { transition: none; }
 }

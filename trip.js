@@ -10,6 +10,39 @@
     return [0, 2, 4].map(i => parseInt(hex.slice(i, i + 2), 16) / 255);
   }
 
+  // ---- regions: the page is cut into wedges around the mandala's centre ----
+  const regions = window.PUCK_REGIONS || [];
+  const emblem = document.querySelector(".emblem");
+  const wedge = document.querySelector(".wedge");
+  if (regions.length && emblem) {
+    const n = regions.length, span = 360 / n;
+    const centre = () => {
+      const r = emblem.getBoundingClientRect();
+      return [r.left + r.width / 2, r.top + r.height / 2];
+    };
+    const sector = (x, y) => {
+      const [cx, cy] = centre();
+      const deg = (Math.atan2(x - cx, cy - y) * 180 / Math.PI + 360) % 360;   // 0 = 12 o'clock, clockwise
+      return Math.floor(deg / span) % n;
+    };
+    document.body.classList.add("has-regions");
+    addEventListener("click", e => {
+      if (e.target.closest("a")) return;
+      location.href = regions[sector(e.clientX, e.clientY)];
+    });
+    addEventListener("pointermove", e => {
+      if (!wedge) return;
+      const [cx, cy] = centre();
+      const k = sector(e.clientX, e.clientY);
+      wedge.style.setProperty("--cx", cx + "px");
+      wedge.style.setProperty("--cy", cy + "px");
+      wedge.style.setProperty("--from", k * span + "deg");
+      wedge.style.setProperty("--span", span + "deg");
+      wedge.classList.add("on");
+    });
+    document.addEventListener("pointerleave", () => wedge && wedge.classList.remove("on"));
+  }
+
   // ---- fractal eye ----
   const canvas = document.querySelector(".fractal");
   const gl = canvas && canvas.getContext("webgl", { preserveDrawingBuffer: true });
