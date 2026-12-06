@@ -163,6 +163,7 @@ body {
   letter-spacing: .25em;
   text-transform: uppercase;
   color: var(--gold);
+  filter: brightness(1.3);
   animation: breathe 5s ease-in-out infinite;
 }
 @keyframes breathe { 50% { opacity: .45; } }
