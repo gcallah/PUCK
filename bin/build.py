@@ -75,28 +75,29 @@ BUDDHA_SYMBOL = """<symbol id="buddha" viewBox="0 0 100 120">
   </symbol>"""
 
 
-def ring_of_use(n, cls, width, radius, offset=0.0):
-    """n Buddhas of the given width, centred at `radius` on each flame's axis."""
+def ring_of_use(n, cls, width, seat, offset=0.0):
+    """n Buddhas of the given width on each flame's axis, base seated at radius `seat`."""
     h = width * 1.2
     return "".join(
-        f'<use class="{cls}" href="#buddha" x="{-width / 2:.1f}" y="{-radius - h / 2:.1f}" '
+        f'<use class="{cls}" href="#buddha" x="{-width / 2:.1f}" y="{-seat - h:.1f}" '
         f'width="{width}" height="{h:.1f}" transform="rotate({offset + i * 360 / n:.3f})"/>'
         for i in range(n))
 
 
 def mandala_svg():
     outer = ring_of(16, petal(318, 488, 30, 8), "petal-a")
-    vein = ring_of(16, petal(330, 462, 21, 4), "vein-a")
+    vein = ring_of(16, petal(318, 462, 24, 4), "vein-a")
     outer2 = ring_of(16, petal(318, 430, 18, 5), "petal-b", 360 / 32)
-    vein2 = ring_of(16, petal(324, 414, 13, 3), "vein-b", 360 / 32)
-    # a seated Buddha in each inner flame, scaled to the flame, head toward the tip
-    buddhas = (ring_of_use(16, "buddha-a", 34, 386) +
-               ring_of_use(16, "buddha-b", 22, 362, 360 / 32))
+    vein2 = ring_of(16, petal(318, 414, 15, 3), "vein-b", 360 / 32)
+    # a Buddha seated in each inner flame, scaled to the flame, his lotus base
+    # resting on the outer rim of the ring of words (r = 318)
+    buddhas = (ring_of_use(16, "buddha-a", 34, 319) +
+               ring_of_use(16, "buddha-b", 22, 319, 360 / 32))
     inner = ring_of(32, petal(242, 276, 8, 2), "petal-c")
     return f"""<svg class="mandala" viewBox="-500 -500 1000 1000" aria-hidden="true">
   <defs>{BUDDHA_SYMBOL}<path id="ring-path" d="M 0,-291 A 291,291 0 1 1 -0.1,-291"/></defs>
-  <g class="spin-slow">{outer}{vein}{outer2}{vein2}{buddhas}
-    {scallops(48, 318, 16, "scallop")}</g>
+  <g class="spin-slow">{outer}{vein}{outer2}{vein2}
+    {scallops(48, 318, 16, "scallop")}{buddhas}</g>
   <circle class="band" r="277"/>
   <circle class="rim-thin" r="313"/>
   <g class="spin-back">{inner}</g>
