@@ -12,6 +12,8 @@
   --gold: #e9b52c;
   /* gradient in the spaces between the poster's rings, centre to edge */
   --cell-glow: rgba(255, 240, 200, .16);
+  --sign: #ffd24a;                          /* linked words: bright gold */
+  --sign-glow: rgba(255, 210, 74, .55);
   --fragment-panel: rgba(29, 18, 32, .82);   /* ink, letting the painting breathe through */
   --between-1: #e9b52c;
   --between-2: #e0702a;
@@ -199,6 +201,21 @@ body {
   font: 1.15rem/1.65 var(--font-text);
 }
 .fragment-text p { margin: 0 0 .9em; }
+
+/* signs: words that lead elsewhere in the maze. Bright, not bold. */
+.fragment-text a.sign {
+  color: var(--sign);
+  text-decoration: underline 1px;
+  text-decoration-color: color-mix(in srgb, var(--sign) 55%, transparent);
+  text-underline-offset: .18em;
+  text-shadow: 0 0 .45em var(--sign-glow), 0 0 1.2em var(--sign-glow);
+  transition: color .3s, text-shadow .3s;
+}
+.fragment-text a.sign:hover, .fragment-text a.sign:focus-visible {
+  color: #fff7d6;
+  text-shadow: 0 0 .5em var(--sign), 0 0 1.6em var(--sign);
+  outline: none;
+}
 .return { position: relative; text-align: center; margin: 1.6rem 0 0; font: .9rem var(--font-caps);
           letter-spacing: .2em; text-transform: uppercase; }
 .return a { color: var(--gold); text-decoration: none; }

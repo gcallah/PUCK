@@ -8,7 +8,7 @@ Paragraphs are body paragraphs counted from 0 within the '## n' section, as in
 structure/scenes.json. The page file is then yours to edit (add bg:, mood:, tint:).
 """
 import sys
-from build import PAGES, page_name, section_paragraphs, chapter_number
+from build import PAGES, page_name, section_paragraphs
 
 
 def main(slug, section, first, last):
@@ -20,7 +20,7 @@ def main(slug, section, first, last):
     if out.exists():
         sys.exit(f"{out.name} exists; edit it instead")
     PAGES.mkdir(exist_ok=True)
-    head = f"source: {slug}#{section}:{first}-{last}\nchapter: {chapter_number(slug)}\n"
+    head = f"source: {slug}#{section}:{first}-{last}\nlayer: 0\n"
     out.write_text(head + "---\n" + "\n\n".join(paras[first:last + 1]) + "\n", encoding="utf-8")
     print(out.relative_to(PAGES.parent))
 

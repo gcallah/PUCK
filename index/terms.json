@@ -509,5 +509,81 @@
    "photonic"
   ],
   "see": []
+ },
+ {
+  "term": "Book of Night",
+  "kind": "motif",
+  "gloss": "The book from outside the universe on which Ea was designed; also the novel itself.",
+  "source": "",
+  "variants": [
+   "Book of Sleep",
+   "Book of Dreams"
+  ],
+  "see": [
+   "Puck",
+   "dream"
+  ]
+ },
+ {
+  "term": "moon",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "moons",
+   "moonlight",
+   "Moon"
+  ],
+  "see": [
+   "star",
+   "light"
+  ]
+ },
+ {
+  "term": "star",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "stars",
+   "starlight"
+  ],
+  "see": [
+   "moon",
+   "Stella"
+  ]
+ },
+ {
+  "term": "god",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "gods",
+   "goddess",
+   "goddesses"
+  ],
+  "see": []
+ },
+ {
+  "term": "mask",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "masks",
+   "masked"
+  ],
+  "see": [
+   "mirror"
+  ]
+ },
+ {
+  "term": "void",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [],
+  "see": []
  }
 ]

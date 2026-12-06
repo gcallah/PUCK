@@ -27,6 +27,9 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
   - 13 paragraphs in 2 units: xvi-comes-a-time, xvii-home-at-last
 - **Block Principle** (lexicon) — No situation is so bad that a police officer cannot make it worse.
   - 1 paragraphs in 1 units: prologue
+- **Book of Night** (motif) — The book from outside the universe on which Ea was designed; also the novel itself.
+  - 27 paragraphs in 9 units: ii-the-elder, iii-change, x-shifting-sands, xi-waking-up-is-hard-to-do, xii-the-cave-of-the-ice-queen, xiii-a-little-help-from-my-friends, xiv-ungud, xv-octopet-for-tenderfeet, xvi-comes-a-time
+  - see also: Puck, dream
 
 ## C
 
@@ -71,6 +74,8 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
 
 ## G
 
+- **god** (motif)
+  - 51 paragraphs in 18 units: prologue, i-the-tower, ii-the-elder, iii-change, iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vi-fun-for-all, vii-the-daze-of-our-lives, viii-take-me-out-to-the-ball-game-taddy, ix-bombs-away, x-shifting-sands, xi-waking-up-is-hard-to-do, xii-the-cave-of-the-ice-queen, xiii-a-little-help-from-my-friends, xiv-ungud, xvi-comes-a-time, xvii-home-at-last, xviii-dreams
 - **Guanhumara** (name) *Source:* Guanhumara: Geoffrey of Monmouth's Latin name for Guinevere (likely).
   - 77 paragraphs in 6 units: iii-change, x-shifting-sands, xiii-a-little-help-from-my-friends, xv-octopet-for-tenderfeet, xvi-comes-a-time, epilogue
 
@@ -101,10 +106,16 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
 
 - **Manhattan** (place) — Real-world place in the Morris frame.
   - 3 paragraphs in 3 units: iv-life-smiles-on-the-rich-and-famous, vi-fun-for-all, viii-take-me-out-to-the-ball-game-taddy
+- **mask** (motif)
+  - 4 paragraphs in 3 units: iv-life-smiles-on-the-rich-and-famous, xi-waking-up-is-hard-to-do, xvii-home-at-last
+  - see also: mirror
 - **Melchisedec** (name) *Source:* Melchizedek, priest-king in Genesis 14 and Hebrews.
   - 5 paragraphs in 1 units: xvii-home-at-last
 - **mirror** (motif)
   - 7 paragraphs in 5 units: prologue, i-the-tower, vii-the-daze-of-our-lives, x-shifting-sands, xvi-comes-a-time
+- **moon** (motif)
+  - 41 paragraphs in 18 units: i-the-tower, ii-the-elder, iii-change, v-welcome-to-the-jungle-life, vi-fun-for-all, vii-the-daze-of-our-lives, intermission, x-shifting-sands, xi-waking-up-is-hard-to-do, xii-the-cave-of-the-ice-queen, xiii-a-little-help-from-my-friends, xiv-ungud, xv-octopet-for-tenderfeet, xvi-comes-a-time, xvii-home-at-last, xviii-dreams, epilogue, appendix-a
+  - see also: star, light
 - **Morris** (name) — Dr. Morris Fitzmaurice, scientist who cured schizophrenia; the 'you' of the San Francisco prologue.
   - 359 paragraphs in 13 units: prologue, iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vi-fun-for-all, vii-the-daze-of-our-lives, viii-take-me-out-to-the-ball-game-taddy, ix-bombs-away, xiii-a-little-help-from-my-friends, xiv-ungud, xv-octopet-for-tenderfeet, xvi-comes-a-time, xvii-home-at-last, xviii-dreams
   - see also: Puck, Ann
@@ -154,6 +165,9 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
 - **Solyp Tower** (place) — Where Hartomes is held captive.
   - 1 paragraphs in 1 units: i-the-tower
   - see also: tower
+- **star** (motif)
+  - 45 paragraphs in 15 units: i-the-tower, ii-the-elder, iii-change, iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vi-fun-for-all, vii-the-daze-of-our-lives, ix-bombs-away, x-shifting-sands, xi-waking-up-is-hard-to-do, xiv-ungud, xv-octopet-for-tenderfeet, xvi-comes-a-time, xvii-home-at-last, epilogue
+  - see also: moon, Stella
 - **Stella** (name) *Source:* 'Stella Blue', Grateful Dead song quoted near the end (likely).
   - 102 paragraphs in 9 units: i-the-tower, ii-the-elder, iii-change, x-shifting-sands, xiii-a-little-help-from-my-friends, xiv-ungud, xv-octopet-for-tenderfeet, xvi-comes-a-time, epilogue
 
@@ -174,6 +188,11 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
 
 - **Uthralf** (name)
   - 13 paragraphs in 7 units: i-the-tower, ii-the-elder, x-shifting-sands, xii-the-cave-of-the-ice-queen, xiii-a-little-help-from-my-friends, xv-octopet-for-tenderfeet, xvi-comes-a-time
+
+## V
+
+- **void** (motif)
+  - 7 paragraphs in 4 units: ii-the-elder, vii-the-daze-of-our-lives, xi-waking-up-is-hard-to-do, xvi-comes-a-time
 
 ## Z
 
