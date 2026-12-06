@@ -1,0 +1,2777 @@
+[
+ {
+  "id": "front-matter#0.1",
+  "frame": "meta/paratext",
+  "place": "Wilton, Connecticut (author's signing place)",
+  "characters": [
+   "Gene Callahan (author)",
+   "L.W. (dedicatee)"
+  ],
+  "story_time": "Outside the fabula; dated Christmas Day, 1990 (composition time)",
+  "events": "Title, copyright, dedication, disclaimer and acknowledgements.",
+  "before": [],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "Christmas Day, 1990",
+   "Copyright 1990"
+  ]
+ },
+ {
+  "id": "prologue#1.1",
+  "frame": "interface/vision",
+  "place": "Unlocated: a park pond, snowy wood, grey sea; mind on the edge of waking",
+  "characters": [
+   "you (Morris, unnamed)"
+  ],
+  "story_time": "Timeless or ambiguous vision; it may be Morris's drugged perception on the crash night, just before prologue#1.2. Mixes sunshine, snow and sea, so it is not one real moment",
+  "events": "Second-person dream-vision: a solid world fades into clouds, snow and sea; a voice calls 'you'.",
+  "before": [],
+  "simultaneous_with": [
+   "prologue#1.2"
+  ],
+  "flashback_or_prophecy": "ambiguous",
+  "clues": [
+   "Awake, and you see before you a world",
+   "the solid world is fading",
+   "Somewhere, soft in the snowfall a voice calls you"
+  ]
+ },
+ {
+  "id": "prologue#1.2",
+  "frame": "earth-morris",
+  "place": "San Francisco, Mission St. & 20th, in a storm",
+  "characters": [
+   "you / Morris Fitzmaurice",
+   "two police officers"
+  ],
+  "story_time": "Crash night; the anchor 'now' of the Earth frame (near-future San Francisco, undated)",
+  "events": "Morris, high on ether, crashes his reprogrammed car into a streetlamp and curses the cops ('Puck you'); a cop punches him.",
+  "before": [],
+  "simultaneous_with": [
+   "prologue#1.3",
+   "prologue#2.1"
+  ],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "There is a storm on the bay",
+   "corner of Mission and 20th",
+   "you just slammed your car into it"
+  ],
+  "split_suggestion": "Arbitrary cut: 1.2/1.3 is one continuous arrest scene with no time or place break; merge them."
+ },
+ {
+  "id": "prologue#1.3",
+  "frame": "earth-morris",
+  "place": "San Francisco, Mission & 20th, then the back of the police car",
+  "characters": [
+   "Morris Fitzmaurice",
+   "two police officers"
+  ],
+  "story_time": "Same night, minutes after prologue#1.2",
+  "events": "Morris says he hacked the car's OS; the cops find drugs, learn he is the man who cured schizophrenia, and take him away as the scene dissolves into fog.",
+  "before": [
+   "prologue#1.2"
+  ],
+  "simultaneous_with": [
+   "prologue#2.1"
+  ],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "“Did you know you just confessed to a federal offense?”",
+   "the guy who discovered the cure for schizophrenia",
+   "into the San Francisco night"
+  ],
+  "split_suggestion": "The last paragraph (para 32, 'Deep in the shadows, once-solid forms dissolve… Look') is a frame-dissolving transition and could be its own interface fragment."
+ },
+ {
+  "id": "prologue#2.1",
+  "frame": "interface/vision",
+  "place": "Cosmic interface between dimensions; then Aimota's temple (Ea)",
+  "characters": [
+   "Morris",
+   "Hartomes and Costa (unnamed: 'two mercenaries')",
+   "Seth",
+   "Aimota"
+  ],
+  "story_time": "Para 0 is explicitly simultaneous with the crash night ('Even as, in the San Francisco rain, Morris swore'), when Hartomes and Costa are quarrelling over pay. The Seth–Aimota scene follows: after the quarrel and before Hartomes's capture, so roughly 6–7+ months before i-the-tower#1.1",
+  "events": "Morris's thoughts ripple into Ea while two mercenaries quarrel; Seth makes Aimota capture the mercenary (Hartomes) by planting a fake vision of Tun's downfall in her mind.",
+  "before": [
+   "prologue#1.2"
+  ],
+  "simultaneous_with": [
+   "prologue#1.2",
+   "prologue#1.3"
+  ],
+  "flashback_or_prophecy": "prophecy/vision",
+  "clues": [
+   "Even as, in the San Francisco rain, Morris swore at the cops",
+   "two mercaneries, argued over the division of their pay",
+   "Now, would you like to know where to find this man?"
+  ],
+  "split_suggestion": "Split after para 0: para 0 is the cosmic simultaneity bridge (crash night); paras 1–11 are the Seth/Aimota scene in Ea, slightly later (after the quarrel, before the capture)."
+ },
+ {
+  "id": "i-the-tower#1.1",
+  "frame": "ea",
+  "place": "Solyp Tower, by the sea at Simdemon",
+  "characters": [
+   "Hartomes",
+   "Aimota (recalled)",
+   "Costa (mentioned)"
+  ],
+  "story_time": "Winter, 'months now (six? seven?)' into Hartomes's captivity, so several months after prologue#2.1. Holds a recap flashback to Aimota's demand at his capture",
+  "events": "Hartomes, captive, refuses Aimota's blood-oath demand to kill an unknown man and expects to die mad in his cell.",
+  "before": [
+   "prologue#2.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "Months now (six? seven?)",
+   "watched the winter drag on",
+   "Aimota, Chief Priestess of Tun, had sworn"
+  ]
+ },
+ {
+  "id": "i-the-tower#1.2",
+  "frame": "ea",
+  "place": "Solyp Tower",
+  "characters": [
+   "Hartomes",
+   "Costa (remembered)"
+  ],
+  "story_time": "Spring into summer of the captivity ('As the days grew longer… as the summer aged')",
+  "events": "Hartomes starts starving himself; recalls his quarrel with Costa and his pattern of destroying friendships; sinks into madness.",
+  "before": [
+   "i-the-tower#1.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "As the days grew longer",
+   "They had fought over the division of pay",
+   "As the weeks went on and the summer aged"
+  ],
+  "split_suggestion": "Spans spring to late summer; paras 4 (quarrel backstory) is a flashback to the event simultaneous with the crash night."
+ },
+ {
+  "id": "i-the-tower#1.3",
+  "frame": "ea",
+  "place": "Solyp Tower cell; Hartomes's memories of Siannan and Clongo; moonlit vision",
+  "characters": [
+   "Hartomes",
+   "guards and whore (hallucinated?)",
+   "his father, mother, first lover, Costa (memories)",
+   "the vision-woman (Guanhumara?/goddess)"
+  ],
+  "story_time": "Late summer, the depths of his starvation, nights before he turns back; with flashbacks to his childhood (ages 11–20) and a vision on a full-moon night",
+  "events": "Hallucinatory nights of lust, flies and rats; long memories of his father's execution by Naegar, beggary, prison and meeting Costa; a radiant woman tells him to 'Turn around' and live.",
+  "before": [
+   "i-the-tower#1.2"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "ambiguous",
+  "clues": [
+   "Toward morning a cloud of flies invaded.",
+   "More and more he roamed through his childhood.",
+   "Then one night, the full moon glimmering off the water"
+  ],
+  "split_suggestion": "Split into: paras 6–7 (hallucination nights, present); paras 8–9 (childhood flashback: Siannan, age 11–20, Clongo prison, meeting Costa); paras 10–13 (full-moon vision)."
+ },
+ {
+  "id": "i-the-tower#1.4",
+  "frame": "ea",
+  "place": "Solyp Tower",
+  "characters": [
+   "Hartomes",
+   "Costa"
+  ],
+  "story_time": "The morning after the vision, then 'three weeks later' (rescue day, late summer / early autumn)",
+  "events": "Hartomes wakes determined to live and gets stronger; three weeks later Costa axes the door open and Hartomes weeps in his arms.",
+  "before": [
+   "i-the-tower#1.3"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "He awoke with a strange, haunting memory",
+   "Three weeks later Hartomes was still weak"
+  ],
+  "split_suggestion": "Split at para 15 ('Three weeks later'): a three-week time jump."
+ },
+ {
+  "id": "i-the-tower#2.1",
+  "frame": "ea",
+  "place": "Stella's mother's farmhouse near a village (location in Ea unstated)",
+  "characters": [
+   "Stella",
+   "her mother (the old woman)"
+  ],
+  "story_time": "Undated, habitual/iterative ('each conversation was in essence the same'); Stella is 21. Probably the same year as Hartomes's captivity, but the text gives no link",
+  "events": "The old mother frets that Stella, 21, refuses all suitors; Stella deflects her questions.",
+  "before": [],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "Here she was, twenty-one",
+   "each conversation was in essence the same"
+  ]
+ },
+ {
+  "id": "i-the-tower#3.1",
+  "frame": "ea",
+  "place": "Hills on the way to Thessalia (scout); Seth's watchtower fortress in Svartheim",
+  "characters": [
+   "a black-cloaked scout",
+   "Lord Seth",
+   "a servant",
+   "the Render (recalled)",
+   "Uthralf, Asuralf"
+  ],
+  "story_time": "'Present' of Seth's plot: the Render's return is imminent (probably around or after Hartomes's captivity; exact link unclear). Long flashbacks go back to the dawn of creation, the prison world, the Third War, and the Render's past lives (centuries on Earth)",
+  "events": "A scout hunts for the returning 'prodigal'; Seth, sure of victory, recalls his imprisonment, the Render's crossing and the Third War, and his centuries-long plot to break the Render through martyrdoms (philosopher, religious martyr, scientist).",
+  "before": [
+   "prologue#2.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "flashback",
+  "clues": [
+   "one who will soon return",
+   "the Render was now ripe for the taking",
+   "the time just after the Third War"
+  ],
+  "split_suggestion": "Split into: para 0 (scout, present tense); para 1–2 (Seth in watchtower, present, plus memory of creation); paras 3–4 (flashback: prison world, Render's first crossing, Third War); para 5 (Render's past lives on Earth, then back to present)."
+ },
+ {
+  "id": "ii-the-elder#1.1",
+  "frame": "ea",
+  "place": "An Ea battlefield and village just after the Third War; Naegar's house; returns to Seth's watchtower",
+  "characters": [
+   "Seth",
+   "an unnamed noble's body (king's maternal uncle)",
+   "Naegar",
+   "market men"
+  ],
+  "story_time": "Flashback: immediately after the Third War (centuries ago; Tuoath held the Book 'for centuries after the Third War'). Last para returns to the watchtower present of i-the-tower#3.1",
+  "events": "Being sucked back into prison, Seth takes over a dying noble's body, learns hunger, money and speech, and is taken in by King Naegar, whom he plans to make his puppet.",
+  "before": [],
+  "simultaneous_with": [
+   "i-the-tower#3.1"
+  ],
+  "flashback_or_prophecy": "flashback",
+  "clues": [
+   "he had felt the pull",
+   "forces which had fought with him in the Third War",
+   "Lord Seth retasted those acerbic times"
+  ],
+  "split_suggestion": "Split off para 11 (back in the present watchtower, continuing i-the-tower#3.1)."
+ },
+ {
+  "id": "ii-the-elder#2.1",
+  "frame": "ea",
+  "place": "Solyp Tower beach; open heath; Pyrus Forest; Ovic Road caravan camp; Shogar's wagon",
+  "characters": [
+   "Hartomes",
+   "Costa",
+   "guard captain",
+   "Lorea",
+   "Shogar",
+   "Shogar's woman"
+  ],
+  "story_time": "Rescue day (end of i-the-tower#1.4) through the next afternoon; early autumn ('leaves… just starting to explode with autumn color')",
+  "events": "They make up and set off; Costa explains he is collecting Shogar's debt for King Neref; next day at the caravan Hartomes meets Lorea, and Shogar pays with a fragment of the Book of Night.",
+  "before": [
+   "i-the-tower#1.4"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "Once outside the tower",
+   "just starting to explode with autumn color",
+   "They spent the night camped in a small hollow"
+  ],
+  "split_suggestion": "Span crosses a night and multiple places: split at para 22 ('They spent the night…') and/or para 23 ('It was mid-afternoon… caught up with the caravan')."
+ },
+ {
+  "id": "ii-the-elder#2.2",
+  "frame": "ea",
+  "place": "Lorea's wagon in the caravan camp",
+  "characters": [
+   "Hartomes",
+   "Costa",
+   "Lorea"
+  ],
+  "story_time": "Evening of the caravan day (same day as the end of ii-the-elder#2.1)",
+  "events": "Supper in Lorea's wagon; Hartomes and Lorea become lovers.",
+  "before": [
+   "ii-the-elder#2.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "The setting sun poked golden fingers down"
+  ]
+ },
+ {
+  "id": "ii-the-elder#3.1",
+  "frame": "ea",
+  "place": "Stella's village market",
+  "characters": [
+   "Stella",
+   "Uxlan/Ixlan",
+   "cheese merchant"
+  ],
+  "story_time": "Undated; after i-the-tower#2.1 in discourse; Stella still waiting ('this endless waiting')",
+  "events": "Stella sells cheese; her suitor Uxlan begs for a chance and tries to kiss her; she flees.",
+  "before": [],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "this endless waiting",
+   "waiting for the great events of history to awaken her"
+  ]
+ },
+ {
+  "id": "ii-the-elder#4.1",
+  "frame": "ea",
+  "place": "Caravan camp, then deep Pyrus Forest, a pine grove by a lake",
+  "characters": [
+   "Hartomes",
+   "Costa",
+   "Lorea",
+   "the unicorn"
+  ],
+  "story_time": "Morning after ii-the-elder#2.2 through that night (moonrise)",
+  "events": "They leave Lorea and head west to Thessalia; at night the forest's dark presence attacks their minds until moonrise and a black-horned unicorn names Hartomes as bound to the Render, 'the Opener of the Way'.",
+  "before": [
+   "ii-the-elder#2.2"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "prophecy/vision",
+  "clues": [
+   "Hartomes awoke to find the morning bright",
+   "By nightfall they had reached a grove of pines",
+   "A man will soon return whom we have seen before"
+  ],
+  "split_suggestion": "Morning departure (paras 0–2) and night forest/unicorn (paras 3+) could be split."
+ },
+ {
+  "id": "iii-change#1.1",
+  "frame": "ea",
+  "place": "Amal-hekep swamp, hills above the falls of Chismar-napareth, river bank",
+  "characters": [
+   "Hartomes",
+   "Costa",
+   "Birfolg",
+   "Tuoathians (Jast, Neprow, a dead third)"
+  ],
+  "story_time": "'Two weeks after their encounters with Shogar and the unicorn'. Paras 0–3 are timeless geography and legendary history of Tuoath",
+  "events": "Exposition on Tuoath's geography and decline; in the swamp the pair hear a scream, kill Birfolg ambushers, and Hartomes dives into the river after a drowning Tuoathian.",
+  "before": [
+   "ii-the-elder#4.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "Two weeks after their encounters with Shogar and the unicorn",
+   "the god Naegar, whose incarnation was today High King"
+  ],
+  "split_suggestion": "Split after para 3: paras 0–3 are atemporal exposition/legend (Tuoath's ancient empire, curse by Naegar); para 4+ is the scene."
+ },
+ {
+  "id": "iii-change#1.2",
+  "frame": "ea",
+  "place": "River above the falls of Chismar-napareth",
+  "characters": [
+   "Hartomes",
+   "Costa",
+   "a Birfolg",
+   "Jast"
+  ],
+  "story_time": "Continuous with iii-change#1.1, minutes later",
+  "events": "Costa kills the darting Birfolg; Hartomes, poisoned by a dart, catches a rock near the falls and is pulled ashore by rope.",
+  "before": [
+   "iii-change#1.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "Costa had just dispatched his last opponent"
+  ]
+ },
+ {
+  "id": "iii-change#2.1",
+  "frame": "ea",
+  "place": "River bank by the falls",
+  "characters": [
+   "Hartomes",
+   "Costa",
+   "Jast",
+   "Neprow"
+  ],
+  "story_time": "Immediately after iii-change#1.2",
+  "events": "The Tuoathians reveal they were sent to recruit Hartomes, offer rubies; Hartomes agrees to go to Temuir despite Costa's distrust.",
+  "before": [
+   "iii-change#1.2"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "You’re strangers, yet you risked your lives to save ours"
+  ]
+ },
+ {
+  "id": "iii-change#2.2",
+  "frame": "ea",
+  "place": "Cliff descent to the Plain of Tuoath; night trail north along the Asja",
+  "characters": [
+   "Hartomes",
+   "Costa",
+   "Jast",
+   "Neprow"
+  ],
+  "story_time": "Same day as iii-change#2.1 into the night (orange moonrise); Costa leaves west for Thessalia",
+  "events": "Costa departs; poisoned Hartomes walks north with the Tuoathians under the stars (Menelvagor, L'albareth) and drifts into a visionary detachment.",
+  "before": [
+   "iii-change#2.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "After a quick meal Hartomes said good-bye to Costa",
+   "an orange moon rose in the east"
+  ]
+ },
+ {
+  "id": "iii-change#3.1",
+  "frame": "ea",
+  "place": "Herb site on the plain, then forced march to Temuir",
+  "characters": [
+   "Hartomes",
+   "Jast",
+   "Neprow",
+   "unseen ape-like creature"
+  ],
+  "story_time": "That night through roughly two more days ('mid-morning', 'late that evening', 'through the next day', 'twilight')",
+  "events": "They wake to a camp wrecked by an alien beast; hunt jules; forced march brings an unconscious Hartomes to Temuir at twilight.",
+  "before": [
+   "iii-change#2.2"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "It was mid-morning when Jast awoke",
+   "Their forced march continued through the next day",
+   "twilight before they drew within sight of Temuir"
+  ],
+  "split_suggestion": "Spans ~2 days: could split at para 14/15 (evening; next day's arrival at Temuir)."
+ },
+ {
+  "id": "iii-change#4.1",
+  "frame": "ea",
+  "place": "Albayon palace grounds, the Dragon Garden",
+  "characters": [
+   "Seth",
+   "Duke Esiro"
+  ],
+  "story_time": "'that day', undated, but before Emirseve (winter solstice) and probably during Hartomes's autumn in Temuir; Seth is 'in from the country'",
+  "events": "Seth hypnotically steers Duke Esiro into a coup planned for dawn after Emirseve, meeting in the Leth Forest.",
+  "before": [
+   "ii-the-elder#1.1"
+  ],
+  "simultaneous_with": [
+   "iii-change#4.2",
+   "iii-change#4.3",
+   "iii-change#4.4"
+  ],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "Seth had several tasks to accomplish that day",
+   "the day after Emirseve",
+   "the day the sun begins its return"
+  ]
+ },
+ {
+  "id": "iii-change#4.2",
+  "frame": "ea",
+  "place": "Albayon Castle, a Court girl's room",
+  "characters": [
+   "Seth",
+   "a blonde Court girl"
+  ],
+  "story_time": "Same day as iii-change#4.1, next errand",
+  "events": "Seth recruits a Court girl to seduce Esiro after Emirsday and report to him.",
+  "before": [
+   "iii-change#4.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "Seth’s next stop",
+   "after Emirsday"
+  ]
+ },
+ {
+  "id": "iii-change#4.3",
+  "frame": "ea",
+  "place": "Albayon throne room",
+  "characters": [
+   "Seth",
+   "King Naegar",
+   "Queen Angra"
+  ],
+  "story_time": "Same day, later",
+  "events": "Seth bows to Naegar and Angra while imagining a torture machine for them, and gets leave to study the Book of Night.",
+  "before": [
+   "iii-change#4.2"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "It’s good to see you in from the country!"
+  ]
+ },
+ {
+  "id": "iii-change#4.4",
+  "frame": "ea",
+  "place": "Chamber under Albayon Castle holding the Book of Night fragment",
+  "characters": [
+   "Seth",
+   "four elementals in tapestries"
+  ],
+  "story_time": "Same day, last errand; anticipates the Render's future visit",
+  "events": "Seth checks his spy-elementals and plans to lure the Render with the book to Mount Benuit; the book shows him nothing today.",
+  "before": [
+   "iii-change#4.3"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "prophecy/vision",
+  "clues": [
+   "the Render when he arrived in this room",
+   "Soon it would give him everything."
+  ]
+ },
+ {
+  "id": "iii-change#5.1",
+  "frame": "ea",
+  "place": "Hartomes's sickroom in the Temuir palace (after a dream at a wall)",
+  "characters": [
+   "Hartomes",
+   "healer",
+   "King Artios",
+   "Queen Guanhumara"
+  ],
+  "story_time": "Day after arrival at Temuir (he wakes 'good afternoon'); opens with his fever-dream",
+  "events": "After a nightmare of being exiled through a wall into darkness, Hartomes wakes to meet Artios and Guanhumara, whom he seems to recognize; he agrees to recover the Book of Night for ten rubies.",
+  "before": [
+   "iii-change#3.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "dream",
+  "clues": [
+   "Hartomes was beside a wall.",
+   "Or might we better say good afternoon."
+  ],
+  "split_suggestion": "Split paras 0–1 (dream) from 2+ (waking scene)."
+ },
+ {
+  "id": "iii-change#6.1",
+  "frame": "ea",
+  "place": "Temuir city and palace gardens",
+  "characters": [
+   "Hartomes",
+   "Miome",
+   "Artios",
+   "Guanhumara",
+   "ministers"
+  ],
+  "story_time": "'Over the next several weeks'; autumn growing old toward winter (iterative summary)",
+  "events": "Hartomes recuperates, explores Temuir's arts, befriends Miome, and joins nightly planning to recover the eighteen book segments.",
+  "before": [
+   "iii-change#5.1"
+  ],
+  "simultaneous_with": [
+   "iii-change#7.1"
+  ],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "Over the next several weeks",
+   "as the autumn grew old"
+  ]
+ },
+ {
+  "id": "iii-change#7.1",
+  "frame": "ea",
+  "place": "Woods and a lake shore near Stella's home, in an autumn storm",
+  "characters": [
+   "Stella",
+   "Zehuti"
+  ],
+  "story_time": "Autumn; the season matches Hartomes's weeks in Temuir, so it is probably simultaneous (only a guess)",
+  "events": "In a storm Stella despairs; the old man Zehuti tells her 'the day we've waited for is nearly here'.",
+  "before": [
+   "ii-the-elder#3.1"
+  ],
+  "simultaneous_with": [
+   "iii-change#6.1"
+  ],
+  "flashback_or_prophecy": "prophecy/vision",
+  "clues": [
+   "An autumn storm had blown in from the ocean",
+   "the day we’ve waited for is nearly here"
+  ]
+ },
+ {
+  "id": "iii-change#8.1",
+  "frame": "ea",
+  "place": "Palace walls/watchtower of Temuir, at night",
+  "characters": [
+   "Hartomes",
+   "Guanhumara"
+  ],
+  "story_time": "During the several weeks of iii-change#6.1, 'one night when Artios was away'; autumn, meteor-shower night",
+  "events": "Watching a meteor shower, Guanhumara and Hartomes talk of loneliness, stars as suns, and the Book of Night's origin from a lost island civilization.",
+  "before": [
+   "iii-change#5.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "One night when Artios was away from Temuir",
+   "The autumn stars sparkled faintly"
+  ]
+ },
+ {
+  "id": "iii-change#9.1",
+  "frame": "ea",
+  "place": "Mangan stables beneath the palace; pine hillside along the Asja",
+  "characters": [
+   "Hartomes",
+   "Guanhumara",
+   "guards"
+  ],
+  "story_time": "'Early the next morning' after iii-change#8.1",
+  "events": "Guanhumara takes Hartomes riding on illusion-casting mangans and teases him; their intimacy grows.",
+  "before": [
+   "iii-change#8.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "Early the next morning"
+  ]
+ },
+ {
+  "id": "iii-change#10.1",
+  "frame": "ea",
+  "place": "Temuir palace meeting room",
+  "characters": [
+   "Artios",
+   "Hartomes"
+  ],
+  "story_time": "Undated night during the Temuir weeks; Artios is present, so probably after his border tour (after iii-change#8.1), but not certain",
+  "events": "After a council, Artios confides he is weary of kingship; Hartomes says he would now do the job for free.",
+  "before": [
+   "iii-change#5.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "The council session wore on until the early morning."
+  ]
+ },
+ {
+  "id": "iv-life-smiles-on-the-rich-and-famous#1.1",
+  "frame": "earth-morris",
+  "place": "Manhattan (Fifth Ave & 32nd, NYU, Kenny's Castaway), South Bronx, I-95, Port Chester bar",
+  "characters": [
+   "Morris Fitzmaurice",
+   "Doc Block",
+   "bartender"
+  ],
+  "story_time": "Earth, December 2003 (Christmas lights up; a year after the 2002 discovery, presumably shortly before Dec 13). Evening into past midnight. About 6 years before the prologue crash (Jan 2010). Includes a brief memory of early courtship with Ann (~1996).",
+  "events": "Morris and Doc see a dull workstation demo at NYU, drink, get lost in the South Bronx and on I-95, and drink in Port Chester until out of money.",
+  "before": [],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "Christmas lights garlanded around the trees",
+   "They had been married seven years",
+   "it was past midnight"
+  ]
+ },
+ {
+  "id": "iv-life-smiles-on-the-rich-and-famous#1.2",
+  "frame": "earth-morris",
+  "place": "Morris and Ann's house, Norwalk CT",
+  "characters": [
+   "Morris",
+   "Ann"
+  ],
+  "story_time": "Same night as #1.1, about 3 a.m.; December 2003.",
+  "events": "Morris sneaks home drunk, crashes into the coffee table, and Ann scolds him.",
+  "before": [
+   "iv-life-smiles-on-the-rich-and-famous#1.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "at three in the morining, tired and drunk",
+   "“Morris, sometimes I feel like I have a teenage son.”"
+  ]
+ },
+ {
+  "id": "iv-life-smiles-on-the-rich-and-famous#2.1",
+  "frame": "earth-morris",
+  "place": "Norwalk house; drive to South Norwalk station",
+  "characters": [
+   "Morris"
+  ],
+  "story_time": "December 13, 2003 (\"just twelve days before Christmas\"), late afternoon. Exposition looks back to 2002 discovery, Nobel, a year of fame.",
+  "events": "Exposition of Morris's schizophrenia cure, fame and drug use; he snorts a line and drives to the train singing Steely Dan's \"Razor Boy\".",
+  "before": [
+   "iv-life-smiles-on-the-rich-and-famous#1.2"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "it was just twelve days before Christmas",
+   "by the previous year, 2002",
+   "He had to catch the 4:59 to New Haven"
+  ],
+  "split_suggestion": "Paras 0-2 are background summary covering 2002-2003; the scene proper starts with the snack/departure."
+ },
+ {
+  "id": "iv-life-smiles-on-the-rich-and-famous#2.2",
+  "frame": "earth-morris",
+  "place": "Train from South Norwalk toward New Haven",
+  "characters": [
+   "Morris",
+   "old man with white hair and cane",
+   "skier reading fantasy novel",
+   "blonde in maroon dress",
+   "conductor"
+  ],
+  "story_time": "Same evening, Dec 13, 2003. Contains an involuntary memory of a seawall embrace Morris cannot place (possibly another life/world).",
+  "events": "On the train Morris glimpses the fantasy novel \"Book of Leto\", has a displaced sea-green-eyed memory, reads Village Voice personals and drifts into hypnotic half-sleep.",
+  "before": [
+   "iv-life-smiles-on-the-rich-and-famous#2.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "ambiguous",
+  "clues": [
+   "A light snow was falling",
+   "The train pulled in about fifteen minutes late",
+   "he could not recall when or where it had happened"
+  ]
+ },
+ {
+  "id": "iv-life-smiles-on-the-rich-and-famous#2.3",
+  "frame": "interface/vision",
+  "place": "Inside Morris's dream on the train (the dream book)",
+  "characters": [
+   "Morris (addressed as \"you\", Yarok, Mr. Eagle-hatched, Tyr, Thiazine)"
+  ],
+  "story_time": "Same evening (Dec 13, 2003), while dozing on the train; the text itself is atemporal and seems to address Morris's future fall.",
+  "events": "Morris reads a page of the dream book: a Wakean torrent of myth, grain, egg and organ puns ending in a multilingual word for heart.",
+  "before": [
+   "iv-life-smiles-on-the-rich-and-famous#2.2"
+  ],
+  "simultaneous_with": [
+   "iv-life-smiles-on-the-rich-and-famous#2.4"
+  ],
+  "flashback_or_prophecy": "dream",
+  "clues": [
+   "In his dream Morris saw a book floating",
+   "Fallen asliabh again?",
+   "You god homa late, you jonna pay the price."
+  ]
+ },
+ {
+  "id": "iv-life-smiles-on-the-rich-and-famous#2.4",
+  "frame": "interface/vision",
+  "place": "Dream space: checkerboard floor with white wall and purple sky",
+  "characters": [
+   "Morris",
+   "Uncertainty Police (two men in white)"
+  ],
+  "story_time": "Same dream on the train, Dec 13, 2003; prophetic of his later sedation/coma and transfer (\"send you on a short trip\", \"Forget about everything\").",
+  "events": "White-clad \"Uncertainty Police\" diagnose Morris as mad and inject him, promising a nice place where he will forget everything.",
+  "before": [
+   "iv-life-smiles-on-the-rich-and-famous#2.3"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "prophecy/vision",
+  "clues": [
+   "even send you on a short  trip",
+   "He'll put you up in a real nice place",
+   "Forget about everything."
+  ]
+ },
+ {
+  "id": "iv-life-smiles-on-the-rich-and-famous#3.1",
+  "frame": "earth-morris",
+  "place": "St. Thomas' Church rectory, Norwalk; Morris's bedroom",
+  "characters": [
+   "Father Fellini",
+   "Jim Brinkley (altar boy)",
+   "Morris",
+   "Ann",
+   "Isa"
+  ],
+  "story_time": "Christmas morning, December 25, 2003, about 7:00 a.m.; the priest's preparation is simultaneous with Isa waking Morris.",
+  "events": "Snow falls; Father Fellini prepares the 7 a.m. Mass while, two miles away, Isa wakes a hungover Morris to open presents.",
+  "before": [
+   "iv-life-smiles-on-the-rich-and-famous#2.4"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "prior to the 7:00 AM service of Christmas morning",
+   "“Its seven, dear.”",
+   "Two miles of falling snow away"
+  ]
+ },
+ {
+  "id": "iv-life-smiles-on-the-rich-and-famous#3.2",
+  "frame": "earth-morris",
+  "place": "Fitzmaurice living room; (flashback) Henry Kenner's Christmas Eve party",
+  "characters": [
+   "Morris",
+   "Ann",
+   "Isa",
+   "Rudy",
+   "Henry & Jennifer Kenner",
+   "Tony Burgess",
+   "Maria & Harry Robinson",
+   "Tom & Joan Kernan"
+  ],
+  "story_time": "Christmas morning Dec 25, 2003, framing an extended flashback to the Christmas Eve party (Dec 24, 2003) and a memory of Ann at 21 (~1996).",
+  "events": "While the kids open presents, Morris recalls the party: flirting Ann, jealousy, promising a job to Tom Kernan's son, alienation; Ann's age story.",
+  "before": [
+   "iv-life-smiles-on-the-rich-and-famous#3.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "flashback",
+  "clues": [
+   "If only Ann hadn't brought him to that Christmas eve party",
+   "We were just telling Harry what a hard time our son",
+   "although she was twenty-eight"
+  ],
+  "split_suggestion": "Paras 11-25 are the Christmas Eve party flashback (Dec 24); paras 10 and 26-27 are Christmas morning."
+ },
+ {
+  "id": "iv-life-smiles-on-the-rich-and-famous#4.1",
+  "frame": "earth-morris",
+  "place": "St. Thomas' Church, Norwalk",
+  "characters": [
+   "Morris",
+   "Ann",
+   "Isa",
+   "Rudy",
+   "Father Fellini"
+  ],
+  "story_time": "Christmas Day 2003, a later Mass (after presents).",
+  "events": "At Christmas Mass Morris muses on the dying-and-rising god while Fellini preaches on Abraham's call and consecrates the Eucharist.",
+  "before": [
+   "iv-life-smiles-on-the-rich-and-famous#3.2"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "especially on holy days like Christmas and Easter",
+   "Christ has died, Christ has risen",
+   "Together they left the shelter of the nave"
+  ]
+ },
+ {
+  "id": "iv-life-smiles-on-the-rich-and-famous#5.1",
+  "frame": "earth-morris",
+  "place": "Fitzmaurice house and front yard, Norwalk",
+  "characters": [
+   "Morris",
+   "Ann",
+   "Isa",
+   "Rudy",
+   "Roger (Morris's father)",
+   "Morris's mother",
+   "Ann's parents"
+  ],
+  "story_time": "Evening of Christmas Day 2003. Memory of Wesleyan drum teacher (1980s) and childhood anecdote.",
+  "events": "Christmas dinner with both sets of parents; Morris contemplates Orion in the yard and then tells Ann he wants a divorce.",
+  "before": [
+   "iv-life-smiles-on-the-rich-and-famous#4.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "the presents Ann had gotten him for Christmas",
+   "“Did you have a nice Christmas?”",
+   "“Ann, I want a divorce.”"
+  ]
+ },
+ {
+  "id": "v-welcome-to-the-jungle-life#1.1",
+  "frame": "earth-morris",
+  "place": "Shenanigans bar, Washington St., South Norwalk; Morris's rented house in Silvermine",
+  "characters": [
+   "Morris",
+   "Doc",
+   "Jim (bassist)",
+   "Jim (step-brother)",
+   "Mike",
+   "Helen",
+   "Gwen",
+   "Hank",
+   "Kimberly"
+  ],
+  "story_time": "After the divorce request: divorce \"going through\" (c. 2004); before 2008 (his \"experience with the ancestors\" precedes the drug years). Winter night.",
+  "events": "Morris buys pot, sits in on percussion with the band, fails to ask Helen out, then drumming to Fela at home summons the ancestors and shatters his personality into many voices.",
+  "before": [
+   "iv-life-smiles-on-the-rich-and-famous#5.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "with my divorce going through and all",
+   "the house he was renting in Silvermine",
+   "This was their last unanimous decision for some time."
+  ]
+ },
+ {
+  "id": "v-welcome-to-the-jungle-life#2.1",
+  "frame": "earth-morris",
+  "place": "Exeter Chemical: Morris's office and the board room (Connecticut)",
+  "characters": [
+   "Morris",
+   "Doc Block",
+   "Board of Directors (Jolas, Tinsdale)"
+  ],
+  "story_time": "Summary of 2004-2008 (\"By the year 2008, when Morris was forty-one\"); the firing scene itself c. 2008-2009, before the Jan 2010 patent sale.",
+  "events": "After years of inventing and taking hallucinogens, Morris, tripping on AFFA and pursued by the hallucinated Witch Cult of Oto, insults the board and is fired.",
+  "before": [
+   "v-welcome-to-the-jungle-life#1.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "By the year 2008, when Morris was forty-one",
+   "“My ex-wife, you fool.”",
+   "how Dr. Morris Fitzmaurice lost his job at Exeter Chemical"
+  ],
+  "split_suggestion": "Paras 0-4 summarise 2004-2008; the board-meeting scene is a single later day."
+ },
+ {
+  "id": "v-welcome-to-the-jungle-life#3.1",
+  "frame": "earth-morris",
+  "place": "PUCK, Inc. (2013 exposition); bar in the Mission district, San Francisco; corner of Mission and 20th",
+  "characters": [
+   "Bill Rose",
+   "Morris",
+   "two cops"
+  ],
+  "story_time": "Two times: corporate exposition set in 2013 (PUCK founded 2010); the bar scene is a rainy, foggy Monday night in January 2010. That night ends with Morris \"flanked by two cops\" at Mission and 20th -- the SAME NIGHT as the prologue crash (prologue = after Morris leaves the bar, crashes his car and is arrested). \"Three years later\" jumps to 2013.",
+  "events": "Satirical portrait of Bill Rose and PUCK's drug Copenhagen II; flashback to how a wrecked, coke-hungry Morris sold him the patent and the trademark PUCK for $200 in a Mission bar.",
+  "before": [
+   "v-welcome-to-the-jungle-life#2.1"
+  ],
+  "simultaneous_with": [
+   "prologue#1.2",
+   "prologue#1.3",
+   "prologue#2.1"
+  ],
+  "flashback_or_prophecy": "flashback",
+  "clues": [
+   "fastest growing company in the entertainment industry in the year 2013",
+   "on a rainy, foggy night in January of the year 2010",
+   "puking onto the sidewalk near the corner of Mission and 20th",
+   "Three years later"
+  ],
+  "split_suggestion": "Paras 0-15 = 2013 exposition; paras 16-28 = flashback to the January 2010 bar scene (simultaneous with prologue crash); last sentences jump to 2013."
+ },
+ {
+  "id": "v-welcome-to-the-jungle-life#4.1",
+  "frame": "earth-morris",
+  "place": "Exeter Chemical labs",
+  "characters": [
+   "Doc Block",
+   "Tom Kernan III"
+  ],
+  "story_time": "December 2012 (explicit); after a June 2012 lab fire. About 3 years after the prologue crash. Morris apparently still alive (in Manhattan).",
+  "events": "Doc expounds the Church of the Divine Confusion while he and Tom try to clone Copenhagen II without infringing PUCK's patent.",
+  "before": [
+   "v-welcome-to-the-jungle-life#3.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "It was now December of 2012",
+   "until the lab fire in June had set them back"
+  ]
+ },
+ {
+  "id": "v-welcome-to-the-jungle-life#4.2",
+  "frame": "earth-morris",
+  "place": "Doc's apartment; flashbacks to Prague, Vienna, Queens, Flushing, NYU/Greenwich Village",
+  "characters": [
+   "Doc (Bannik)",
+   "his mother",
+   "Uncle Franz",
+   "Aunt Rachel",
+   "Professor Chernobog",
+   "Sophia"
+  ],
+  "story_time": "Frame: later the same night, December 2012. Flashback spans Aug 1968 (Prague invasion, Doc aged 4) through Uncle Franz's murder (~1974), NYU and the Village in the 1980s (Tompkins Square, 1988), to joining Exeter.",
+  "events": "Lying awake, Doc recalls his traumatic history -- father vanished in 1968 Prague, robot-like mother, murdered uncle, Village years -- and reaffirms Chaos as god.",
+  "before": [
+   "v-welcome-to-the-jungle-life#4.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "flashback",
+  "clues": [
+   "Laying awake in his apartment later that night",
+   "forty-four years before",
+   "when Bannik was ten"
+  ],
+  "split_suggestion": "Para 19-20 frame (Dec 2012); paras 21-40 flashback 1968-c.1990; para 41 returns to present reflection."
+ },
+ {
+  "id": "vi-fun-for-all#1.1",
+  "frame": "earth-morris",
+  "place": "Morris's run-down apartment on 23rd Street, Manhattan (dream lecture in his sleep)",
+  "characters": [
+   "Professor Oxhaumphauser (dream)",
+   "Morris"
+  ],
+  "story_time": "After the Jan 2010 sale and his move back east; sometime 2010-2013, before the overdose. Midday waking.",
+  "events": "Morris dreams of the book again as a TV program and Professor Oxhaumphauser's Gödelian self-reference lecture, then wakes sweating and drinks tequila.",
+  "before": [
+   "v-welcome-to-the-jungle-life#3.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "dream",
+  "clues": [
+   "He’d been dreaming of that bizzare book again!",
+   "Midday."
+  ],
+  "split_suggestion": "Paras 0-9 are the dream lecture (meta/paratext); para 10 is waking reality."
+ },
+ {
+  "id": "vi-fun-for-all#1.2",
+  "frame": "earth-morris",
+  "place": "Morris's 23rd Street apartment",
+  "characters": [
+   "Morris",
+   "Doc"
+  ],
+  "story_time": "Iterative summary of Doc's visits after Morris moved back east (2010-2013).",
+  "events": "Doc repeatedly visits to try to reform Morris; one argument is staged as a play script ending with a thrown bottle.",
+  "before": [
+   "v-welcome-to-the-jungle-life#3.1"
+  ],
+  "simultaneous_with": [
+   "vi-fun-for-all#1.1"
+  ],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "after that fateful evening with Bill Rose and the cops",
+   "the run-down apartment on Twenty-third Street"
+  ]
+ },
+ {
+  "id": "vi-fun-for-all#1.3",
+  "frame": "earth-morris",
+  "place": "23rd Street apartment, then near-death tunnel (interface)",
+  "characters": [
+   "Morris",
+   "Guido Maroni"
+  ],
+  "story_time": "Later in the same period, probably early 2013 (after Doc and Tom's Dec 2012 lab work; Morris found \"on Friday\"). Guido's heroin is spiked with Copenhagen II on SETH's orders (revealed viii#2.1).",
+  "events": "Guido supplies heroin and probes about military uses; Morris overdoses, travels the tunnel of light reviewing his life, then 72 thugs coffin him and throw him into a river.",
+  "before": [
+   "vi-fun-for-all#1.2"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "One evening Morris' taste for heroin got the better of him",
+   "he had forgotten to turn off the stove",
+   "seventy-two leather jacketed thugs"
+  ],
+  "split_suggestion": "Ends by passing from Earth into meta-space (coffin and river), continued in vii#1.1."
+ },
+ {
+  "id": "vi-fun-for-all#2.1",
+  "frame": "earth-morris",
+  "place": "Exeter Chemical lab",
+  "characters": [
+   "Doc Block",
+   "Tom Kernan"
+  ],
+  "story_time": "A few days after the overdose (found \"since Friday\"); probably 2013. Morris is brain-dead on life support, kept alive by Ann.",
+  "events": "Opening cosmic zoom through lab glassware into particles; then Doc tells Tom of traces of Copenhagen II in Morris's blood, and they deduce someone wants him revivable.",
+  "before": [
+   "vi-fun-for-all#1.3"
+  ],
+  "simultaneous_with": [
+   "vii-the-daze-of-our-lives#1.1"
+  ],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "since Friday, when they found Morris",
+   "He'll never regain consciousness",
+   "They must think there's a way to revive him!"
+  ],
+  "split_suggestion": "Para 0 is a narrator-voiced cosmic vision (interface/vision) preceding the lab dialogue."
+ },
+ {
+  "id": "vii-the-daze-of-our-lives#1.1",
+  "frame": "afterlife/bardo",
+  "place": "Meta-space: sun-god's scales, then afterlife TV production room",
+  "characters": [
+   "Morris",
+   "sun god",
+   "religious broadcasters",
+   "his mother (on TV)",
+   "Professor Oxhaumphauser",
+   "Crazy Eddie"
+  ],
+  "story_time": "Immediately after the coffin/river (vi#1.3), i.e., while Morris's body lies comatose on Earth (2013); time in meta-space is not Earth time.",
+  "events": "Morris is rejected by a judging sun god, then faces an afterlife election of religions on TV monitors and buys a remote; channel 49 pulls him into the book-lined tunnel.",
+  "before": [
+   "vi-fun-for-all#1.3"
+  ],
+  "simultaneous_with": [
+   "vi-fun-for-all#2.1"
+  ],
+  "flashback_or_prophecy": "ambiguous",
+  "clues": [
+   "Helpless, Morris felt his coffin bobbing",
+   "Your brain is now experiencing post-death electrical discharges",
+   "don’t start watching channel 49"
+  ]
+ },
+ {
+  "id": "vii-the-daze-of-our-lives#1.2",
+  "frame": "afterlife/bardo",
+  "place": "Earthlike wood, hills and a white stone with doors; then reality-flecked emptiness",
+  "characters": [
+   "Morris",
+   "the Runner (white-haired man)"
+  ],
+  "story_time": "Directly after vii#1.1, in meta-space.",
+  "events": "A white-haired, silver-eyed man leads Morris through a door in a standing stone into meta-space; he is a Runner of the Paths of Stardust who says Morris has work to finish.",
+  "before": [
+   "vii-the-daze-of-our-lives#1.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "ambiguous",
+  "clues": [
+   "I remember your passing, and I’ve awaited your return",
+   "There’s a place where you’ve got work to finish."
+  ]
+ },
+ {
+  "id": "vii-the-daze-of-our-lives#1.3",
+  "frame": "afterlife/bardo",
+  "place": "Meta-space",
+  "characters": [
+   "the Runner",
+   "Morris"
+  ],
+  "story_time": "Continuous with vii#1.2.",
+  "events": "The Runner explains the cosmology: each universe is an arrow of time shot through meta-space; light is meta-space.",
+  "before": [
+   "vii-the-daze-of-our-lives#1.2"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "The physical universe you come from is like many others"
+  ]
+ },
+ {
+  "id": "vii-the-daze-of-our-lives#1.4",
+  "frame": "afterlife/bardo",
+  "place": "Meta-space, then the tunnel",
+  "characters": [
+   "the Runner",
+   "Morris"
+  ],
+  "story_time": "Continuous with vii#1.3.",
+  "events": "The Runner says Morris caused a disturbance between two time-bound universes that only he can quell, advises \"don't panic\", and hurls him down the tunnel.",
+  "before": [
+   "vii-the-daze-of-our-lives#1.3"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "a great disturbance involving two of these time-bound universes",
+   "You’ve got work to finish!"
+  ]
+ },
+ {
+  "id": "vii-the-daze-of-our-lives#2.1",
+  "frame": "earth-morris",
+  "place": "Palo Alto / PUCK corporate headquarters area, California",
+  "characters": [
+   "Harry Justinian",
+   "Tom Kernan"
+  ],
+  "story_time": "After vi#2.1 (Tom flies out with Doc's approval to investigate); 2013, Morris still comatose.",
+  "events": "Harry shows Tom a \"Tax scam\" parody of \"Taxman\" and reports fraud, the suspicious marketing director Dick Ga-oh, and visits by Guido Maroni; Tom asks for a job at PUCK.",
+  "before": [
+   "vi-fun-for-all#2.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "With Doc's approval, Tom had flown out to California",
+   "He took over as Director of Marketing at PUCK about a year and a half ago"
+  ]
+ },
+ {
+  "id": "vii-the-daze-of-our-lives#2.2",
+  "frame": "earth-morris",
+  "place": "PUCK headquarters executive offices, at night",
+  "characters": [
+   "Tom Kernan"
+  ],
+  "story_time": "Soon after vii#2.1; Tom now night custodian.",
+  "events": "As night custodian Tom studies PUCK's Orion network and plans a worm to break into the main system.",
+  "before": [
+   "vii-the-daze-of-our-lives#2.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "Tom had gotten the job of night custodian"
+  ]
+ },
+ {
+  "id": "vii-the-daze-of-our-lives#2.3",
+  "frame": "earth-morris",
+  "place": "PUCK HQ, Director of MIS's office",
+  "characters": [
+   "Tom Kernan"
+  ],
+  "story_time": "One week after vii#2.2, overnight.",
+  "events": "Tom slips his disk into an OS update, fools the biometric login by I/O redirection, gains superuser access and uncovers PUCK's secret dealings with the U.S. government.",
+  "before": [
+   "vii-the-daze-of-our-lives#2.2"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "It was a week later when Tom got his break",
+   "When the first morning dump of the security logs"
+  ]
+ },
+ {
+  "id": "viii-take-me-out-to-the-ball-game-taddy#1.1",
+  "frame": "interface/vision",
+  "place": "The tunnel; a page of the opalescent book",
+  "characters": [
+   "Morris (reading; addressed as \"you\")"
+  ],
+  "story_time": "Continues vii#1.4 (Morris slowing in the tunnel); meta-space time.",
+  "events": "Morris reads a Wakean, code-riddled page about the microscopic Witch Cult of Oto, ending in a syntax-error \"Crash!\".",
+  "before": [
+   "vii-the-daze-of-our-lives#1.4"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "dream",
+  "clues": [
+   "Morris’ progress down the tunnel slowed",
+   "Heirors of sin tax me magication! Crash!"
+  ]
+ },
+ {
+  "id": "viii-take-me-out-to-the-ball-game-taddy#1.2",
+  "frame": "other:Oto (universe Qwxyl)",
+  "place": "World Oto in universe Qwxyl, perceived by Morris as a ballpark concrete floor",
+  "characters": [
+   "Garam",
+   "Witch Cult of Oto",
+   "infiltrators",
+   "Morris (as hot dog)",
+   "the Runner"
+  ],
+  "story_time": "Right after viii#1.1, in Oto's time (measured in \"Ix\"). Fulfils v#2.1's hallucinated Witch Cult.",
+  "events": "The Witch Cult, trying to snare a blue quark maiden, captures Morris as a mustard-covered hot dog; the Runner retrieves him and hands him to the hot dog vendor.",
+  "before": [
+   "viii-take-me-out-to-the-ball-game-taddy#1.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "He had come to rest in the universe of Qwxyl, on the world Oto",
+   "“It’s me again.”"
+  ]
+ },
+ {
+  "id": "viii-take-me-out-to-the-ball-game-taddy#2.1",
+  "frame": "earth-morris",
+  "place": "Golden Calf restaurant and its parking lot",
+  "characters": [
+   "Tom Kernan",
+   "Doc Block"
+  ],
+  "story_time": "After vii#2.3 (Tom back from California). Guido's 23rd Street bust was \"about two months ago\", i.e. roughly the overdose time; 2013.",
+  "events": "Tom reveals Guido and Dick Ga-oh are CIA agents in Operation Alpha-Omega, directed by SETH, who ordered Morris's spiked heroin and coma; there is a way to revive him.",
+  "before": [
+   "vii-the-daze-of-our-lives#2.3"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "about two months ago",
+   "Twenty-third Street in Manhattan!",
+   "a somewhat obscure agency called SETH"
+  ]
+ },
+ {
+  "id": "ix-bombs-away#1.1",
+  "frame": "interface/vision",
+  "place": "Hot dog cart; spherical training chamber; Death Star tunnel (allegory of spermatogenesis and conception); then footnotes",
+  "characters": [
+   "Morris (split into 2, then 4)",
+   "Captain Clark Rumford",
+   "Bra and Ket",
+   "Sir Toli waiters"
+  ],
+  "story_time": "Continues viii#1.2. Inside the allegory: two weeks already trained plus seven more weeks, then mission day. Ends at the threshold of a new body/world (\"a mountain of gems\"), which matches Intermission #2 (Morris waking in Duke Esiro's body in Ea).",
+  "events": "Morris joins the Sipda Battalion of hot dogs, splits at a \"first supper\", trains, and dives his plane into the Death Star, choosing to go on to his unfinished work. Paras 48-58 are absurd footnotes glossing earlier dream texts.",
+  "before": [
+   "viii-take-me-out-to-the-ball-game-taddy#1.2"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "prophecy/vision",
+  "clues": [
+   "You have each trained two weeks already",
+   "you will each train for seven more",
+   "Soon it was mission day.",
+   "What the puck—it might as well be now as later."
+  ],
+  "split_suggestion": "Paras 0-47 narrative (allegory); paras 48-58 are footnote paratext (meta/paratext) and should be split off."
+ },
+ {
+  "id": "ix-bombs-away#1.2",
+  "frame": "meta/paratext",
+  "place": "Footnote paratext (mock epitaph)",
+  "characters": [
+   "\"he\" (Morris/Joyce-figure)",
+   "\"you\""
+  ],
+  "story_time": "Atemporal; footnote to the dream texts.",
+  "events": "Wakean mock elegy describing a dead writer-hero's pyramid tomb and his body carved like a Christmas goose.",
+  "before": [],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "like this pyragraph we be building for the oldsire's rest"
+  ]
+ },
+ {
+  "id": "ix-bombs-away#1.3",
+  "frame": "meta/paratext",
+  "place": "Footnote paratext",
+  "characters": [
+   "Professor Oxhaumphauser (cited)",
+   "King David",
+   "Angus MacGillicudhie",
+   "Alberto Semiosis"
+  ],
+  "story_time": "Atemporal; glosses vi#1.1 and vii#1.1.",
+  "events": "Mock-Egyptian protective spell, Gödel citation, fake critics reviewing the lecture, a Scientology glossary and a baloney jingle.",
+  "before": [],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "W. F. Gödot",
+   "The lecture on organ donation was a good bit of fun"
+  ]
+ },
+ {
+  "id": "intermission#1.1",
+  "frame": "ea",
+  "place": "Leth Forest, north of the Castle of Albayon",
+  "characters": [
+   "Duke Esiro",
+   "Seth (absent)"
+  ],
+  "story_time": "Night of Emirseve (full moon), the night set by Seth for the meeting with Esiro (iii-change#4.1); about three months before XI#1.1. In Ea this is the moment the Render's awareness is about to arrive in Esiro's body.",
+  "events": "The original, dissolute Duke Esiro waits in vain in the moonlit forest for Seth's party, grows suspicious, and is struck down from behind as he turns back to the Castle.",
+  "before": [
+   "iii-change#4.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "sitting on a tree stump in a clearing in the Leth Forest",
+   "the radiance of the full moon",
+   "When Menelvagor was far along in his descent"
+  ],
+  "split_suggestion": "Paragraph 0 is a second-person lyrical overture ('Look, look and see') not tied to Esiro; paragraphs 1-2 are the Esiro scene."
+ },
+ {
+  "id": "intermission#2.1",
+  "frame": "interface/vision",
+  "place": "Between worlds; then Leth Forest (Esiro's body)",
+  "characters": [
+   "the Render/Morris as 'you'",
+   "an unnamed captor (Seth's agent, or Seth)"
+  ],
+  "story_time": "Immediately after I#1.1, same Emirseve night: the Render's awareness enters Esiro's freshly injured body. On the Earth side this coincides with Morris collapsing into coma (heart attack on the train, xvii says 49 days of coma).",
+  "events": "A second-person reverie on a lost home city (San Francisco fused with the body, 'city of nine gates'), then 'you' wake in a damaged body under the moon, are recognised ('I know what you are! … Welcome back') and drugged back into darkness.",
+  "before": [
+   "intermission#1.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "ambiguous",
+  "clues": [
+   "the bittersweet pain of occupying a physical body",
+   "one that has been recently damaged",
+   "“Welcome back.”",
+   "You awaken in bitter cold, silver moonlight"
+  ],
+  "split_suggestion": "Paragraph 0 (city-of-nine-gates reverie, memory of the Earth city) vs paragraphs 1-5 (waking in Esiro's body in the forest)."
+ },
+ {
+  "id": "x-shifting-sands#1.1",
+  "frame": "ea",
+  "place": "Fog-bound hills on the Tuoathian border",
+  "characters": [
+   "Seth",
+   "Seth's messenger",
+   "Asuralf troops"
+  ],
+  "story_time": "A few days after I#2.1: news of the Render's arrival reaches Seth in the field. Early in the Render's second sojourn (late winter/early spring).",
+  "events": "Seth's Asuralf and men massacre a Tuoathian border patrol; a messenger reports that the Render has returned and Seth's trap worked, and Seth turns him into a tree.",
+  "before": [
+   "intermission#2.1"
+  ],
+  "simultaneous_with": [
+   "x-shifting-sands#3.1"
+  ],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "“Master, he has returned.”",
+   "“You’re trap worked. He's where you hoped he would be.”"
+  ]
+ },
+ {
+  "id": "x-shifting-sands#2.1",
+  "frame": "ea",
+  "place": "Snow plain outside Temuir, Tuoath",
+  "characters": [
+   "Hartomes",
+   "Guanhumara (as inner voice)"
+  ],
+  "story_time": "Late, unseasonable snowstorm in late winter/early spring; four days after an ambush at Sladegepmis Pass; Hartomes returning with a Book of Night fragment. Roughly contemporaneous with the Render's arrival.",
+  "events": "Starving, frostbitten and wounded, Hartomes staggers through a blizzard carrying a book fragment, is urged on by Guanhumara's remembered voice, and collapses at Temuir's wall.",
+  "before": [
+   "iii-change#5.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "The storm was unseasonably late.",
+   "The ambush at Sladegepmis Pass",
+   "It had been 36 hours since he had eaten"
+  ]
+ },
+ {
+  "id": "x-shifting-sands#2.2",
+  "frame": "ea",
+  "place": "Temuir, Hartomes's sickroom",
+  "characters": [
+   "Hartomes",
+   "Guanhumara"
+  ],
+  "story_time": "Shortly after X#2.1 (he awakes after rescue); three days before X#4.1.",
+  "events": "Hartomes wakes having lost half a finger; he refuses Guanhumara's plea to stop and vows to recover the remaining sections of the book.",
+  "before": [
+   "x-shifting-sands#2.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "Over half of the middle finger was missing.",
+   "I have only six more sections of the book to recover"
+  ]
+ },
+ {
+  "id": "x-shifting-sands#3.1",
+  "frame": "ea",
+  "place": "Snow peak on the eastern fringe of the Arced Mountains",
+  "characters": [
+   "the High One",
+   "the Uthralf (unicorns)"
+  ],
+  "story_time": "Soon after the Render's return (I#2.1), at sunset. Includes summary of the deep past (First, Second, Third Wars).",
+  "events": "The Uthralf council debates telepathically, in music, what to do about the returned Render and resolves to watch and wait, needing a watcher.",
+  "before": [
+   "intermission#2.1"
+  ],
+  "simultaneous_with": [
+   "x-shifting-sands#1.1"
+  ],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "the Render has returned to Ea",
+   "as the sun sank behind the mountains",
+   "they would need a watcher"
+  ]
+ },
+ {
+  "id": "x-shifting-sands#4.1",
+  "frame": "ea",
+  "place": "Palace gardens, Temuir",
+  "characters": [
+   "Guanhumara",
+   "Miome (mentioned)",
+   "Hartomes (thought of)",
+   "Artios (thought of)"
+  ],
+  "story_time": "Early morning on the third day after Hartomes's return (X#2.2), after a recent unseasonable snowfall; Artios is away at the Thessalian border.",
+  "events": "Gardening after rain, Guanhumara weighs her marriage and her desire for Hartomes and decides to act.",
+  "before": [
+   "x-shifting-sands#2.2"
+  ],
+  "simultaneous_with": [
+   "x-shifting-sands#5.1"
+  ],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "on the third day after Hartomes' return",
+   "the recent, unseasonable snowfall",
+   "far off at the Thessalian border"
+  ]
+ },
+ {
+  "id": "x-shifting-sands#5.1",
+  "frame": "ea",
+  "place": "Pink sand dunes of Conmee, southwest of Thessalia",
+  "characters": [
+   "Jast",
+   "Neprow",
+   "Costa",
+   "an unnamed native woman"
+  ],
+  "story_time": "A spring afternoon at sunset, while Hartomes recuperates in Temuir (after X#2.2). Costa reaches Temuir some time later (three days before XIII#1.2).",
+  "events": "Jast and Neprow interrupt Costa's tryst on the beach and deliver Hartomes's letter asking him to help recover the Book of Night; Costa agrees.",
+  "before": [
+   "x-shifting-sands#2.2"
+  ],
+  "simultaneous_with": [
+   "x-shifting-sands#4.1",
+   "x-shifting-sands#6.1"
+  ],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "on this fine spring day",
+   "The Book of Night that you just gave to Neref"
+  ]
+ },
+ {
+  "id": "x-shifting-sands#6.1",
+  "frame": "ea",
+  "place": "Guanhumara's private room and the hillside near the palace, Temuir",
+  "characters": [
+   "Guanhumara"
+  ],
+  "story_time": "The day after X#4.1 (fourth day after Hartomes's return), at the dark of the moon, after sunset.",
+  "events": "Guanhumara works a menstrual love spell with Hartomes's hair, gathered herbs, a copper ring and a cloth heart, and burns it.",
+  "before": [
+   "x-shifting-sands#4.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "The next day Guanhumara found that the time had come",
+   "her moon was again dark—the time of beginnings"
+  ]
+ },
+ {
+  "id": "x-shifting-sands#7.1",
+  "frame": "ea",
+  "place": "Marshes by the Asja River near Marshtown, Tuoath's northern border",
+  "characters": [
+   "Artios",
+   "Julya",
+   "the white wolf (dream)",
+   "Artios's men"
+  ],
+  "story_time": "Present: a grey morning by the Asja. Embedded flashback: the previous day (raid on Marshtown and Julya's story) and the previous night (wolf dream). Artios is away from Temuir during X#4.1-X#8.",
+  "events": "Artios hunts the raiders; he recalls finding Marshtown massacred by Asuralf-like monsters, his despair over the kingdom and over Guanhumara and Hartomes, and a dream in which a white wolf dissects him and rebukes his passivity.",
+  "before": [
+   "x-shifting-sands#1.1"
+  ],
+  "simultaneous_with": [
+   "x-shifting-sands#6.1"
+  ],
+  "flashback_or_prophecy": "flashback",
+  "clues": [
+   "the party which had raided the small Tuoathian village the day before",
+   "Artios solemnly reviewed the events of the previous day",
+   "That night Artios was visited in his dreams."
+  ],
+  "split_suggestion": "Paragraphs 0-1 present (searching the marsh); paragraphs 2-13 flashback to the previous day and night (Marshtown, Julya's story, wolf dream)."
+ },
+ {
+  "id": "x-shifting-sands#7.2",
+  "frame": "ea",
+  "place": "Marshes north of Temuir",
+  "characters": [
+   "Artios",
+   "Artios's men"
+  ],
+  "story_time": "Same day as the present frame of X#7.1, continuing after the flashback.",
+  "events": "The raiders' trail vanishes at a hill and Artios sinks back into discouragement.",
+  "before": [
+   "x-shifting-sands#7.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "Now, though, Artios again felt the discouragement",
+   "their trail ran clearly from the village to a hill"
+  ]
+ },
+ {
+  "id": "x-shifting-sands#8.1",
+  "frame": "ea",
+  "place": "Temuir: city streets, square, and the banquet hall Mi-Cuarta",
+  "characters": [
+   "Hartomes",
+   "Guanhumara",
+   "Artios (absent)"
+  ],
+  "story_time": "Spring: the Feast of the Return of Zumat, the day after Hartomes returns from recovering the thirteenth fragment. Probably a later return than X#2 (otherwise the festival would come before the spell in X#6.1); Artios away at war.",
+  "events": "Hartomes and Guanhumara, costumed as the hero Camroc and the goddess Reided, spend the spring festival together; drunk on herb-laced wine they dance, and he struggles with his loyalty to Artios.",
+  "before": [
+   "x-shifting-sands#6.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "returned from recovering the thirteenth fragment of the book",
+   "the Feast of the Return of Zumat",
+   "a major spring festival in Tuoath",
+   "three months of suppressed longing"
+  ]
+ },
+ {
+  "id": "x-shifting-sands#8.2",
+  "frame": "ea",
+  "place": "Palace garden and wine cellars, Temuir",
+  "characters": [
+   "Hartomes",
+   "Guanhumara"
+  ],
+  "story_time": "Same festival night as X#8.1, later in the evening.",
+  "events": "In the garden they confess their love and then make love in the palace wine cellars.",
+  "before": [
+   "x-shifting-sands#8.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "Together they got their cloaks",
+   "“We're in the wine cellars.”",
+   "With the rest of the night before them"
+  ]
+ },
+ {
+  "id": "x-shifting-sands#9.1",
+  "frame": "ea",
+  "place": "Stella's family farm and a nearby forest stream",
+  "characters": [
+   "Stella",
+   "her mother",
+   "a unicorn (Uthralf)",
+   "Lesa the goat"
+  ],
+  "story_time": "After the Uthralf council (X#3.1), which resolved to consult 'the woman and the old man'; shortly after the Render's return. Stella must later have travelled to Albayon and posed as Bhanessa (XI#2.1).",
+  "events": "A unicorn tells Stella that 'he' (the Render) has come back and summons her to the sacred mountain at moonrise in two days.",
+  "before": [
+   "x-shifting-sands#3.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "“The day we've awaited is here.”",
+   "“He’s come back?”",
+   "at moonrise two days from now"
+  ]
+ },
+ {
+  "id": "xi-waking-up-is-hard-to-do#1.1",
+  "frame": "ea",
+  "place": "Esiro's rooms and the banquet hall, Castle of Albayon",
+  "characters": [
+   "Duke Esiro (Render/Morris)",
+   "Ydennek",
+   "Hovath",
+   "Count Jonzo (gossip)",
+   "a poet",
+   "King Naegar",
+   "Queen Angra"
+  ],
+  "story_time": "About three months after the fall in Leth Forest (I#1.1-2.1), i.e. after X#1-X#9 began; an evening of revelry.",
+  "events": "Esiro, amnesiac and uneasy, dismisses a courtesan, hears a bard's verse about falling, and is plied with uisgebeatha and haoma until he passes out.",
+  "before": [
+   "intermission#2.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "before the fall he had taken three months previously",
+   "A pipe of haoma was lit."
+  ]
+ },
+ {
+  "id": "xi-waking-up-is-hard-to-do#1.2",
+  "frame": "ea",
+  "place": "Esiro's bedroom, Castle of Albayon",
+  "characters": [
+   "Duke Esiro",
+   "Nepthy"
+  ],
+  "story_time": "The following morning/midday after XI#1.1.",
+  "events": "Hungover, Esiro thinks over the official story of his accident (after the Emirseve festival) and Ea's myths, resolves to read the forbidden Book of Night, and is seduced by Nepthy.",
+  "before": [
+   "xi-waking-up-is-hard-to-do#1.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "Duke Esiro awoke with a blinding headache.",
+   "The morning after the Emirseve festival",
+   "The Book of Night could wait."
+  ]
+ },
+ {
+  "id": "xi-waking-up-is-hard-to-do#2.1",
+  "frame": "ea",
+  "place": "Esiro's room, Castle of Albayon",
+  "characters": [
+   "Duke Esiro",
+   "Bhanessa (Stella in disguise)"
+  ],
+  "story_time": "Some days after XI#1.2 (diary mentions Nepthy meeting him repeatedly); from one morning into night.",
+  "events": "Esiro's diary shows half-memories; Bhanessa wakes and nurses him, describes rural poverty and taxes, and gives him a massage; he asks her to return.",
+  "before": [
+   "xi-waking-up-is-hard-to-do#1.2",
+   "x-shifting-sands#9.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "Nepthy comes and meets me there.",
+   "It was not until the banquet was well underway"
+  ]
+ },
+ {
+  "id": "xi-waking-up-is-hard-to-do#3.1",
+  "frame": "ea",
+  "place": "Birch grove behind the Castle",
+  "characters": [
+   "Duke Esiro",
+   "Danann"
+  ],
+  "story_time": "That night (after XI#2.1) dreams; the next midday a walk.",
+  "events": "Esiro dreams of Earth images (a car, a football game, rocks by the sea), then follows a familiar pipe tune to Danann, who shakes his hand 'as the old fisherman taught'.",
+  "before": [
+   "xi-waking-up-is-hard-to-do#2.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "dream",
+  "clues": [
+   "That night, the Duke had strange dreams.",
+   "“I learned it from an old fisherman.”"
+  ],
+  "split_suggestion": "Paragraph 0 is the dream (Earth images); the rest is the next day's encounter with Danann."
+ },
+ {
+  "id": "xi-waking-up-is-hard-to-do#3.2",
+  "frame": "ea",
+  "place": "Throne room, Castle of Albayon",
+  "characters": [
+   "Duke Esiro",
+   "King Naegar",
+   "Queen Angra"
+  ],
+  "story_time": "Same day as XI#3.1, after his return to the Castle.",
+  "events": "Esiro asks to study The Book of Night; Naegar steers him to other books, and Angra notes he spoke with the tenor.",
+  "before": [
+   "xi-waking-up-is-hard-to-do#3.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "“You talked to the tenor today.",
+   "such as the Necronomicon"
+  ]
+ },
+ {
+  "id": "xi-waking-up-is-hard-to-do#3.3",
+  "frame": "ea",
+  "place": "Birch grove behind the Castle",
+  "characters": [
+   "Duke Esiro"
+  ],
+  "story_time": "Early the next morning after XI#3.2; the previous night Bhanessa had visited and they had talked.",
+  "events": "Esiro, thinking of Bhanessa, follows the pipe again up a rise and is knocked unconscious.",
+  "before": [
+   "xi-waking-up-is-hard-to-do#3.2"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "The night before Bhanessa had come to visit him again",
+   "Suddenly a searing pain shot through his head."
+  ]
+ },
+ {
+  "id": "xi-waking-up-is-hard-to-do#3.4",
+  "frame": "ea",
+  "place": "A trail near Albayon; throne room; Esiro's room",
+  "characters": [
+   "Duke Esiro",
+   "Lord Seth",
+   "rebels",
+   "Angra",
+   "Naegar",
+   "Bhanessa"
+  ],
+  "story_time": "That night, same day as XI#3.3.",
+  "events": "Seth 'rescues' Esiro from rebel kidnappers, Angra preaches the void, and that night Bhanessa tries to stab Esiro and flees.",
+  "before": [
+   "xi-waking-up-is-hard-to-do#3.3"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "The next thing the Duke knew was that it was night",
+   "“I'm Lord Seth.",
+   "Then, in a shaft of moonlight, Esiro saw a glint of silver."
+  ]
+ },
+ {
+  "id": "xi-waking-up-is-hard-to-do#4.1",
+  "frame": "ea",
+  "place": "Tunnels under the Castle: Chamber of Boundless Time and the Book room",
+  "characters": [
+   "Duke Esiro",
+   "six dead guards (unknown killer)"
+  ],
+  "story_time": "Three days after Bhanessa's attack (XI#3.4), at night; by morning he is in the western foothills. 'A few days' before Hartomes and Costa reach Albayon (XIII#4.1).",
+  "events": "Esiro descends to the vault, finds the guard already slain, steals the segment of The Book of Night after a vision implanted by Seth (iii-change#4.4), and flees west.",
+  "before": [
+   "xi-waking-up-is-hard-to-do#3.4",
+   "iii-change#4.4"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "it had only been that long since that night with Bhanessa",
+   "had spent the last three days on the Castle grounds",
+   "By morning he was out of sight of the Castle"
+  ]
+ },
+ {
+  "id": "xii-the-cave-of-the-ice-queen#1.1",
+  "frame": "ea",
+  "place": "Ice cave high in the southern Arced Mountains",
+  "characters": [
+   "Esiro",
+   "Syzvuravni (the Ice Queen)"
+  ],
+  "story_time": "Soon after XI#4.1 (a morning after reaching the cave after dark); same morning he enters the cave.",
+  "events": "After a dream, Esiro reads a Joycean passage of the Book of Night with mocking footnotes, nearly throws it away, explores the cave, rings a silver bell and falls into the Ice Queen's realm, where she seduces him.",
+  "before": [
+   "xi-waking-up-is-hard-to-do#4.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "Esiro awoke from his unsettling dream",
+   "he had entered the cave after dark",
+   "He had used it as a pillow the night before"
+  ],
+  "split_suggestion": "Paragraph 0 is a dream (lyrical memory fragments); the cave scene begins at paragraph 1."
+ },
+ {
+  "id": "xii-the-cave-of-the-ice-queen#1.2",
+  "frame": "ea",
+  "place": "Syzvuravni's shifting caves; then the cave mouth",
+  "characters": [
+   "Esiro",
+   "Syzvuravni",
+   "her unseen mate",
+   "captive souls"
+  ],
+  "story_time": "Subjectively days or weeks ('time disappeared'), but on escape it looks only a half-hour after he entered: possibly the same day as XII#1.1.",
+  "events": "Esiro lives in sensual captivity, discovers she and her mate feed on human will, recalls the book's 'Eye-way', and escapes by diving through the mate's eye.",
+  "before": [
+   "xii-the-cave-of-the-ice-queen#1.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "ambiguous",
+  "clues": [
+   "A day stretched into several, perhaps a week",
+   "it looked to be a half-hour later",
+   "Was it possible it was the same day?"
+  ]
+ },
+ {
+  "id": "xiii-a-little-help-from-my-friends#1.1",
+  "frame": "ea",
+  "place": "Hill north of the palace over the Asja River, and an orchard",
+  "characters": [
+   "Hartomes",
+   "Guanhumara"
+  ],
+  "story_time": "Some time after the affair began (X#8.2), shortly before Hartomes leaves for Albayon; the day before XIII#1.2. Miome will be five in three months.",
+  "events": "Hartomes demands Guanhumara promise to leave Artios; after a walk alone she says she cannot promise.",
+  "before": [
+   "x-shifting-sands#8.2"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "Miome would be five in three months.",
+   "“I can't promise. I'm just not sure.”"
+  ]
+ },
+ {
+  "id": "xiii-a-little-help-from-my-friends#1.2",
+  "frame": "ea",
+  "place": "Hartomes's rooms, Temuir",
+  "characters": [
+   "Hartomes",
+   "Costa",
+   "the Queen's messenger"
+  ],
+  "story_time": "The next morning after XIII#1.1; Costa arrived from Conmee three days before.",
+  "events": "Hartomes and Costa pack for the hardest mission, the Albayon fragment; a letter from Guanhumara calls Hartomes away.",
+  "before": [
+   "xiii-a-little-help-from-my-friends#1.1",
+   "x-shifting-sands#5.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "The next morning, Hartomes and Costa",
+   "having arrived just three days before from Conmee"
+  ]
+ },
+ {
+  "id": "xiii-a-little-help-from-my-friends#1.3",
+  "frame": "ea",
+  "place": "Guanhumara's room, Temuir",
+  "characters": [
+   "Hartomes",
+   "Guanhumara"
+  ],
+  "story_time": "Same morning as XIII#1.2.",
+  "events": "Guanhumara says she will tell Artios she is leaving him when he returns, and they make love.",
+  "before": [
+   "xiii-a-little-help-from-my-friends#1.2"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "I'll tell Artios that I'm leaving him when he returns to Temuir."
+  ]
+ },
+ {
+  "id": "xiii-a-little-help-from-my-friends#2.1",
+  "frame": "ea",
+  "place": "High central Arced Mountains above the tree line",
+  "characters": [
+   "Hartomes",
+   "Costa"
+  ],
+  "story_time": "Days after XIII#1.3, on the road to Albayon.",
+  "events": "Resting on the pass, Hartomes confesses the affair to Costa, who thinks Artios already knows.",
+  "before": [
+   "xiii-a-little-help-from-my-friends#1.3"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "“Well, we’re on the road now",
+   "high above the tree line in the central Arced Mountains"
+  ]
+ },
+ {
+  "id": "xiii-a-little-help-from-my-friends#2.2",
+  "frame": "ea",
+  "place": "Ravine camp at the tree line",
+  "characters": [
+   "Hartomes"
+  ],
+  "story_time": "That night, after XIII#2.1.",
+  "events": "By the fire Hartomes broods on their lovemaking and longs for Guanhumara.",
+  "before": [
+   "xiii-a-little-help-from-my-friends#2.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "They made camp that night at the bottom of a ravine"
+  ]
+ },
+ {
+  "id": "xiii-a-little-help-from-my-friends#3.1",
+  "frame": "ea",
+  "place": "Ledge above a white-water canyon, western edge of the southern Arced Mountains",
+  "characters": [
+   "Esiro"
+  ],
+  "story_time": "Weeks after XII#1.2 (he has struggled on 'weeks' and lived off game), during a thunderstorm; the same afternoon Stella finds him (XIII#5.1).",
+  "events": "Starved and exposed, Esiro has fragments of his former famous life surface, then slips in the rain, falls down the canyon wall and hits his head.",
+  "before": [
+   "xii-the-cave-of-the-ice-queen#1.2"
+  ],
+  "simultaneous_with": [
+   "xiii-a-little-help-from-my-friends#5.1"
+  ],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "Rain turned his trail to mud",
+   "struggled on further than he would have believed possible just weeks before"
+  ]
+ },
+ {
+  "id": "xiii-a-little-help-from-my-friends#4.1",
+  "frame": "ea",
+  "place": "Valley of Albayon; an inn in the city; a dark alley",
+  "characters": [
+   "Hartomes",
+   "Costa",
+   "Clemen",
+   "two Albayonian rebels"
+  ],
+  "story_time": "A few days after Esiro stole the book (XI#4.1); 'the next day' after the theft a search party went west. Hartomes and Costa leave westward that night.",
+  "events": "Disguised as peasants, they learn from Clemen and then from two rebels that Duke Esiro stole the book and fled west; they tie up the rebels and set off after him.",
+  "before": [
+   "xi-waking-up-is-hard-to-do#4.1",
+   "xiii-a-little-help-from-my-friends#2.2"
+  ],
+  "simultaneous_with": [
+   "xii-the-cave-of-the-ice-queen#1.1"
+  ],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "a big to-do at the Castle a few days before",
+   "the next day an armed search party left Albayon heading west",
+   "Duke Esiro, killed the entire guard"
+  ]
+ },
+ {
+  "id": "xiii-a-little-help-from-my-friends#5.1",
+  "frame": "ea",
+  "place": "Canyon trail, western Arced Mountains",
+  "characters": [
+   "Stella (unnamed)",
+   "Esiro (found)"
+  ],
+  "story_time": "Same afternoon as XIII#3.1, after about forty minutes of rain; she had tracked him for a week.",
+  "events": "An unnamed woman tracking her 'quarry' sees a flash from the Book of Night on the slope and finds his body.",
+  "before": [
+   "xiii-a-little-help-from-my-friends#3.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "It had been raining for about forty minutes",
+   "a flash beckoned her from the curve of the slope's next bend"
+  ]
+ },
+ {
+  "id": "xiii-a-little-help-from-my-friends#5.2",
+  "frame": "interface/vision",
+  "place": "Canyon slope; Esiro/Morris's mind",
+  "characters": [
+   "Morris/Esiro",
+   "Stella (as Bhanessa)",
+   "Ann (remembered)"
+  ],
+  "story_time": "Later the same afternoon as XIII#5.1, as he comes to.",
+  "events": "Delirious memories of Morris's Earth life (Ann, drugs, fame) merge with Esiro's; he recognises Bhanessa, who explains she tried to kill him because he is the Opener of the Way and was not ready.",
+  "before": [
+   "xiii-a-little-help-from-my-friends#5.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "ambiguous",
+  "clues": [
+   "not being able to talk to Ann",
+   "his name was Esiro; his name was Morris",
+   "you’re the Opener of the Way"
+  ]
+ },
+ {
+  "id": "xiii-a-little-help-from-my-friends#5.3",
+  "frame": "ea",
+  "place": "Province of Taibhse, near the burning city of Aldathron, central Tuoath",
+  "characters": [
+   "the Render (an Aitlantean who stole a book)",
+   "Inis (Stella's former incarnation)",
+   "the Army of Seth"
+  ],
+  "story_time": "Deep past: the Render's first arrival in Ea, at the start of the Third War when Seth and the Asuralfs reappeared 'a few days before'; many of Stella's lifetimes before the present.",
+  "events": "Remembered as Stella talks: the wounded newcomer, who had cast the 'Opening' spell invoking Set in Aitlantea, is tended by Inis; they flee the Army of Seth and become lovers above the burning city.",
+  "before": [],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "flashback",
+  "clues": [
+   "I was summoning energy from the god Set.",
+   "the sudden reappearance, after their long, long banishment",
+   "“Aitlantea,” he said this tersely"
+  ]
+ },
+ {
+  "id": "xiii-a-little-help-from-my-friends#5.4",
+  "frame": "ea",
+  "place": "Canyon slope, western Arced Mountains",
+  "characters": [
+   "Morris",
+   "Stella"
+  ],
+  "story_time": "Same afternoon as XIII#5.2, continuing.",
+  "events": "Morris remembers; Bhanessa reveals she is Stella, explains the Uthralf's 'shove' that once sent him home, her many lifetimes of waiting, and Seth's control of the Naegar dynasty; they find the slaughtered Albayonian search party a puzzle.",
+  "before": [
+   "xiii-a-little-help-from-my-friends#5.3",
+   "xiii-a-little-help-from-my-friends#5.2"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "Morris (this personality was becoming dominant)",
+   "I finally caught you this afternoon.",
+   "About 20 miles into the mountains was a party of Albayonians"
+  ]
+ },
+ {
+  "id": "xiii-a-little-help-from-my-friends#6.1",
+  "frame": "ea",
+  "place": "Royal bedroom, Temuir",
+  "characters": [
+   "Guanhumara",
+   "Artios"
+  ],
+  "story_time": "The morning Artios returns from the north, after Hartomes has left (XIII#1.3); order relative to Hartomes's westward pursuit is not fixed.",
+  "events": "Guanhumara confesses the affair to Artios but says she will not leave him and will end it.",
+  "before": [
+   "xiii-a-little-help-from-my-friends#1.3"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "Artios was back from the north",
+   "I'll end it when he comes back here"
+  ]
+ },
+ {
+  "id": "xiv-ungud#1.1",
+  "frame": "ea",
+  "place": "Ungud, the wild hill country of western Ea",
+  "characters": [
+   "Morris",
+   "Stella"
+  ],
+  "story_time": "The morning after XIII#5.4 into that evening.",
+  "events": "Heading for Mount Benuit to meet the wizard Zehuti, Morris and Stella make love by a stream at a deer watering-place.",
+  "before": [
+   "xiii-a-little-help-from-my-friends#5.4"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "On the morning after Stella had found Morris",
+   "As the sun sank lower in the sky"
+  ]
+ },
+ {
+  "id": "xiv-ungud#1.2",
+  "frame": "ea",
+  "place": "Inapatua tree village and the volcano Uluru; then Ovic Road",
+  "characters": [
+   "Morris",
+   "Stella",
+   "the Inapatua",
+   "the Inapatua matriarch"
+  ],
+  "story_time": "That night (XIV#1.1) through about three days: capture at night, Uluru at noon next day, feast, departure at dawn, reaching Ovic Road near sunset a day later.",
+  "events": "After an Exeter Chemical dream Morris wakes captured by the Inapatua; condemned for profaning a sacred spot, they are saved when the Book of Night spills out and is revered as a piece of Father Moon.",
+  "before": [
+   "xiv-ungud#1.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "Morris was in the board room of Exeter Chemical.",
+   "thrown into the mouth of the volcano at noon",
+   "It was nearly sunset a day later"
+  ],
+  "split_suggestion": "Paragraph 0 opens with a dream of the Earth boardroom that dissolves into the capture."
+ },
+ {
+  "id": "xv-octopet-for-tenderfeet#1.1",
+  "frame": "ea",
+  "place": "Western plain grasslands; sea cliffs; a cave in the coastal ridges",
+  "characters": [
+   "Morris",
+   "Stella"
+  ],
+  "story_time": "Late spring rainy season; the fourth day after leaving the forest (XIV#1.2), afternoon.",
+  "events": "After four days of rain they reach the sea, find a smouldering fire and spiral runes at a cave mouth, and wait in a copse to watch.",
+  "before": [
+   "xiv-ungud#1.2"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "on their fourth day out of the forest",
+   "Late spring was the one rainy season on the western plain"
+  ]
+ },
+ {
+  "id": "xv-octopet-for-tenderfeet#1.2",
+  "frame": "ea",
+  "place": "Spider's cave",
+  "characters": [
+   "Morris",
+   "the spider-woman (seeming Stella)",
+   "Stella (cocooned)",
+   "Costa",
+   "Hartomes"
+  ],
+  "story_time": "That night (full moon), after XV#1.1.",
+  "events": "Morris is lured into a dream-sex illusion by a giant spider posing as Stella, breaks through it, and is saved when Costa cuts the spider in half.",
+  "before": [
+   "xv-octopet-for-tenderfeet#1.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "ambiguous",
+  "clues": [
+   "the woods glowed silver in the light of the full moon",
+   "this was just dream sex"
+  ]
+ },
+ {
+  "id": "xv-octopet-for-tenderfeet#1.3",
+  "frame": "ea",
+  "place": "Fire at the spider's cave",
+  "characters": [
+   "Morris",
+   "Stella",
+   "Costa",
+   "Hartomes"
+  ],
+  "story_time": "Same night as XV#1.2. Costa recounts how they tracked Morris from Albayon, losing a day over the Inapatua capture.",
+  "events": "Costa and Hartomes explain the spider and demand the book fragment; Stella refuses on Zehuti's orders, and Hartomes stops a fight.",
+  "before": [
+   "xv-octopet-for-tenderfeet#1.2",
+   "xiii-a-little-help-from-my-friends#4.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "Their capture by the Inapatua had confused Costa and Hartomes",
+   "The piece you took is the only one we don't have."
+  ]
+ },
+ {
+  "id": "xv-octopet-for-tenderfeet#2.1",
+  "frame": "ea",
+  "place": "Coastal briar hills heading north toward Mount Benuit",
+  "characters": [
+   "Hartomes",
+   "Costa",
+   "Morris",
+   "Stella"
+  ],
+  "story_time": "Three days after the spider; Benuit about two days away.",
+  "events": "The four travel together toward Benuit; Hartomes envies Morris and Stella's open love and imagines Guanhumara has already told Artios she is leaving (unaware of XIII#6.1).",
+  "before": [
+   "xv-octopet-for-tenderfeet#1.3"
+  ],
+  "simultaneous_with": [
+   "xv-octopet-for-tenderfeet#2.2"
+  ],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "It had been three days since the grim meeting with the spider.",
+   "they would arrive at the foot of the mountain in two days"
+  ]
+ },
+ {
+  "id": "xv-octopet-for-tenderfeet#2.2",
+  "frame": "ea",
+  "place": "A hill and ravine on the trail to Benuit; night camp",
+  "characters": [
+   "Morris",
+   "Stella",
+   "Hartomes",
+   "Costa"
+  ],
+  "story_time": "The third afternoon after the rescue (same day as XV#2.1) and that night.",
+  "events": "The book melds with Morris's senses; he perceives luminous fibres, leaps a ravine, lies to Stella, and begins to covet the book.",
+  "before": [
+   "xv-octopet-for-tenderfeet#1.3"
+  ],
+  "simultaneous_with": [
+   "xv-octopet-for-tenderfeet#2.1"
+  ],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "The third afternoon after having been rescued from the web",
+   "Even as Hartomes was observing Morris and Stella together"
+  ]
+ },
+ {
+  "id": "xvi-comes-a-time#1.1",
+  "frame": "ea",
+  "place": "High on Mount Benuit, below a cliff ledge",
+  "characters": [
+   "Morris/Esiro",
+   "Stella",
+   "Hartomes",
+   "Costa",
+   "Seth"
+  ],
+  "story_time": "Ea, the day of the final choice. It follows the quest party's arrival near Mt. Benuit (xv). Morris's body on Earth is still in its coma.",
+  "events": "Seth, in his true shifting form, tempts Morris (Esiro) to rule Ea jointly with him using the Book. Seth claims credit for past events and hints that Stella is withholding the truth.",
+  "before": [
+   "xv-octopet-for-tenderfeet#2.2",
+   "xiii-a-little-help-from-my-friends#5.4",
+   "xi-waking-up-is-hard-to-do#1.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "They were high up the side of Mount Benuit",
+   "had me drugged when I first awoke in Leth Forest",
+   "Morris has a choice to make"
+  ]
+ },
+ {
+  "id": "xvi-comes-a-time#1.2",
+  "frame": "ea",
+  "place": "Western slope of Mt. Benuit, above the Western Sea",
+  "characters": [
+   "Morris",
+   "Stella",
+   "Hartomes",
+   "Costa",
+   "Zehuti"
+  ],
+  "story_time": "Late afternoon of the same day as #1.1.",
+  "events": "Resting above the sea, Costa quarrels with Stella. Zehuti appears and recites Morris's mocking epithets.",
+  "before": [
+   "xvi-comes-a-time#1.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "by late afternoon",
+   "the western slope of Mt. Benuit by late afternoon"
+  ]
+ },
+ {
+  "id": "xvi-comes-a-time#1.3",
+  "frame": "ea",
+  "place": "A cave half a mile up from the ledge, overlooking the Western Sea",
+  "characters": [
+   "Morris",
+   "Zehuti"
+  ],
+  "story_time": "Immediately after #1.2, the same afternoon.",
+  "events": "Zehuti explains the choice. To restore the barrier between the worlds and banish the Asuralf, Morris must leave Ea with the Book fragment and give up Stella.",
+  "before": [
+   "xvi-comes-a-time#1.2"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "You can leave, and take the piece of the book with you.",
+   "return you to exactly the space-time continuum you left"
+  ]
+ },
+ {
+  "id": "xvi-comes-a-time#2.1",
+  "frame": "interface/vision",
+  "place": "Mt. Benuit trail and cave, then 'meta-space' between worlds",
+  "characters": [
+   "Morris",
+   "Stella",
+   "Zehuti"
+  ],
+  "story_time": "Same day, shortly after #1.3. It ends at the moment Morris's awareness re-enters his comatose Earth body, which is probably the night of Doc's injection (xvi#4.1).",
+  "events": "Morris says farewell to Stella and resists Seth's visions. Zehuti tells the Buddha's mustard-seed parable. A cosmic vision of union follows, then Morris drifts through meta-space and feels a touch on his forehead before he loses consciousness.",
+  "before": [
+   "xvi-comes-a-time#1.3"
+  ],
+  "simultaneous_with": [
+   "xvi-comes-a-time#4.1",
+   "xvii-home-at-last#1.2"
+  ],
+  "flashback_or_prophecy": "prophecy/vision",
+  "clues": [
+   "Morris came down the hillside slowly",
+   "Morris returned to meta-space.",
+   "then felt something soothing touch him on his forehead",
+   "This was the first bodily sensation he had had since the cave"
+  ],
+  "split_suggestion": "Split at 'Zehuti's face brightened with merriment' (Ea → cosmic vision) and again at 'Morris returned to meta-space.' (vision → between-worlds transit ending in his Earth body)."
+ },
+ {
+  "id": "xvi-comes-a-time#3.1",
+  "frame": "ea",
+  "place": "Shore below Mt. Benuit by the Western Sea, in fog",
+  "characters": [
+   "Hartomes",
+   "Costa",
+   "Zehuti",
+   "Stella",
+   "the Uthralf unicorn"
+  ],
+  "story_time": "The same day, after Morris has left Ea (Stella is grieving). Stella probably sails with the Uthralf; the text leaves this implicit.",
+  "events": "The Uthralf sing their last song and sail west on a white ship. The unicorn offers Stella passage, and Hartomes has a despairing vision. Afterward only three remain on the shore, and he recalls 'The Passing of the Elder'.",
+  "before": [
+   "xvi-comes-a-time#2.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "prophecy/vision",
+  "clues": [
+   "Stella far removed from them in her grief",
+   "there were only three of them on the shore",
+   "the last song of the Uthralf as they departed Ea"
+  ],
+  "split_suggestion": "The desert/moon vision paragraphs ('His dream of a life with Guanhumara...') are a vision inside the shore scene."
+ },
+ {
+  "id": "xvi-comes-a-time#3.2",
+  "frame": "ea",
+  "place": "Towns on the road; Temuir palace, Hartomes's quarters",
+  "characters": [
+   "Hartomes",
+   "Costa",
+   "Guanhumara"
+  ],
+  "story_time": "Days after #3.1, the journey back to Temuir. Albayon is retreating and the Asuralf have vanished, which follows from Morris's departure.",
+  "events": "Hartomes returns to Temuir, sinks into drink and an entropic despair, and rejects Guanhumara when she chooses to stay with Artios.",
+  "before": [
+   "xvi-comes-a-time#3.1",
+   "xiii-a-little-help-from-my-friends#6.1",
+   "x-shifting-sands#8.2"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "their trip back to Temuir",
+   "The Asuralf had suddenly vanished, as they had in the Third War",
+   "When they arrived in Temuir, it was near sunset"
+  ]
+ },
+ {
+  "id": "xvi-comes-a-time#4.1",
+  "frame": "earth-morris",
+  "place": "Eblana Private Care Home, Babylon, Long Island (Morris's room)",
+  "characters": [
+   "Doc Block",
+   "Tom",
+   "Morris (comatose)",
+   "a guard",
+   "Benway (by his notes)"
+  ],
+  "story_time": "Earth, the pre-revision 'PUCK' timeline (Tom is Doc's partner in the caper; the Copenhagen II drug exists). It happens in the early hours of a Friday, after a month of surveillance and late in Morris's coma, the night before he improves (xvii#1.1).",
+  "events": "Doc and Tom sneak into the nursing home, knock out the guard with a kitten and sleeping gas, inject Morris and change his drug-flow settings.",
+  "before": [
+   "vi-fun-for-all#2.1",
+   "vii-the-daze-of-our-lives#2.3",
+   "viii-take-me-out-to-the-ball-game-taddy#2.1"
+  ],
+  "simultaneous_with": [
+   "xvi-comes-a-time#2.1"
+  ],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "in the early hours of Friday",
+   "spent three nights during the last month",
+   "including a derivative of Copenhagen II",
+   "The head doctor seemed to be a man named Benway"
+  ]
+ },
+ {
+  "id": "xvii-home-at-last#1.1",
+  "frame": "earth-morris",
+  "place": "Morris's hospital room (later named as Norwalk Hospital)",
+  "characters": [
+   "Nurse Gloria Rodriguez",
+   "Dr. Benway"
+  ],
+  "story_time": "The morning after #4.1, on day 49 of the coma. Under Ann's later dating, this is about Feb 6–7, 2004.",
+  "events": "The nurse shows Benway an improved EKG, and he dismisses it.",
+  "before": [
+   "xvi-comes-a-time#4.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "we had signs of improvement last night",
+   "has been for 49 days"
+  ]
+ },
+ {
+  "id": "xvii-home-at-last#1.2",
+  "frame": "interface/vision",
+  "place": "Inside the tubes and outward to stars and quarks (cosmic zoom)",
+  "characters": [
+   "none named (imperative narrator)"
+  ],
+  "story_time": "No fixed time. It is the moment of re-entry, between the coma and waking.",
+  "events": "A second-person voice zooms from IV tubes out to stars and down to quarks and many worlds.",
+  "before": [
+   "xvi-comes-a-time#2.1"
+  ],
+  "simultaneous_with": [
+   "xvii-home-at-last#1.1"
+  ],
+  "flashback_or_prophecy": "prophecy/vision",
+  "clues": [
+   "Look, and see tubes, tubes blue and pink",
+   "in these worlds what we have imagined may/has somewhere come to pass"
+  ]
+ },
+ {
+  "id": "xvii-home-at-last#1.3",
+  "frame": "earth-morris",
+  "place": "Norwalk Hospital room overlooking Long Island Sound",
+  "characters": [
+   "Morris",
+   "Nurse Rodriguez",
+   "Dr. Benway",
+   "Dr. McKenzie",
+   "interns",
+   "Ann",
+   "Doc Block",
+   "Tom Kernan"
+  ],
+  "story_time": "Waking night, then the next day: 'February 7, 2004' (Ann), 49 days or 'seven weeks' after a heart attack on the train. Morris first guesses 2013. The timeline has been revised: no divorce, no PUCK, no Copenhagen II.",
+  "events": "Morris wakes from a dream-babble triggered by the dripping faucet. Benway thinks he is an impostor, but DNA tests prove otherwise. Ann tells him he never divorced her. Doc and 'new assistant' Tom Kernan visit with a sack of letters from schizophrenia patients he has helped.",
+  "before": [
+   "xvii-home-at-last#1.1",
+   "xvi-comes-a-time#2.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "it was the winter of . . . 2013?",
+   "“February 7, 2004.”",
+   "You never divorced me. You must have dreamed it",
+   "heart attack on the train down to New York seven weeks",
+   "Did I have dealings with a company called PUCK?"
+  ],
+  "split_suggestion": "The paragraphs from 'Bringing in the sheep' to 'A faucet!' are the coma-to-waking threshold (interface), and the rest is the Earth frame."
+ },
+ {
+  "id": "xvii-home-at-last#2.1",
+  "frame": "earth-morris",
+  "place": "Walking tour of Norwalk: Hart Towers, Washington St, Seaview Park, cemetery, South Norwalk, Rowayton; evening parking lot; home",
+  "characters": [
+   "Morris",
+   "Laurie DiMeglio",
+   "Julie",
+   "Gail Stein",
+   "Melchisedec",
+   "Ann",
+   "Santucci",
+   "Bill Rose",
+   "Tom Kernan"
+  ],
+  "story_time": "Wednesday, June 16 (Bloomsday), about four months after waking, after 2 weeks of recovery, 6 weeks of detox, a month in Jamaica and a return to work in mid-April. June 16, 2004 really was a Wednesday, and it was the Bloomsday centenary. The scene runs from morning (9:46) to evening and night.",
+  "events": "Morris walks Norwalk in a Ulysses-style odyssey, meeting Siren, Cyclops and Circe figures. He locks his keys in the car and is rescued by the Rasta Melchisedec, who shares a spliff with him. He goes home to Ann, and they make love.",
+  "before": [
+   "xvii-home-at-last#1.3"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "It was a beautiful Wednesday in mid-June",
+   "Citytrust; 72; June 16; 9:46",
+   "It was mid-April before he had returned to work",
+   "then six in a detox clinic",
+   "The light was fading from the street"
+  ],
+  "split_suggestion": "Day sections (morning walk / afternoon / evening keys) follow strict sequence; possible split at 'The light was fading from the street' (evening)."
+ },
+ {
+  "id": "xviii-dreams#1.1",
+  "frame": "earth-morris",
+  "place": "Morris and Ann's bed, Norwalk home, night",
+  "characters": [
+   "Ann",
+   "Morris (asleep)",
+   "Rudy",
+   "Isa (mentioned)"
+  ],
+  "story_time": "The night of June 16, 2004, straight after xvii#2.1. Ann's memories go back to their first meeting (she was 21, he 29, at the University of Bridgeport).",
+  "events": "In a first-person monologue in bed, Ann looks back on their courtship, the open marriage and his drug use. She mentions that she too dreamed of a divorce while he was in the hospital.",
+  "before": [
+   "xvii-home-at-last#2.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "flashback",
+  "clues": [
+   "I had Morris completely tonight",
+   "I was only 21, an undergraduate student, and he was 29",
+   "I too had a dream about being divorced"
+  ]
+ },
+ {
+  "id": "xviii-dreams#1.2",
+  "frame": "earth-morris",
+  "place": "Same bed, approaching midnight; ends in Ann's dream",
+  "characters": [
+   "Ann",
+   "Morris"
+  ],
+  "story_time": "Same night, just before midnight; it slides into Ann's dream.",
+  "events": "Ann reflects on romantic love and dependence, then curls up against Morris and falls asleep into paisley dreams in which 'that other life' is just a dream.",
+  "before": [
+   "xviii-dreams#1.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "dream",
+  "clues": [
+   "It was nearly midnight, almost a new day",
+   "the trials and tribulations of that other life were just a dream"
+  ]
+ },
+ {
+  "id": "epilogue#1.1",
+  "frame": "ea",
+  "place": "Cosmic overture; then Tuoath, Hurdlesford, a cabin in the northern woods, Temuir",
+  "characters": [
+   "Hartomes",
+   "Costa",
+   "Martin",
+   "Miome",
+   "Guanhumara (dies off-stage)",
+   "Artios (dead)"
+  ],
+  "story_time": "Ea, decades after XVI. Artios dies 'in his sixtieth year', and about 12 years later Hartomes and Guanhumara die at nearly the same hour. Many Ea years pass while about one Earth year passes (epilogue#2.1).",
+  "events": "In the summary, Ea is at peace, Miome rules and Costa raises ten children. Hartomes dies in Costa's presence and his body is burned on a pyre. Guanhumara dies the same day, and his letter reads 'Then... Now... Always'.",
+  "before": [
+   "xvi-comes-a-time#3.2"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "about twelve years after Artios's death",
+   "When Artios died in his sixtieth year",
+   "My mother died near the same time"
+  ],
+  "split_suggestion": "Paras 0–1 are a timeless second-person/cosmic voice ('Eye that sees'). From 'With the influence of the Asuralfs removed' it is a decades-long Ea summary, then the single scene of Hartomes's death."
+ },
+ {
+  "id": "epilogue#2.1",
+  "frame": "earth-morris",
+  "place": "Norwalk bedroom at night; train; Manhattan (Dr. Jim's CD's and Tapes, Spring St); home",
+  "characters": [
+   "Morris ('you')",
+   "Ann",
+   "Dr. Jim (Zehuti-like)"
+  ],
+  "story_time": "Winter, about one year after leaving the hospital, so roughly early 2005. Morris has a publisher meeting in New York and plays 'Stella Blue' at home by three.",
+  "events": "Morris wakes from a recurring dream of the blonde woman (Stella), visits Dr. Jim's record shop and buys a Grateful Dead CD. Playing 'Stella Blue', he recognizes the woman's name and sits transfixed.",
+  "before": [
+   "xviii-dreams#1.2",
+   "xvii-home-at-last#2.1"
+  ],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "life has been better in the year since you left the hospital",
+   "Snowflakes are falling obliquely against the windowpane",
+   "you have to catch the 10:35 train to New York"
+  ],
+  "split_suggestion": "Night/dream awakening (paras 0–2) vs next day in New York and home."
+ },
+ {
+  "id": "appendix-a#0.1",
+  "frame": "meta/paratext",
+  "place": "Outside the story (author/editors addressing the reader)",
+  "characters": [
+   "narrator/'we'",
+   "reader 'you'"
+  ],
+  "story_time": "Outside the fabula: it is set after the reading of 'Volume I', in the reader's time.",
+  "events": "Mock quiz addressed to readers at 'the end of Volume I'.",
+  "before": [],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "We’ve reached the end of Volume I.",
+   "waiting for the next volume"
+  ]
+ },
+ {
+  "id": "appendix-a#0.2",
+  "frame": "meta/paratext",
+  "place": "Outside the story (author/editors addressing the reader)",
+  "characters": [
+   "narrator/'we'",
+   "reader 'you'"
+  ],
+  "story_time": "Outside the fabula: it is set after the reading of 'Volume I', in the reader's time.",
+  "events": "Mock quiz: missing chapter IX part 2, currencies, Joyce's 'The Dead' symbol.",
+  "before": [],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "there is no part 2 of chapter IX in this book"
+  ]
+ },
+ {
+  "id": "appendix-a#0.3",
+  "frame": "meta/paratext",
+  "place": "Outside the story (author/editors addressing the reader)",
+  "characters": [
+   "narrator/'we'",
+   "reader 'you'"
+  ],
+  "story_time": "Outside the fabula: it is set after the reading of 'Volume I', in the reader's time.",
+  "events": "Mock quiz: nationality and food puns, Hamlet, carol parody, Donne.",
+  "before": [],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "did you really respond to question 2"
+  ]
+ },
+ {
+  "id": "appendix-a#0.4",
+  "frame": "meta/paratext",
+  "place": "Outside the story (author/editors addressing the reader)",
+  "characters": [
+   "narrator/'we'",
+   "reader 'you'"
+  ],
+  "story_time": "Outside the fabula: it is set after the reading of 'Volume I', in the reader's time.",
+  "events": "Mock quiz: Wake-style river and laundering passage, Flann O'Brien summary, Rushdie, quantum author; closing doubt whether the romance was dreamed.",
+  "before": [],
+  "simultaneous_with": [],
+  "flashback_or_prophecy": "none",
+  "clues": [
+   "you may have but dreamed it?"
+  ]
+ }
+]

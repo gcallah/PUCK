@@ -35,8 +35,8 @@ def paragraphs():
         for b in re.split(r"\n\s*\n", body.strip()):
             if m := re.match(r"^## (\d+)$", b):
                 sec, i = m.group(1), 0
-            elif b.startswith(("part-heading: ", "[^")):
-                continue
+            elif b.startswith(("part-heading: ", "[^")) or re.match(r"^\*[\s*]+$", b):
+                continue   # not body paragraphs (same rule as structure/scenes.json)
             elif b.startswith(">"):
                 yield f"{slug}#epigraph", b
             else:
