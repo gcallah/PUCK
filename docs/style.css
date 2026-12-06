@@ -200,7 +200,7 @@ body {
 .fragment { text-align: left; padding: 3.5rem 3.5rem 2.5rem; }
 .fragment-text {
   position: relative;
-  max-width: 34rem;
+  max-width: 38rem;
   margin: 0 auto;
   padding: 2rem 2.2rem;
   background: var(--fragment-panel);
@@ -208,9 +208,9 @@ body {
   border: 2px solid var(--gold);
   backdrop-filter: blur(3px);
   border-radius: 1.2rem;
-  font: 1.15rem/1.65 var(--font-text);
+  font: 1.38rem/1.85 var(--font-text);   /* large and airy, for easy reading */
 }
-.fragment-text p { margin: 0 0 .9em; }
+.fragment-text p { margin: 0 0 1.1em; }
 
 /* PUCK U: the optional orientation page */
 .puck-u-text h1, .puck-u-text h2 { font-family: var(--font-caps); font-weight: normal; color: var(--gold); }
@@ -220,6 +220,23 @@ body {
 .puck-u-text em { padding-right: .15em; }
 .puck-u-text a.author { color: var(--sign); text-decoration: none; }
 .puck-u-text a.author:hover { text-decoration: underline; }
+/* find a fragment */
+.find { margin: 0 0 1.6rem; }
+.find label { display: block; font: .85rem var(--font-caps); letter-spacing: .14em; text-transform: uppercase; color: var(--gold); margin-bottom: .4rem; }
+.find input {
+  width: 100%; box-sizing: border-box; padding: .5rem .8rem;
+  font: 1.05rem var(--font-text); color: var(--paper);
+  background: rgba(0, 0, 0, .35); border: 1px solid var(--gold); border-radius: .6rem;
+}
+.find input:focus { outline: none; box-shadow: 0 0 0 2px var(--sign-glow); }
+.find input::placeholder { color: color-mix(in srgb, var(--paper) 50%, transparent); }
+.find-count { margin: .5rem 0 .3rem; font-size: .9rem; font-style: italic; opacity: .8; }
+.find-count:empty { display: none; }
+.find-results { list-style: none; margin: 0; padding: 0; max-height: 26rem; overflow-y: auto; }
+.find-results li { border-top: 1px solid color-mix(in srgb, var(--gold) 30%, transparent); }
+.find-results a { display: block; padding: .5rem .2rem; font-size: .95rem; line-height: 1.45; color: var(--paper); text-decoration: none; }
+.find-results a:hover, .find-results a:focus-visible { background: rgba(255, 210, 74, .08); }
+.find-results mark { background: none; color: var(--sign); text-shadow: 0 0 .45em var(--sign-glow); }
 
 /* signs: words that lead elsewhere in the maze. Bright, not bold. */
 .fragment-text a.sign {
