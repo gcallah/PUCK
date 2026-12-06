@@ -51,6 +51,7 @@ although because since until unless until yet very too much many more most such
 look see come go get let do did does don't i'm i'll i've it's that's he's she's you're
 they're we're can't won't isn't wasn't didn't let's there's what's who's""".split())
 
+MIN_RUN = 120  # words: shorter voice shifts stay inside the surrounding scene
 VOICE_YOU = re.compile(r"\byou(r|rs|rself)?\b", re.I)
 
 
@@ -151,3 +152,82 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+# ---------------------------------------------------------------------------
+# Scene-level fragments: the units of the maze.
+# A section is cut at scene breaks ('*  *  *') and wherever narration switches
+# between the visionary second person ("you") and ordinary third person.
+
+def scenes():
+    import sys
+    sys.path.insert(0, str(ROOT / "bin"))
+    from build_index import pattern
+    names = [e for e in json.loads((ROOT / "index/terms.json").read_text(encoding="utf-8"))
+             if e["kind"] in {"name", "place", "people"}]
+    rx = {e["term"]: pattern(e) for e in names}
+    out = []
+    for path in sorted(TEXT.glob("*.md")):
+        meta, blocks = load(path)
+        slug = re.sub(r"^\d+-", "", path.stem)
+        sec, i, cur = "0", 0, None
+
+        def close():
+            if cur and cur["paras"]:
+                body = "\n".join(cur.pop("paras"))
+                cur["words"] = len(body.split())
+                cur["names"] = [t for t, r in rx.items() if r.search(body)]
+                cur["motifs"] = {k: n for k, v in MOTIFS.items() if (n := len(re.findall(v, body, re.I)))}
+                cur["id"] = f"{slug}#{cur['section']}.{cur['k']}"
+                out.append(cur)
+
+        # 1. cut into raw scenes at section headings and scene breaks
+        raw, cur_paras = [], []
+        for b in blocks:
+            if m := re.match(r"^## (\d+)$", b):
+                raw.append((sec, cur_paras)); sec, cur_paras = m.group(1), []
+            elif re.match(r"^\*[\s*]+$", b):
+                raw.append((sec, cur_paras)); cur_paras = []
+            elif not b.startswith((">", "part-heading: ", "[^")):
+                cur_paras.append(b)
+        raw.append((sec, cur_paras))
+        # 2. within each, split on voice runs; runs under MIN_RUN words fold into the previous run
+        k_by_sec, para_by_sec = {}, {}
+        for sec_, ps in raw:
+            if not ps:
+                continue
+            runs = []
+            for p in ps:
+                v = "you" if len(VOICE_YOU.findall(is_quote(p))) / max(len(p.split()), 1) > 0.03 else "third"
+                if runs and runs[-1][0] == v:
+                    runs[-1][1].append(p)
+                else:
+                    runs.append([v, [p]])
+            merged = []
+            for v, rp in runs:
+                if merged and (sum(len(x.split()) for x in rp) < MIN_RUN or merged[-1][0] == v):
+                    merged[-1][1].extend(rp)
+                else:
+                    merged.append([v, rp])
+            if len(merged) > 1 and sum(len(x.split()) for x in merged[0][1]) < MIN_RUN:
+                merged[1][1][:0] = merged[0][1]; merged.pop(0)
+            for v, rp in merged:
+                k_by_sec[sec_] = k_by_sec.get(sec_, 0) + 1
+                first = para_by_sec.get(sec_, 0)
+                para_by_sec[sec_] = first + len(rp)
+                cur = {"slug": slug, "section": sec_, "k": k_by_sec[sec_], "voice": v,
+                       "first_para": first, "last_para": first + len(rp) - 1,
+                       "paras": rp, "opening": rp[0][:160]}
+                close()
+        cur = None
+        close()
+    # merge tiny 'you' blips (a single short line of dialogue-like narration) back is left
+    # to curation; flag them instead
+    for s in out:
+        s["tiny"] = s["words"] < 40
+    (OUT / "scenes.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"structure/scenes.json: {len(out)}")
+
+
+if __name__ == "__main__" and True:
+    scenes()

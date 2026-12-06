@@ -1,0 +1,3161 @@
+[
+ {
+  "slug": "front-matter",
+  "section": "0",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 9,
+  "opening": "PUCK",
+  "words": 145,
+  "names": [],
+  "motifs": {
+   "puck": 1,
+   "mind": 1,
+   "death": 1
+  },
+  "id": "front-matter#0.1",
+  "tiny": false
+ },
+ {
+  "slug": "prologue",
+  "section": "1",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 0,
+  "opening": "Awake, and you see before you a world, substantial, ineluctable. In bright sunshine forms, oak growing in park, a family of ducks on a pond. Bright ripples spre",
+  "words": 155,
+  "names": [],
+  "motifs": {
+   "dream": 1,
+   "eye/look": 2,
+   "sea/water": 6,
+   "cloud/fog/snow": 6,
+   "shadow": 1,
+   "light": 1
+  },
+  "id": "prologue#1.1",
+  "tiny": false
+ },
+ {
+  "slug": "prologue",
+  "section": "1",
+  "k": 2,
+  "voice": "you",
+  "first_para": 1,
+  "last_para": 9,
+  "opening": "There is a storm on the bay, and when your car door opens it lashes you with hard-driven rain. Hanging off the side of a hotel, a sign looms above you. “El Capi",
+  "words": 326,
+  "names": [
+   "Doc Block"
+  ],
+  "motifs": {
+   "eye/look": 4,
+   "sea/water": 1,
+   "shadow": 1,
+   "puck": 3,
+   "drugs": 1
+  },
+  "id": "prologue#1.2",
+  "tiny": false
+ },
+ {
+  "slug": "prologue",
+  "section": "1",
+  "k": 3,
+  "voice": "third",
+  "first_para": 10,
+  "last_para": 32,
+  "opening": "The cops, as if engaged in some prescribed ritual, again look at each other and shake their heads. “Buddy,” says the smaller, “how did you get the car to run a ",
+  "words": 512,
+  "names": [
+   "Morris",
+   "San Francisco"
+  ],
+  "motifs": {
+   "eye/look": 8,
+   "cloud/fog/snow": 1,
+   "shadow": 1,
+   "puck": 1,
+   "mind": 1,
+   "drugs": 2,
+   "computing": 6,
+   "light": 1
+  },
+  "id": "prologue#1.3",
+  "tiny": false
+ },
+ {
+  "slug": "prologue",
+  "section": "2",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 11,
+  "opening": "In the infinite halls and caverns of the universe whirl and spin countless worlds of numberless beings ceaselessly weaving dream nets, spinning the silky-sticky",
+  "words": 408,
+  "names": [
+   "Morris",
+   "Seth",
+   "Aimota",
+   "Tun",
+   "San Francisco"
+  ],
+  "motifs": {
+   "dream": 1,
+   "eye/look": 1,
+   "sea/water": 1,
+   "mind": 4,
+   "money": 2
+  },
+  "id": "prologue#2.1",
+  "tiny": false
+ },
+ {
+  "slug": "i-the-tower",
+  "section": "1",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 2,
+  "opening": "Months now (six? seven?) Hartomes had dwelt captive in Solyp Tower, watching, through his narrow slit of a window, watching the waves lap at the sand of Simdemo",
+  "words": 306,
+  "names": [
+   "Hartomes",
+   "Aimota",
+   "Tun",
+   "Ea",
+   "Solyp Tower",
+   "Simdemon"
+  ],
+  "motifs": {
+   "tower": 1,
+   "eye/look": 5,
+   "sea/water": 1,
+   "cloud/fog/snow": 2,
+   "light": 1,
+   "death": 5,
+   "money": 1
+  },
+  "id": "i-the-tower#1.1",
+  "tiny": false
+ },
+ {
+  "slug": "i-the-tower",
+  "section": "1",
+  "k": 2,
+  "voice": "third",
+  "first_para": 3,
+  "last_para": 5,
+  "opening": "As the days grew longer, life on the beach reawakened. Small crabs ran over the rocks, chased by lizards of a brilliant green tint. Swarms of sand fleas, dancin",
+  "words": 491,
+  "names": [
+   "Hartomes",
+   "Costa",
+   "Aimota"
+  ],
+  "motifs": {
+   "eye/look": 6,
+   "sea/water": 3,
+   "shadow": 1,
+   "light": 2,
+   "sex": 1,
+   "money": 1
+  },
+  "id": "i-the-tower#1.2",
+  "tiny": false
+ },
+ {
+  "slug": "i-the-tower",
+  "section": "1",
+  "k": 3,
+  "voice": "third",
+  "first_para": 6,
+  "last_para": 13,
+  "opening": "He walked to the tiny slit of a window, his only portal to the outer world. Sprinkle of stars, faint salt breeze, rotting seaweed, great night bird plucking out",
+  "words": 841,
+  "names": [
+   "Hartomes",
+   "Costa",
+   "Ea",
+   "Tuoath"
+  ],
+  "motifs": {
+   "eye/look": 5,
+   "sea/water": 4,
+   "cloud/fog/snow": 1,
+   "mind": 1,
+   "drugs": 2,
+   "music": 1,
+   "light": 7,
+   "death": 3,
+   "sex": 2,
+   "money": 1
+  },
+  "id": "i-the-tower#1.3",
+  "tiny": false
+ },
+ {
+  "slug": "i-the-tower",
+  "section": "1",
+  "k": 4,
+  "voice": "third",
+  "first_para": 14,
+  "last_para": 15,
+  "opening": "He awoke with a strange, haunting memory of an exotic and beautiful dream, but he couldn’t remember what it was about. He realized he was astonishingly hungry. ",
+  "words": 266,
+  "names": [
+   "Hartomes",
+   "Costa"
+  ],
+  "motifs": {
+   "dream": 1,
+   "eye/look": 2,
+   "mind": 1,
+   "death": 1
+  },
+  "id": "i-the-tower#1.4",
+  "tiny": false
+ },
+ {
+  "slug": "i-the-tower",
+  "section": "2",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 11,
+  "opening": "The old woman was worried about her youngest daughter, Stella. Here she was, twenty-one, with almost no interest in men. Her three sisters had each been married",
+  "words": 449,
+  "names": [
+   "Stella"
+  ],
+  "motifs": {
+   "eye/look": 2,
+   "sex": 1
+  },
+  "id": "i-the-tower#2.1",
+  "tiny": false
+ },
+ {
+  "slug": "i-the-tower",
+  "section": "3",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 5,
+  "opening": "A lone black hawk cut the crystalline blue sky. Black sapphire tumbling through light, glint on gleaming black wing, high over river, over frantically gesturing",
+  "words": 1161,
+  "names": [
+   "Seth",
+   "Ea",
+   "Asuralf",
+   "Uthralf"
+  ],
+  "motifs": {
+   "dream": 1,
+   "eye/look": 5,
+   "sea/water": 1,
+   "shadow": 1,
+   "mind": 1,
+   "drugs": 2,
+   "computing": 1,
+   "light": 4,
+   "death": 1
+  },
+  "id": "i-the-tower#3.1",
+  "tiny": false
+ },
+ {
+  "slug": "ii-the-elder",
+  "section": "1",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 11,
+  "opening": ". . .he had felt the pull, weakly at first, then ever stronger and more insistent. It was not long before he realized what it was—he was being drawn back, back ",
+  "words": 1189,
+  "names": [
+   "Seth",
+   "Ea",
+   "Asuralf",
+   "Uthralf"
+  ],
+  "motifs": {
+   "eye/look": 8,
+   "sea/water": 2,
+   "mind": 1,
+   "drugs": 1,
+   "music": 1,
+   "death": 2
+  },
+  "id": "ii-the-elder#1.1",
+  "tiny": false
+ },
+ {
+  "slug": "ii-the-elder",
+  "section": "2",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 70,
+  "opening": "Once outside the tower, Hartomes stopped to stare at the leaking bodies of his ex-captors, which littered the sand in front of the door. Costa’s shout broke the",
+  "words": 2467,
+  "names": [
+   "Hartomes",
+   "Costa",
+   "Aimota",
+   "Albayon",
+   "Hurdlesford"
+  ],
+  "motifs": {
+   "tower": 4,
+   "dream": 2,
+   "eye/look": 19,
+   "sea/water": 3,
+   "cloud/fog/snow": 3,
+   "shadow": 1,
+   "music": 1,
+   "light": 3,
+   "sex": 1,
+   "money": 9
+  },
+  "id": "ii-the-elder#2.1",
+  "tiny": false
+ },
+ {
+  "slug": "ii-the-elder",
+  "section": "2",
+  "k": 2,
+  "voice": "third",
+  "first_para": 71,
+  "last_para": 71,
+  "opening": "Hartomes and Costa made their way back to Lorea's wagon. The setting sun poked golden fingers down to lazily stir the dust drifting in the air. When they arrive",
+  "words": 159,
+  "names": [
+   "Hartomes",
+   "Costa"
+  ],
+  "motifs": {
+   "light": 2
+  },
+  "id": "ii-the-elder#2.2",
+  "tiny": false
+ },
+ {
+  "slug": "ii-the-elder",
+  "section": "3",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 21,
+  "opening": "Stella made her way through the village as in a dream. What was it but a dream to her, this endless waiting, this life on a diet of memories and hopes, as thoug",
+  "words": 710,
+  "names": [
+   "Stella"
+  ],
+  "motifs": {
+   "dream": 3,
+   "eye/look": 5,
+   "sea/water": 1,
+   "shadow": 1,
+   "mind": 1,
+   "music": 1,
+   "death": 1,
+   "sex": 2
+  },
+  "id": "ii-the-elder#3.1",
+  "tiny": false
+ },
+ {
+  "slug": "ii-the-elder",
+  "section": "4",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 20,
+  "opening": "Hartomes awoke to find the morning bright and the sky crystal clear. Lorea was still asleep next to him, but when he poked his head out of the curtain he saw th",
+  "words": 1179,
+  "names": [
+   "Hartomes",
+   "Costa",
+   "Uthralf"
+  ],
+  "motifs": {
+   "dream": 1,
+   "eye/look": 10,
+   "cloud/fog/snow": 1,
+   "mind": 7,
+   "light": 6,
+   "death": 1
+  },
+  "id": "ii-the-elder#4.1",
+  "tiny": false
+ },
+ {
+  "slug": "iii-change",
+  "section": "1",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 34,
+  "opening": "South of Tuoath, in  the land known as the Amal-hekep, the headwaters of the River Asja collected. Farther south stood the Arced Mountains, from which tiny stre",
+  "words": 1351,
+  "names": [
+   "Hartomes",
+   "Costa",
+   "Ea",
+   "Tuoath",
+   "Albayon"
+  ],
+  "motifs": {
+   "dream": 1,
+   "eye/look": 6,
+   "sea/water": 9,
+   "cloud/fog/snow": 6,
+   "shadow": 1,
+   "drugs": 2,
+   "light": 1
+  },
+  "id": "iii-change#1.1",
+  "tiny": false
+ },
+ {
+  "slug": "iii-change",
+  "section": "1",
+  "k": 2,
+  "voice": "third",
+  "first_para": 35,
+  "last_para": 44,
+  "opening": "Luck was unnecessary, however, for Costa had just dispatched his last opponent. He turned just in time to see Hartomes diving off a rock. At the height of his d",
+  "words": 499,
+  "names": [
+   "Hartomes",
+   "Costa"
+  ],
+  "motifs": {
+   "eye/look": 4,
+   "sea/water": 4,
+   "cloud/fog/snow": 1,
+   "music": 4
+  },
+  "id": "iii-change#1.2",
+  "tiny": false
+ },
+ {
+  "slug": "iii-change",
+  "section": "2",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 25,
+  "opening": "The two uninjured Tuoathians rushed to their fallen companion as soon as Costa cut their bonds. When they found he was dead both of their faces turned ashen, an",
+  "words": 606,
+  "names": [
+   "Hartomes",
+   "Costa",
+   "Aimota",
+   "Tuoath"
+  ],
+  "motifs": {
+   "eye/look": 5,
+   "sea/water": 1,
+   "death": 3
+  },
+  "id": "iii-change#2.1",
+  "tiny": false
+ },
+ {
+  "slug": "iii-change",
+  "section": "2",
+  "k": 2,
+  "voice": "third",
+  "first_para": 26,
+  "last_para": 40,
+  "opening": "After a quick meal Hartomes said good-bye to Costa, who set off west toward Thessalia. Hartomes and his two new companions turned east to where the cliff wall w",
+  "words": 657,
+  "names": [
+   "Hartomes",
+   "Costa",
+   "Tuoath"
+  ],
+  "motifs": {
+   "eye/look": 2,
+   "mind": 2,
+   "light": 11,
+   "death": 1
+  },
+  "id": "iii-change#2.2",
+  "tiny": false
+ },
+ {
+  "slug": "iii-change",
+  "section": "3",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 15,
+  "opening": "By the time they reached the place where the herb grew, Hartomes was hallucinating wildly. He so gone that it was difficult for Jast to persuade him to drink th",
+  "words": 459,
+  "names": [
+   "Hartomes",
+   "Tuoath"
+  ],
+  "motifs": {
+   "eye/look": 5,
+   "drugs": 1
+  },
+  "id": "iii-change#3.1",
+  "tiny": false
+ },
+ {
+  "slug": "iii-change",
+  "section": "4",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 16,
+  "opening": "Seth had several tasks to accomplish that day, the first of which was to have a chat with Duke Esiro. The King was the Duke’s maternal uncle, which meant, in Al",
+  "words": 567,
+  "names": [
+   "Seth",
+   "Esiro",
+   "Albayon",
+   "Angra",
+   "Leth Forest"
+  ],
+  "motifs": {
+   "eye/look": 3,
+   "mind": 1,
+   "light": 2
+  },
+  "id": "iii-change#4.1",
+  "tiny": false
+ },
+ {
+  "slug": "iii-change",
+  "section": "4",
+  "k": 2,
+  "voice": "third",
+  "first_para": 17,
+  "last_para": 21,
+  "opening": "Seth’s next stop was inside the Castle itself, at the room of one of the ‘Court girls’, as the cadre of prostitutes who worked the Castle, pleasing the nobility",
+  "words": 189,
+  "names": [
+   "Seth",
+   "Esiro"
+  ],
+  "motifs": {
+   "eye/look": 3,
+   "sex": 1
+  },
+  "id": "iii-change#4.2",
+  "tiny": false
+ },
+ {
+  "slug": "iii-change",
+  "section": "4",
+  "k": 3,
+  "voice": "third",
+  "first_para": 22,
+  "last_para": 31,
+  "opening": "Seth was relieved when the door to the throne room finally opened for him. He had begun to lose his temper with these simpering dolts, which was bad because he ",
+  "words": 518,
+  "names": [
+   "Seth",
+   "Ea",
+   "Albayon",
+   "Angra"
+  ],
+  "motifs": {
+   "eye/look": 3,
+   "drugs": 1,
+   "money": 1
+  },
+  "id": "iii-change#4.3",
+  "tiny": false
+ },
+ {
+  "slug": "iii-change",
+  "section": "4",
+  "k": 4,
+  "voice": "third",
+  "first_para": 32,
+  "last_para": 34,
+  "opening": "Seth was escorted through the vast system of tunnels and caves beneath the Castle by two guards. At the end of a long, twisting passage they opened the heavy do",
+  "words": 375,
+  "names": [
+   "Seth",
+   "Angra"
+  ],
+  "motifs": {
+   "eye/look": 4,
+   "mind": 2
+  },
+  "id": "iii-change#4.4",
+  "tiny": false
+ },
+ {
+  "slug": "iii-change",
+  "section": "5",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 39,
+  "opening": "Hartomes was beside a wall. On the side on which he stood there were flowers in bloom, young-leafed trees, a warm breeze, a soft half-moon silver-lighting the g",
+  "words": 1309,
+  "names": [
+   "Hartomes",
+   "Costa",
+   "Guanhumara",
+   "Artios",
+   "Ea",
+   "Tuoath"
+  ],
+  "motifs": {
+   "dream": 2,
+   "eye/look": 15,
+   "sea/water": 1,
+   "shadow": 1,
+   "mind": 5,
+   "light": 10,
+   "money": 3
+  },
+  "id": "iii-change#5.1",
+  "tiny": false
+ },
+ {
+  "slug": "iii-change",
+  "section": "6",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 2,
+  "opening": "Over the next several weeks Hartomes recuperated and planned. As the effect of the poison wore off, he put on another fifteen pounds and began to work out serio",
+  "words": 693,
+  "names": [
+   "Hartomes",
+   "Guanhumara",
+   "Artios",
+   "Tuoath",
+   "Albayon"
+  ],
+  "motifs": {
+   "eye/look": 2,
+   "sea/water": 3,
+   "drugs": 1,
+   "music": 3,
+   "money": 1
+  },
+  "id": "iii-change#6.1",
+  "tiny": false
+ },
+ {
+  "slug": "iii-change",
+  "section": "7",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 21,
+  "opening": "Stella walked on despite the wind whipping wildly through her hair. An autumn storm had blown in from the ocean, hurling leaves around her head, beating against",
+  "words": 610,
+  "names": [
+   "Zehuti",
+   "Stella"
+  ],
+  "motifs": {
+   "dream": 1,
+   "eye/look": 1,
+   "sea/water": 4,
+   "cloud/fog/snow": 1,
+   "mind": 3,
+   "light": 1
+  },
+  "id": "iii-change#7.1",
+  "tiny": false
+ },
+ {
+  "slug": "iii-change",
+  "section": "8",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 38,
+  "opening": "One night when Artios was away from Temuir on a tour of the border defenses, Hartomes decided to go up onto the palace walls after dinner. The autumn stars spar",
+  "words": 1040,
+  "names": [
+   "Hartomes",
+   "Guanhumara",
+   "Artios",
+   "Ea",
+   "Tuoath"
+  ],
+  "motifs": {
+   "tower": 1,
+   "eye/look": 6,
+   "sea/water": 2,
+   "mind": 4,
+   "light": 3,
+   "death": 2
+  },
+  "id": "iii-change#8.1",
+  "tiny": false
+ },
+ {
+  "slug": "iii-change",
+  "section": "9",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 34,
+  "opening": "Early the next morning, Hartomes was eating breakfast when someone knocked on his door. When he said,  “Come in!” Guanhumara entered, wearing a very unusual out",
+  "words": 944,
+  "names": [
+   "Hartomes",
+   "Guanhumara",
+   "Artios",
+   "Tuoath"
+  ],
+  "motifs": {
+   "eye/look": 6,
+   "sea/water": 1,
+   "mind": 3,
+   "drugs": 1,
+   "death": 2,
+   "sex": 1,
+   "money": 1
+  },
+  "id": "iii-change#9.1",
+  "tiny": false
+ },
+ {
+  "slug": "iii-change",
+  "section": "10",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 12,
+  "opening": "The council session wore on until the early morning. After it had formally broken off, Artios, Hartomes, and several of the king's advisors stayed on in the mee",
+  "words": 537,
+  "names": [
+   "Hartomes",
+   "Guanhumara",
+   "Artios",
+   "Ea"
+  ],
+  "motifs": {
+   "eye/look": 6,
+   "death": 2,
+   "money": 1
+  },
+  "id": "iii-change#10.1",
+  "tiny": false
+ },
+ {
+  "slug": "iv-life-smiles-on-the-rich-and-famous",
+  "section": "1",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 60,
+  "opening": "Dr. Morris Fitzmaurice ate with relish and mustard a microwaved hot dog. He liked cheese sandwiches grilled with a little garlic and butter; corn chips dipped i",
+  "words": 1406,
+  "names": [
+   "Morris",
+   "Ann",
+   "Doc Block",
+   "Manhattan"
+  ],
+  "motifs": {
+   "eye/look": 13,
+   "sea/water": 1,
+   "mind": 2,
+   "computing": 1,
+   "light": 9,
+   "money": 5
+  },
+  "id": "iv-life-smiles-on-the-rich-and-famous#1.1",
+  "tiny": false
+ },
+ {
+  "slug": "iv-life-smiles-on-the-rich-and-famous",
+  "section": "1",
+  "k": 2,
+  "voice": "third",
+  "first_para": 61,
+  "last_para": 70,
+  "opening": "Morris crept through his darkened house on stockinged feet. It made him feel like a burglar rather than one of the house’s owners, but it was his only hope of g",
+  "words": 332,
+  "names": [
+   "Morris",
+   "Ann"
+  ],
+  "motifs": {
+   "mind": 2,
+   "drugs": 1,
+   "light": 1,
+   "death": 1
+  },
+  "id": "iv-life-smiles-on-the-rich-and-famous#1.2",
+  "tiny": false
+ },
+ {
+  "slug": "iv-life-smiles-on-the-rich-and-famous",
+  "section": "2",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 14,
+  "opening": "Morris, in the kitchen, was grabbing a late afternoon snack. He had to go to an eight o’clock award dinner at Quinnipiac College. It would be another of the sup",
+  "words": 702,
+  "names": [
+   "Morris",
+   "Ann"
+  ],
+  "motifs": {
+   "eye/look": 2,
+   "drugs": 2,
+   "music": 5,
+   "computing": 1
+  },
+  "id": "iv-life-smiles-on-the-rich-and-famous#2.1",
+  "tiny": false
+ },
+ {
+  "slug": "iv-life-smiles-on-the-rich-and-famous",
+  "section": "2",
+  "k": 2,
+  "voice": "third",
+  "first_para": 15,
+  "last_para": 26,
+  "opening": "A light snow was falling as Morris got out of his car in South Norwalk. It was growing dark; the flakes glowed phosphorescent in the light of the street lamps. ",
+  "words": 854,
+  "names": [
+   "Morris",
+   "Norwalk"
+  ],
+  "motifs": {
+   "dream": 1,
+   "eye/look": 13,
+   "sea/water": 5,
+   "cloud/fog/snow": 2,
+   "drugs": 6,
+   "music": 1,
+   "light": 6,
+   "sex": 2,
+   "money": 1
+  },
+  "id": "iv-life-smiles-on-the-rich-and-famous#2.2",
+  "tiny": false
+ },
+ {
+  "slug": "iv-life-smiles-on-the-rich-and-famous",
+  "section": "2",
+  "k": 3,
+  "voice": "you",
+  "first_para": 27,
+  "last_para": 27,
+  "opening": "Fallen asliabh again? Not the conqueror of sloths you used to be? Maybe Charles has returned, sweeping heroes under the rug. No. No. Now wait the time of a maro",
+  "words": 619,
+  "names": [
+   "Morris"
+  ],
+  "motifs": {
+   "sea/water": 1,
+   "music": 2,
+   "light": 1,
+   "money": 1
+  },
+  "id": "iv-life-smiles-on-the-rich-and-famous#2.3",
+  "tiny": false
+ },
+ {
+  "slug": "iv-life-smiles-on-the-rich-and-famous",
+  "section": "2",
+  "k": 4,
+  "voice": "third",
+  "first_para": 28,
+  "last_para": 48,
+  "opening": "The page turned piebald, then checked. The plane of its surface rotated. It was a checkerboard floor, stretching beyond the horizon to his left. On his right, a",
+  "words": 605,
+  "names": [
+   "Morris"
+  ],
+  "motifs": {
+   "eye/look": 5,
+   "sea/water": 1,
+   "mind": 2,
+   "drugs": 1,
+   "light": 2
+  },
+  "id": "iv-life-smiles-on-the-rich-and-famous#2.4",
+  "tiny": false
+ },
+ {
+  "slug": "iv-life-smiles-on-the-rich-and-famous",
+  "section": "3",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 9,
+  "opening": "The snow fell slowly but steadily onto the streets of Norwalk. It ran boney fingers along branches, spider's web amongst the trees. Softly it fell against Morri",
+  "words": 243,
+  "names": [
+   "Morris",
+   "Ann",
+   "Isa",
+   "Norwalk"
+  ],
+  "motifs": {
+   "eye/look": 2,
+   "cloud/fog/snow": 2
+  },
+  "id": "iv-life-smiles-on-the-rich-and-famous#3.1",
+  "tiny": false
+ },
+ {
+  "slug": "iv-life-smiles-on-the-rich-and-famous",
+  "section": "3",
+  "k": 2,
+  "voice": "third",
+  "first_para": 10,
+  "last_para": 27,
+  "opening": "Isa and Rudy tore the packaging from gifts, shouting in joy at each new discovery they made. Morris and Ann watched from the couch, acting surprised when a pres",
+  "words": 1482,
+  "names": [
+   "Morris",
+   "Ann",
+   "Isa",
+   "Rudy",
+   "Tom",
+   "Kernan"
+  ],
+  "motifs": {
+   "dream": 1,
+   "eye/look": 15,
+   "sea/water": 2,
+   "cloud/fog/snow": 1,
+   "mind": 4,
+   "music": 1,
+   "computing": 1,
+   "light": 1,
+   "money": 1
+  },
+  "id": "iv-life-smiles-on-the-rich-and-famous#3.2",
+  "tiny": false
+ },
+ {
+  "slug": "iv-life-smiles-on-the-rich-and-famous",
+  "section": "4",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 5,
+  "opening": "“Christ has died, Christ has risen, Christ will come again.” The congregation repeated these words in chorus, then sat, filling the church with the muffled soun",
+  "words": 566,
+  "names": [
+   "Morris",
+   "Ann",
+   "Isa",
+   "Rudy"
+  ],
+  "motifs": {
+   "eye/look": 2,
+   "cloud/fog/snow": 1,
+   "shadow": 1,
+   "mind": 1,
+   "light": 2,
+   "death": 2
+  },
+  "id": "iv-life-smiles-on-the-rich-and-famous#4.1",
+  "tiny": false
+ },
+ {
+  "slug": "iv-life-smiles-on-the-rich-and-famous",
+  "section": "5",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 26,
+  "opening": "Morris stood at the top of the stairs in the second floor hallway. He gazed out the window at an icicle that murmured faintly of the soft grey stories being tol",
+  "words": 1923,
+  "names": [
+   "Morris",
+   "Ann",
+   "Isa",
+   "Rudy",
+   "Norwalk"
+  ],
+  "motifs": {
+   "eye/look": 22,
+   "sea/water": 2,
+   "cloud/fog/snow": 5,
+   "shadow": 1,
+   "mind": 7,
+   "drugs": 1,
+   "music": 1,
+   "light": 5,
+   "death": 4,
+   "money": 1
+  },
+  "id": "iv-life-smiles-on-the-rich-and-famous#5.1",
+  "tiny": false
+ },
+ {
+  "slug": "v-welcome-to-the-jungle-life",
+  "section": "1",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 117,
+  "opening": "Morris and Doc stood outside the door to the bar, trying to see if their friend Jim was inside. The bouncer stared at Doc, then asked, “Can I help you?”",
+  "words": 2009,
+  "names": [
+   "Morris",
+   "Doc Block"
+  ],
+  "motifs": {
+   "eye/look": 25,
+   "sea/water": 3,
+   "cloud/fog/snow": 1,
+   "mind": 8,
+   "drugs": 1,
+   "music": 24,
+   "light": 1,
+   "death": 2,
+   "sex": 1,
+   "money": 2
+  },
+  "id": "v-welcome-to-the-jungle-life#1.1",
+  "tiny": false
+ },
+ {
+  "slug": "v-welcome-to-the-jungle-life",
+  "section": "2",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 30,
+  "opening": "The great love of Dr. Morris Fitzmaurice’s early life had been producing new drugs. That was why he had become a chemist. But he also had grown to love consumin",
+  "words": 1597,
+  "names": [
+   "Morris",
+   "Ann",
+   "Doc Block",
+   "Exeter"
+  ],
+  "motifs": {
+   "eye/look": 4,
+   "mind": 3,
+   "drugs": 7,
+   "light": 1,
+   "death": 3,
+   "money": 3
+  },
+  "id": "v-welcome-to-the-jungle-life#2.1",
+  "tiny": false
+ },
+ {
+  "slug": "v-welcome-to-the-jungle-life",
+  "section": "3",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 28,
+  "opening": "Pick, pack, pock, puck!",
+  "words": 1367,
+  "names": [
+   "Morris",
+   "Copenhagen",
+   "San Francisco"
+  ],
+  "motifs": {
+   "dream": 2,
+   "eye/look": 5,
+   "sea/water": 1,
+   "puck": 15,
+   "drugs": 4,
+   "light": 1,
+   "money": 5
+  },
+  "id": "v-welcome-to-the-jungle-life#3.1",
+  "tiny": false
+ },
+ {
+  "slug": "v-welcome-to-the-jungle-life",
+  "section": "4",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 18,
+  "opening": "Doc Block was explaining the doctrine of the Holy Confusion to his co-worker, Tom Kernan III.",
+  "words": 545,
+  "names": [
+   "Doc Block",
+   "Tom",
+   "Kernan",
+   "Copenhagen",
+   "Exeter"
+  ],
+  "motifs": {
+   "eye/look": 3,
+   "puck": 1,
+   "mind": 1,
+   "drugs": 1
+  },
+  "id": "v-welcome-to-the-jungle-life#4.1",
+  "tiny": false
+ },
+ {
+  "slug": "v-welcome-to-the-jungle-life",
+  "section": "4",
+  "k": 2,
+  "voice": "third",
+  "first_para": 19,
+  "last_para": 41,
+  "opening": "Laying awake in his apartment later that night, Doc thought about his conversation with Tom, and wondered if he hadn’t been wrong, if there weren’t something th",
+  "words": 2487,
+  "names": [
+   "Morris",
+   "Doc Block",
+   "Tom",
+   "Exeter",
+   "Prague"
+  ],
+  "motifs": {
+   "eye/look": 15,
+   "mind": 3,
+   "drugs": 3,
+   "computing": 2,
+   "light": 1,
+   "death": 3,
+   "money": 2
+  },
+  "id": "v-welcome-to-the-jungle-life#4.2",
+  "tiny": false
+ },
+ {
+  "slug": "vi-fun-for-all",
+  "section": "1",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 10,
+  "opening": "Tonight’s program:",
+  "words": 646,
+  "names": [
+   "Morris",
+   "Oxhaumphauser"
+  ],
+  "motifs": {
+   "dream": 1,
+   "eye/look": 2,
+   "puck": 1,
+   "music": 1,
+   "computing": 4,
+   "light": 1,
+   "money": 1
+  },
+  "id": "vi-fun-for-all#1.1",
+  "tiny": false
+ },
+ {
+  "slug": "vi-fun-for-all",
+  "section": "1",
+  "k": 2,
+  "voice": "third",
+  "first_para": 11,
+  "last_para": 21,
+  "opening": "Morris' life had continued its steady hellward course after that fateful evening with Bill Rose and the cops in San Francisco. He had lost touch with all of his",
+  "words": 438,
+  "names": [
+   "Morris",
+   "Doc Block",
+   "San Francisco",
+   "Manhattan"
+  ],
+  "motifs": {
+   "eye/look": 2
+  },
+  "id": "vi-fun-for-all#1.2",
+  "tiny": false
+ },
+ {
+  "slug": "vi-fun-for-all",
+  "section": "1",
+  "k": 3,
+  "voice": "third",
+  "first_para": 22,
+  "last_para": 24,
+  "opening": "Morris had found a steady source of heroin, a source who would even wait to collect his money until Morris' next royalty check showed up, Guido Maroni. Guido wa",
+  "words": 747,
+  "names": [
+   "Morris",
+   "Ann",
+   "Isa",
+   "Copenhagen"
+  ],
+  "motifs": {
+   "dream": 6,
+   "eye/look": 5,
+   "sea/water": 2,
+   "cloud/fog/snow": 3,
+   "mind": 2,
+   "drugs": 4,
+   "light": 8,
+   "money": 3
+  },
+  "id": "vi-fun-for-all#1.3",
+  "tiny": false
+ },
+ {
+  "slug": "vi-fun-for-all",
+  "section": "2",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 31,
+  "opening": "Tubes, tubes blue and pink, tubes purple, vials of orange and fuschia and azure, silverine sleek forms, dialbudding, undulating amber waves, hums and purrs of a",
+  "words": 1022,
+  "names": [
+   "Morris",
+   "Ann",
+   "Doc Block",
+   "Tom",
+   "Copenhagen"
+  ],
+  "motifs": {
+   "eye/look": 8,
+   "sea/water": 2,
+   "cloud/fog/snow": 1,
+   "mind": 4,
+   "drugs": 7,
+   "light": 1,
+   "death": 3,
+   "money": 1
+  },
+  "id": "vi-fun-for-all#2.1",
+  "tiny": false
+ },
+ {
+  "slug": "vii-the-daze-of-our-lives",
+  "section": "1",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 41,
+  "opening": "Helpless, Morris felt his coffin bobbing in a river of vast fantastic spaces, spaces unlike space as humans consider it—a meta-space river, if you will—when sud",
+  "words": 2101,
+  "names": [
+   "Morris",
+   "Oxhaumphauser"
+  ],
+  "motifs": {
+   "eye/look": 16,
+   "sea/water": 2,
+   "cloud/fog/snow": 1,
+   "mind": 1,
+   "drugs": 2,
+   "light": 4,
+   "death": 1,
+   "sex": 1,
+   "money": 4
+  },
+  "id": "vii-the-daze-of-our-lives#1.1",
+  "tiny": false
+ },
+ {
+  "slug": "vii-the-daze-of-our-lives",
+  "section": "1",
+  "k": 2,
+  "voice": "third",
+  "first_para": 42,
+  "last_para": 52,
+  "opening": "He passed through many scenes without being particularly aware of them, and in others he had only dim and scanty perceptions of what they were like and what won",
+  "words": 462,
+  "names": [
+   "Morris"
+  ],
+  "motifs": {
+   "eye/look": 2,
+   "sea/water": 4,
+   "light": 2,
+   "death": 1
+  },
+  "id": "vii-the-daze-of-our-lives#1.2",
+  "tiny": false
+ },
+ {
+  "slug": "vii-the-daze-of-our-lives",
+  "section": "1",
+  "k": 3,
+  "voice": "you",
+  "first_para": 53,
+  "last_para": 54,
+  "opening": "“The physical universe you come from is like many others you can reach along The Paths of Stardust. Physical worlds are four-dimensional bubbles which have been",
+  "words": 395,
+  "names": [],
+  "motifs": {
+   "light": 7
+  },
+  "id": "vii-the-daze-of-our-lives#1.3",
+  "tiny": false
+ },
+ {
+  "slug": "vii-the-daze-of-our-lives",
+  "section": "1",
+  "k": 4,
+  "voice": "third",
+  "first_para": 55,
+  "last_para": 64,
+  "opening": "“The Runners of the Paths of Stardust have decided not to wonder who shot these arrows through time, or why, or whether there was one archer or many. We don’t s",
+  "words": 392,
+  "names": [
+   "Morris"
+  ],
+  "motifs": {
+   "dream": 1,
+   "eye/look": 2,
+   "mind": 1,
+   "drugs": 2,
+   "death": 1
+  },
+  "id": "vii-the-daze-of-our-lives#1.4",
+  "tiny": false
+ },
+ {
+  "slug": "vii-the-daze-of-our-lives",
+  "section": "2",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 43,
+  "opening": "“This one will get them pissed off.”",
+  "words": 719,
+  "names": [
+   "Doc Block",
+   "Tom",
+   "Kernan",
+   "Exeter"
+  ],
+  "motifs": {
+   "eye/look": 7,
+   "puck": 6,
+   "music": 3,
+   "money": 3
+  },
+  "id": "vii-the-daze-of-our-lives#2.1",
+  "tiny": false
+ },
+ {
+  "slug": "vii-the-daze-of-our-lives",
+  "section": "2",
+  "k": 2,
+  "voice": "third",
+  "first_para": 44,
+  "last_para": 49,
+  "opening": "Tom had gotten the job of night custodian at PUCK's headquarters without much of a problem. It was not the sort of position where references were checked too ca",
+  "words": 698,
+  "names": [
+   "Doc Block",
+   "Tom"
+  ],
+  "motifs": {
+   "eye/look": 5,
+   "puck": 3,
+   "mind": 1,
+   "drugs": 1,
+   "computing": 8,
+   "light": 1
+  },
+  "id": "vii-the-daze-of-our-lives#2.2",
+  "tiny": false
+ },
+ {
+  "slug": "vii-the-daze-of-our-lives",
+  "section": "2",
+  "k": 3,
+  "voice": "third",
+  "first_para": 50,
+  "last_para": 56,
+  "opening": "It was a week later when Tom got his break. A program was up and running in the Director of Management Information System's office, busily installing a new vers",
+  "words": 673,
+  "names": [
+   "Morris",
+   "Doc Block",
+   "Tom"
+  ],
+  "motifs": {
+   "eye/look": 1,
+   "puck": 1,
+   "mind": 1,
+   "computing": 12,
+   "light": 1
+  },
+  "id": "vii-the-daze-of-our-lives#2.3",
+  "tiny": false
+ },
+ {
+  "slug": "viii-take-me-out-to-the-ball-game-taddy",
+  "section": "1",
+  "k": 1,
+  "voice": "you",
+  "first_para": 0,
+  "last_para": 1,
+  "opening": "Morris’ progress down the tunnel slowed, and he was able to read a page of the opalescent book:",
+  "words": 433,
+  "names": [
+   "Morris"
+  ],
+  "motifs": {
+   "eye/look": 1,
+   "cloud/fog/snow": 1
+  },
+  "id": "viii-take-me-out-to-the-ball-game-taddy#1.1",
+  "tiny": false
+ },
+ {
+  "slug": "viii-take-me-out-to-the-ball-game-taddy",
+  "section": "1",
+  "k": 2,
+  "voice": "third",
+  "first_para": 2,
+  "last_para": 10,
+  "opening": "But let us flee those pharoff realms of imprisonment in the royal trap of prosodic idolatry and wander to read and see what we may mosey across relevant to the ",
+  "words": 628,
+  "names": [
+   "Morris"
+  ],
+  "motifs": {
+   "eye/look": 3,
+   "music": 1
+  },
+  "id": "viii-take-me-out-to-the-ball-game-taddy#1.2",
+  "tiny": false
+ },
+ {
+  "slug": "viii-take-me-out-to-the-ball-game-taddy",
+  "section": "2",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 21,
+  "opening": "Tom and Doc were dining at the Golden Calf, having confirmed by phone that it would be very crowded and noisy that evening. This was necessary, for the conversa",
+  "words": 929,
+  "names": [
+   "Morris",
+   "Doc Block",
+   "Tom",
+   "Copenhagen",
+   "Manhattan"
+  ],
+  "motifs": {
+   "eye/look": 7,
+   "puck": 3,
+   "mind": 1,
+   "drugs": 7,
+   "light": 2,
+   "money": 1
+  },
+  "id": "viii-take-me-out-to-the-ball-game-taddy#2.1",
+  "tiny": false
+ },
+ {
+  "slug": "ix-bombs-away",
+  "section": "1",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 58,
+  "opening": "Ξ",
+  "words": 2468,
+  "names": [
+   "Morris"
+  ],
+  "motifs": {
+   "eye/look": 10,
+   "sea/water": 2,
+   "puck": 1,
+   "mind": 2,
+   "drugs": 3,
+   "light": 3,
+   "death": 12
+  },
+  "id": "ix-bombs-away#1.1",
+  "tiny": false
+ },
+ {
+  "slug": "ix-bombs-away",
+  "section": "1",
+  "k": 2,
+  "voice": "you",
+  "first_para": 59,
+  "last_para": 59,
+  "opening": "He means pthot thing you thote of when first you spoke the thing that he sensed when he said, “Blink!” Blink, blink and be merry, for the world, old old world t",
+  "words": 310,
+  "names": [
+   "Tom"
+  ],
+  "motifs": {
+   "cloud/fog/snow": 1,
+   "death": 1,
+   "sex": 1
+  },
+  "id": "ix-bombs-away#1.2",
+  "tiny": false
+ },
+ {
+  "slug": "ix-bombs-away",
+  "section": "1",
+  "k": 3,
+  "voice": "third",
+  "first_para": 60,
+  "last_para": 94,
+  "opening": "But don’t quake so, young one—we wish him the best of sucellos in his haftor-liff! Although he is feeling a bit scattered at present, yet be it known that he wi",
+  "words": 887,
+  "names": [
+   "Oxhaumphauser"
+  ],
+  "motifs": {
+   "eye/look": 2,
+   "mind": 1,
+   "drugs": 2,
+   "music": 1,
+   "death": 1,
+   "money": 4
+  },
+  "id": "ix-bombs-away#1.3",
+  "tiny": false
+ },
+ {
+  "slug": "intermission",
+  "section": "1",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 2,
+  "opening": "Look, look and see moonlight streaming over ancient pines, bouncing off icy black water, cold silver waves piercing the eye, long-distance winds making the soul",
+  "words": 326,
+  "names": [
+   "Seth",
+   "Esiro",
+   "Leth Forest"
+  ],
+  "motifs": {
+   "eye/look": 4,
+   "sea/water": 2,
+   "shadow": 1,
+   "light": 4
+  },
+  "id": "intermission#1.1",
+  "tiny": false
+ },
+ {
+  "slug": "intermission",
+  "section": "2",
+  "k": 1,
+  "voice": "you",
+  "first_para": 0,
+  "last_para": 5,
+  "opening": "A world before you, substantial, dazzling, sparkling, a mountain of gems—the city of nine gates. Deep, deep you dwelt in that city, far you journeyed in the rea",
+  "words": 366,
+  "names": [],
+  "motifs": {
+   "sea/water": 2,
+   "shadow": 1,
+   "drugs": 1,
+   "music": 1,
+   "light": 5,
+   "sex": 2
+  },
+  "id": "intermission#2.1",
+  "tiny": false
+ },
+ {
+  "slug": "x-shifting-sands",
+  "section": "1",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 19,
+  "opening": "The battle was over in twenty minutes. Seth wondered if it had even been worth his while to leave his fortress in Svartheim for such paltry pleasures. He and hi",
+  "words": 880,
+  "names": [
+   "Seth",
+   "Tuoath",
+   "Asuralf"
+  ],
+  "motifs": {
+   "eye/look": 6,
+   "cloud/fog/snow": 4,
+   "mind": 1,
+   "death": 2
+  },
+  "id": "x-shifting-sands#1.1",
+  "tiny": false
+ },
+ {
+  "slug": "x-shifting-sands",
+  "section": "2",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 7,
+  "opening": "This death he faced was clearly his punishment for loving her. It would have been easier to accept if she had spurned him, if she were cruel and hard, or if she",
+  "words": 842,
+  "names": [
+   "Hartomes"
+  ],
+  "motifs": {
+   "dream": 1,
+   "eye/look": 3,
+   "cloud/fog/snow": 7,
+   "mind": 2,
+   "light": 2,
+   "death": 4,
+   "money": 1
+  },
+  "id": "x-shifting-sands#2.1",
+  "tiny": false
+ },
+ {
+  "slug": "x-shifting-sands",
+  "section": "2",
+  "k": 2,
+  "voice": "third",
+  "first_para": 8,
+  "last_para": 18,
+  "opening": "Hartomes awoke to the feeling of a warm hand on his forehead. He opened his eyes and saw Guanhumara beside his bed.",
+  "words": 289,
+  "names": [
+   "Hartomes",
+   "Guanhumara",
+   "Artios"
+  ],
+  "motifs": {
+   "eye/look": 6,
+   "mind": 1,
+   "death": 1,
+   "money": 1
+  },
+  "id": "x-shifting-sands#2.2",
+  "tiny": false
+ },
+ {
+  "slug": "x-shifting-sands",
+  "section": "3",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 1,
+  "opening": "Atop a snow-covered peak on the eastern fringe of the Arced Mountains, the High One had called the Uthralf together. Gathered around him in a tight circle were ",
+  "words": 490,
+  "names": [
+   "Seth",
+   "Ea",
+   "Asuralf",
+   "Uthralf"
+  ],
+  "motifs": {
+   "eye/look": 3,
+   "cloud/fog/snow": 1,
+   "mind": 2,
+   "drugs": 3,
+   "music": 3,
+   "light": 1
+  },
+  "id": "x-shifting-sands#3.1",
+  "tiny": false
+ },
+ {
+  "slug": "x-shifting-sands",
+  "section": "4",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 2,
+  "opening": "Guanhumara moved through the palace gardens early in the morning on the third day after Hartomes' return. She had woken up a couple of hours before, breakfasted",
+  "words": 572,
+  "names": [
+   "Hartomes",
+   "Guanhumara",
+   "Artios",
+   "Tuoath"
+  ],
+  "motifs": {
+   "eye/look": 1,
+   "sea/water": 2,
+   "cloud/fog/snow": 1,
+   "mind": 2,
+   "light": 1,
+   "sex": 2
+  },
+  "id": "x-shifting-sands#4.1",
+  "tiny": false
+ },
+ {
+  "slug": "x-shifting-sands",
+  "section": "5",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 23,
+  "opening": "Two figures moved across the pink sand dunes of Conmee, one of them talking to the other as if he were giving a guided tour. But he was not a guide, nor was his",
+  "words": 1211,
+  "names": [
+   "Hartomes",
+   "Costa",
+   "Ea",
+   "Tuoath",
+   "Conmee"
+  ],
+  "motifs": {
+   "dream": 1,
+   "eye/look": 11,
+   "sea/water": 3,
+   "light": 3,
+   "money": 1
+  },
+  "id": "x-shifting-sands#5.1",
+  "tiny": false
+ },
+ {
+  "slug": "x-shifting-sands",
+  "section": "6",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 5,
+  "opening": "The next day Guanhumara found that the time had come for her to act, as her moon was again dark—the time of beginnings. In the morning she acquired a few strand",
+  "words": 642,
+  "names": [
+   "Hartomes",
+   "Guanhumara",
+   "Artios"
+  ],
+  "motifs": {
+   "eye/look": 3,
+   "mind": 1,
+   "drugs": 1,
+   "light": 4,
+   "sex": 1
+  },
+  "id": "x-shifting-sands#6.1",
+  "tiny": false
+ },
+ {
+  "slug": "x-shifting-sands",
+  "section": "7",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 13,
+  "opening": "Sullen grey clouds bunched in tight fists were pushed slowly across the sky by the winds sweeping in from the Manannan Sea. From the rise where the dark figure ",
+  "words": 1609,
+  "names": [
+   "Hartomes",
+   "Guanhumara",
+   "Artios",
+   "Ea",
+   "Tuoath",
+   "Asuralf"
+  ],
+  "motifs": {
+   "dream": 1,
+   "eye/look": 18,
+   "sea/water": 6,
+   "cloud/fog/snow": 3,
+   "mind": 2,
+   "music": 2,
+   "light": 7,
+   "death": 2,
+   "sex": 1
+  },
+  "id": "x-shifting-sands#7.1",
+  "tiny": false
+ },
+ {
+  "slug": "x-shifting-sands",
+  "section": "7",
+  "k": 2,
+  "voice": "third",
+  "first_para": 14,
+  "last_para": 14,
+  "opening": "Now, though, Artios again felt the discouragement seeping back into his soul. The attacking party had simply vanished; their trail ran clearly from the village ",
+  "words": 120,
+  "names": [
+   "Artios",
+   "Tuoath"
+  ],
+  "motifs": {
+   "cloud/fog/snow": 1,
+   "death": 1
+  },
+  "id": "x-shifting-sands#7.2",
+  "tiny": false
+ },
+ {
+  "slug": "x-shifting-sands",
+  "section": "8",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 14,
+  "opening": "Hartomes found Guanhumara occupying his thoughts more each day. He had returned from recovering the thirteenth fragment of the book burning with the desire to b",
+  "words": 1139,
+  "names": [
+   "Hartomes",
+   "Guanhumara",
+   "Artios",
+   "Tuoath",
+   "Asuralf"
+  ],
+  "motifs": {
+   "eye/look": 3,
+   "mind": 3,
+   "music": 3,
+   "light": 4,
+   "death": 1,
+   "sex": 3,
+   "money": 1
+  },
+  "id": "x-shifting-sands#8.1",
+  "tiny": false
+ },
+ {
+  "slug": "x-shifting-sands",
+  "section": "8",
+  "k": 2,
+  "voice": "third",
+  "first_para": 15,
+  "last_para": 30,
+  "opening": "Together they got their cloaks, then moved through the rear doors of the ballroom out onto the patio. They walked further, back into the garden, and sat on a st",
+  "words": 1166,
+  "names": [
+   "Hartomes",
+   "Guanhumara"
+  ],
+  "motifs": {
+   "eye/look": 11,
+   "sea/water": 5,
+   "mind": 4,
+   "music": 1,
+   "light": 5,
+   "sex": 11
+  },
+  "id": "x-shifting-sands#8.2",
+  "tiny": false
+ },
+ {
+  "slug": "x-shifting-sands",
+  "section": "9",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 15,
+  "opening": "Stella was kneading bread in the kitchen when she heard her mother’s call. She quickly wiped off her hands and ran to the back door of the cottage. Slim and gra",
+  "words": 440,
+  "names": [
+   "Stella"
+  ],
+  "motifs": {
+   "eye/look": 2,
+   "sea/water": 1,
+   "mind": 1,
+   "light": 1,
+   "money": 1
+  },
+  "id": "x-shifting-sands#9.1",
+  "tiny": false
+ },
+ {
+  "slug": "xi-waking-up-is-hard-to-do",
+  "section": "1",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 31,
+  "opening": "Duke Esiro lay back on the couch in which he had been sitting. Ydennek stretched her upper body across his torso. She pursed her lips and kissed him on the neck",
+  "words": 985,
+  "names": [
+   "Esiro",
+   "Ea",
+   "Albayon",
+   "Angra"
+  ],
+  "motifs": {
+   "eye/look": 8,
+   "mind": 1,
+   "light": 1,
+   "sex": 1
+  },
+  "id": "xi-waking-up-is-hard-to-do#1.1",
+  "tiny": false
+ },
+ {
+  "slug": "xi-waking-up-is-hard-to-do",
+  "section": "1",
+  "k": 2,
+  "voice": "third",
+  "first_para": 32,
+  "last_para": 42,
+  "opening": "Duke Esiro awoke with a blinding headache. The sun was high over the mountains in the east. He got up, shut the curtains, and went back to bed. He rolled around",
+  "words": 778,
+  "names": [
+   "Tun",
+   "Esiro",
+   "Ea",
+   "Tuoath",
+   "Albayon",
+   "Angra",
+   "Leth Forest"
+  ],
+  "motifs": {
+   "dream": 1,
+   "eye/look": 4,
+   "drugs": 2,
+   "light": 1,
+   "sex": 2
+  },
+  "id": "xi-waking-up-is-hard-to-do#1.2",
+  "tiny": false
+ },
+ {
+  "slug": "xi-waking-up-is-hard-to-do",
+  "section": "2",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 55,
+  "opening": "The Duke lay with his head upon his writing table. An overturned pipe of haoma lay beside him, as did his diary, in which he had been struggling to record impre",
+  "words": 1326,
+  "names": [
+   "Esiro",
+   "Albayon",
+   "Angra"
+  ],
+  "motifs": {
+   "eye/look": 7,
+   "light": 4,
+   "sex": 2,
+   "money": 2
+  },
+  "id": "xi-waking-up-is-hard-to-do#2.1",
+  "tiny": false
+ },
+ {
+  "slug": "xi-waking-up-is-hard-to-do",
+  "section": "3",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 23,
+  "opening": "That night, the Duke had strange dreams. He found himself trapped in a large shell or bubble, hurling past trees at great speed. All he could see were the treet",
+  "words": 736,
+  "names": [
+   "Esiro",
+   "Ea",
+   "Danann",
+   "Angra"
+  ],
+  "motifs": {
+   "dream": 1,
+   "eye/look": 8,
+   "sea/water": 1,
+   "music": 9,
+   "light": 1
+  },
+  "id": "xi-waking-up-is-hard-to-do#3.1",
+  "tiny": false
+ },
+ {
+  "slug": "xi-waking-up-is-hard-to-do",
+  "section": "3",
+  "k": 2,
+  "voice": "third",
+  "first_para": 24,
+  "last_para": 37,
+  "opening": "The Duke, after returning to the Castle, sought an audience with the King and Queen. He was let in to see them almost immediately. King Naegar sat upon a high b",
+  "words": 423,
+  "names": [
+   "Esiro",
+   "Angra"
+  ],
+  "motifs": {
+   "eye/look": 5,
+   "shadow": 1,
+   "drugs": 1,
+   "music": 1,
+   "light": 1,
+   "money": 1
+  },
+  "id": "xi-waking-up-is-hard-to-do#3.2",
+  "tiny": false
+ },
+ {
+  "slug": "xi-waking-up-is-hard-to-do",
+  "section": "3",
+  "k": 3,
+  "voice": "third",
+  "first_para": 38,
+  "last_para": 43,
+  "opening": "The sun shown brightly in the birch grove of the Castle, sending tiny fishlets of light swimming across the ground. A breeze blew, on high sending leaves astir,",
+  "words": 506,
+  "names": [
+   "Esiro",
+   "Danann"
+  ],
+  "motifs": {
+   "eye/look": 1,
+   "mind": 3,
+   "drugs": 1,
+   "music": 1,
+   "light": 3,
+   "sex": 2
+  },
+  "id": "xi-waking-up-is-hard-to-do#3.3",
+  "tiny": false
+ },
+ {
+  "slug": "xi-waking-up-is-hard-to-do",
+  "section": "3",
+  "k": 4,
+  "voice": "third",
+  "first_para": 44,
+  "last_para": 88,
+  "opening": "The next thing the Duke knew was that it was night, and he was in the midst of fighting, strapped to the top of a mangan which was whirling about madly, shape-s",
+  "words": 1634,
+  "names": [
+   "Seth",
+   "Tun",
+   "Esiro",
+   "Ea",
+   "Danann",
+   "Angra"
+  ],
+  "motifs": {
+   "eye/look": 9,
+   "sea/water": 3,
+   "cloud/fog/snow": 1,
+   "shadow": 1,
+   "mind": 3,
+   "drugs": 2,
+   "light": 4,
+   "death": 2,
+   "sex": 2,
+   "money": 1
+  },
+  "id": "xi-waking-up-is-hard-to-do#3.4",
+  "tiny": false
+ },
+ {
+  "slug": "xi-waking-up-is-hard-to-do",
+  "section": "4",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 18,
+  "opening": "Puck-clop",
+  "words": 1077,
+  "names": [
+   "Esiro",
+   "Albayon"
+  ],
+  "motifs": {
+   "eye/look": 11,
+   "sea/water": 2,
+   "shadow": 1,
+   "puck": 2,
+   "mind": 1,
+   "drugs": 1,
+   "music": 2,
+   "light": 4,
+   "death": 3,
+   "money": 1
+  },
+  "id": "xi-waking-up-is-hard-to-do#4.1",
+  "tiny": false
+ },
+ {
+  "slug": "xii-the-cave-of-the-ice-queen",
+  "section": "1",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 39,
+  "opening": "Echoes, blue spirals. Cold and lonely. Glistening spider webs of light, icy breeze of time ordinated to the geometry of a cold perfection. Star-notes frostglint",
+  "words": 2018,
+  "names": [
+   "Esiro"
+  ],
+  "motifs": {
+   "dream": 4,
+   "eye/look": 10,
+   "sea/water": 6,
+   "cloud/fog/snow": 6,
+   "puck": 1,
+   "mind": 1,
+   "drugs": 3,
+   "music": 4,
+   "light": 9,
+   "sex": 4,
+   "money": 2
+  },
+  "id": "xii-the-cave-of-the-ice-queen#1.1",
+  "tiny": false
+ },
+ {
+  "slug": "xii-the-cave-of-the-ice-queen",
+  "section": "1",
+  "k": 2,
+  "voice": "third",
+  "first_para": 40,
+  "last_para": 62,
+  "opening": "A day stretched into several, perhaps a week, perhaps even more, for time disappeared into the depths of sensation while Esiro stayed with Syzvuravni. He ate fo",
+  "words": 1460,
+  "names": [
+   "Esiro",
+   "Asuralf",
+   "Uthralf"
+  ],
+  "motifs": {
+   "dream": 2,
+   "eye/look": 12,
+   "sea/water": 1,
+   "mind": 5,
+   "light": 1,
+   "sex": 3,
+   "money": 1
+  },
+  "id": "xii-the-cave-of-the-ice-queen#1.2",
+  "tiny": false
+ },
+ {
+  "slug": "xiii-a-little-help-from-my-friends",
+  "section": "1",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 6,
+  "opening": "Down upon the land the sun poured golden honey; huge drops of it glistened on the surface of the river. Hartomes and Guanhumara sat on a high hill to the north ",
+  "words": 593,
+  "names": [
+   "Hartomes",
+   "Guanhumara",
+   "Artios"
+  ],
+  "motifs": {
+   "dream": 1,
+   "eye/look": 9,
+   "sea/water": 2,
+   "mind": 1,
+   "drugs": 1,
+   "light": 5
+  },
+  "id": "xiii-a-little-help-from-my-friends#1.1",
+  "tiny": false
+ },
+ {
+  "slug": "xiii-a-little-help-from-my-friends",
+  "section": "1",
+  "k": 2,
+  "voice": "third",
+  "first_para": 7,
+  "last_para": 15,
+  "opening": "The next morning, Hartomes and Costa (the latter having arrived just three days before from Conmee) were packing. They were about to set off on the most difficu",
+  "words": 291,
+  "names": [
+   "Hartomes",
+   "Costa",
+   "Albayon",
+   "Conmee"
+  ],
+  "motifs": {
+   "eye/look": 4,
+   "mind": 1,
+   "light": 1,
+   "money": 2
+  },
+  "id": "xiii-a-little-help-from-my-friends#1.2",
+  "tiny": false
+ },
+ {
+  "slug": "xiii-a-little-help-from-my-friends",
+  "section": "1",
+  "k": 3,
+  "voice": "third",
+  "first_para": 16,
+  "last_para": 21,
+  "opening": "Quietly he knocked on Guanhumara's door.",
+  "words": 189,
+  "names": [
+   "Hartomes",
+   "Guanhumara",
+   "Artios"
+  ],
+  "motifs": {
+   "eye/look": 3,
+   "sea/water": 1,
+   "music": 1
+  },
+  "id": "xiii-a-little-help-from-my-friends#1.3",
+  "tiny": false
+ },
+ {
+  "slug": "xiii-a-little-help-from-my-friends",
+  "section": "2",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 24,
+  "opening": "The sky was a crystalline blue, the sort of blue that looks as though it's filled with swarms of translucent pearls, and long chains of diamonds that stretch on",
+  "words": 495,
+  "names": [
+   "Hartomes",
+   "Costa",
+   "Guanhumara",
+   "Artios",
+   "Tuoath",
+   "Albayon"
+  ],
+  "motifs": {
+   "dream": 1,
+   "eye/look": 6,
+   "cloud/fog/snow": 2,
+   "shadow": 1,
+   "mind": 2,
+   "drugs": 1,
+   "music": 4,
+   "light": 1,
+   "sex": 1
+  },
+  "id": "xiii-a-little-help-from-my-friends#2.1",
+  "tiny": false
+ },
+ {
+  "slug": "xiii-a-little-help-from-my-friends",
+  "section": "2",
+  "k": 2,
+  "voice": "third",
+  "first_para": 25,
+  "last_para": 28,
+  "opening": "They made camp that night at the bottom of a ravine, amidst a copse of pines near the start of the tree line. They ate salted meat and bread, hoping that the ne",
+  "words": 291,
+  "names": [
+   "Hartomes",
+   "Guanhumara"
+  ],
+  "motifs": {
+   "dream": 1,
+   "mind": 3,
+   "light": 1,
+   "sex": 1
+  },
+  "id": "xiii-a-little-help-from-my-friends#2.2",
+  "tiny": false
+ },
+ {
+  "slug": "xiii-a-little-help-from-my-friends",
+  "section": "3",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 3,
+  "opening": "Rain turned his trail to mud; roiling thunderheads staggered across the sky. Esiro had made it to the western edge of the southern Arced Mountains, but he wasn’",
+  "words": 427,
+  "names": [
+   "Esiro"
+  ],
+  "motifs": {
+   "eye/look": 2,
+   "sea/water": 3,
+   "mind": 2,
+   "drugs": 1,
+   "music": 1,
+   "light": 1,
+   "death": 1
+  },
+  "id": "xiii-a-little-help-from-my-friends#3.1",
+  "tiny": false
+ },
+ {
+  "slug": "xiii-a-little-help-from-my-friends",
+  "section": "4",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 45,
+  "opening": "Hartomes and Costa were walking down into the Valley of Albayon from the foothills of the Arced Mountains. The river running through the center of the valley sp",
+  "words": 2007,
+  "names": [
+   "Hartomes",
+   "Costa",
+   "Esiro",
+   "Tuoath",
+   "Albayon",
+   "Angra"
+  ],
+  "motifs": {
+   "tower": 1,
+   "dream": 1,
+   "eye/look": 9,
+   "sea/water": 1,
+   "mind": 2,
+   "drugs": 1,
+   "light": 1,
+   "death": 3,
+   "money": 1
+  },
+  "id": "xiii-a-little-help-from-my-friends#4.1",
+  "tiny": false
+ },
+ {
+  "slug": "xiii-a-little-help-from-my-friends",
+  "section": "5",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 2,
+  "opening": "As she walked along the canyon trail she anxiously sought her quarry. She had his trail for so many days; to lose him into the river now would be too much of an",
+  "words": 236,
+  "names": [],
+  "motifs": {
+   "eye/look": 2,
+   "sea/water": 1,
+   "cloud/fog/snow": 1,
+   "light": 1
+  },
+  "id": "xiii-a-little-help-from-my-friends#5.1",
+  "tiny": false
+ },
+ {
+  "slug": "xiii-a-little-help-from-my-friends",
+  "section": "5",
+  "k": 2,
+  "voice": "third",
+  "first_para": 3,
+  "last_para": 9,
+  "opening": "Slow, swimming forms, swimming in sea of pain, washing over. Pain of being so alone, of not being able to talk to Ann, having no friends who understood, tired o",
+  "words": 563,
+  "names": [
+   "Morris",
+   "Seth",
+   "Esiro",
+   "Ann",
+   "Ea"
+  ],
+  "motifs": {
+   "eye/look": 5,
+   "sea/water": 1,
+   "cloud/fog/snow": 1,
+   "mind": 1,
+   "drugs": 3,
+   "death": 2
+  },
+  "id": "xiii-a-little-help-from-my-friends#5.2",
+  "tiny": false
+ },
+ {
+  "slug": "xiii-a-little-help-from-my-friends",
+  "section": "5",
+  "k": 3,
+  "voice": "third",
+  "first_para": 10,
+  "last_para": 33,
+  "opening": "A pale sun hung in a sky filled with heavy grey smoke. He lay along the side of road, the tall grass obscuring much of his field of vision. He was injured—his a",
+  "words": 894,
+  "names": [
+   "Seth",
+   "Tuoath",
+   "Asuralf"
+  ],
+  "motifs": {
+   "tower": 1,
+   "eye/look": 4,
+   "sea/water": 3,
+   "shadow": 1,
+   "mind": 2,
+   "drugs": 1,
+   "light": 4,
+   "death": 1
+  },
+  "id": "xiii-a-little-help-from-my-friends#5.3",
+  "tiny": false
+ },
+ {
+  "slug": "xiii-a-little-help-from-my-friends",
+  "section": "5",
+  "k": 4,
+  "voice": "third",
+  "first_para": 34,
+  "last_para": 64,
+  "opening": "Morris (this personality was becoming dominant) said, “Bhanessa, I remember.” He reached out his hand and took hers within it.",
+  "words": 1221,
+  "names": [
+   "Morris",
+   "Seth",
+   "Stella",
+   "Ann",
+   "Ea",
+   "Danann",
+   "Albayon",
+   "Asuralf",
+   "Uthralf"
+  ],
+  "motifs": {
+   "dream": 1,
+   "eye/look": 10,
+   "sea/water": 1,
+   "mind": 2,
+   "drugs": 1,
+   "music": 1,
+   "light": 1,
+   "death": 4,
+   "sex": 3
+  },
+  "id": "xiii-a-little-help-from-my-friends#5.4",
+  "tiny": false
+ },
+ {
+  "slug": "xiii-a-little-help-from-my-friends",
+  "section": "6",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 6,
+  "opening": "Artios was back from the north; she had to tell him at the first moment they were alone; any other course would be cruel. Yet she feared what it would cost a ma",
+  "words": 382,
+  "names": [
+   "Hartomes",
+   "Guanhumara",
+   "Artios"
+  ],
+  "motifs": {
+   "eye/look": 5,
+   "sea/water": 1,
+   "cloud/fog/snow": 1,
+   "death": 1
+  },
+  "id": "xiii-a-little-help-from-my-friends#6.1",
+  "tiny": false
+ },
+ {
+  "slug": "xiv-ungud",
+  "section": "1",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 6,
+  "opening": "On the morning after Stella had found Morris at the bottom of the slope, the two of them crossed into Ungud, the wild hill country of western Ea. The land there",
+  "words": 791,
+  "names": [
+   "Morris",
+   "Zehuti",
+   "Stella",
+   "Ea",
+   "Tuoath"
+  ],
+  "motifs": {
+   "eye/look": 2,
+   "sea/water": 5,
+   "mind": 1,
+   "drugs": 2,
+   "music": 2,
+   "light": 4,
+   "sex": 1,
+   "money": 2
+  },
+  "id": "xiv-ungud#1.1",
+  "tiny": false
+ },
+ {
+  "slug": "xiv-ungud",
+  "section": "1",
+  "k": 2,
+  "voice": "third",
+  "first_para": 7,
+  "last_para": 31,
+  "opening": "Morris was in the board room of Exeter Chemical. The members of the board of directors had him surrounded, and they were prodding him with large sharp spears. T",
+  "words": 1994,
+  "names": [
+   "Morris",
+   "Stella",
+   "Ea",
+   "Exeter"
+  ],
+  "motifs": {
+   "dream": 2,
+   "eye/look": 19,
+   "sea/water": 3,
+   "mind": 4,
+   "music": 1,
+   "light": 8,
+   "death": 5,
+   "sex": 1
+  },
+  "id": "xiv-ungud#1.2",
+  "tiny": false
+ },
+ {
+  "slug": "xv-octopet-for-tenderfeet",
+  "section": "1",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 10,
+  "opening": "It had begun raining, a drip here and there, the first evening they had emerged from the forest, and had gradually built up in intensity, only stopping for a fe",
+  "words": 851,
+  "names": [
+   "Morris",
+   "Stella",
+   "Ea"
+  ],
+  "motifs": {
+   "eye/look": 7,
+   "sea/water": 2,
+   "cloud/fog/snow": 2,
+   "mind": 2,
+   "drugs": 1,
+   "music": 3,
+   "light": 6
+  },
+  "id": "xv-octopet-for-tenderfeet#1.1",
+  "tiny": false
+ },
+ {
+  "slug": "xv-octopet-for-tenderfeet",
+  "section": "1",
+  "k": 2,
+  "voice": "third",
+  "first_para": 11,
+  "last_para": 29,
+  "opening": "“Wake up. I think it's safe for us to go over there now.”",
+  "words": 1298,
+  "names": [
+   "Morris",
+   "Hartomes",
+   "Costa",
+   "Stella"
+  ],
+  "motifs": {
+   "dream": 8,
+   "eye/look": 18,
+   "sea/water": 1,
+   "cloud/fog/snow": 1,
+   "puck": 2,
+   "mind": 4,
+   "light": 9,
+   "death": 2,
+   "sex": 5
+  },
+  "id": "xv-octopet-for-tenderfeet#1.2",
+  "tiny": false
+ },
+ {
+  "slug": "xv-octopet-for-tenderfeet",
+  "section": "1",
+  "k": 3,
+  "voice": "third",
+  "first_para": 30,
+  "last_para": 56,
+  "opening": "Morris and Stella held each other tightly as they listened to Costa talk. He and Hartomes had built a fire by the cave mouth. First they had burned the spider b",
+  "words": 1054,
+  "names": [
+   "Morris",
+   "Hartomes",
+   "Costa",
+   "Seth",
+   "Zehuti",
+   "Stella",
+   "Ea",
+   "Tuoath",
+   "Albayon",
+   "Uthralf"
+  ],
+  "motifs": {
+   "eye/look": 15,
+   "cloud/fog/snow": 1,
+   "mind": 1,
+   "light": 1
+  },
+  "id": "xv-octopet-for-tenderfeet#1.3",
+  "tiny": false
+ },
+ {
+  "slug": "xv-octopet-for-tenderfeet",
+  "section": "2",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 3,
+  "opening": "Hartomes and Costa had finally taken the only option open to them short of killing Stella and Morris—they would accompany the pair on their journey to Mt. Benui",
+  "words": 489,
+  "names": [
+   "Morris",
+   "Hartomes",
+   "Costa",
+   "Zehuti",
+   "Stella",
+   "Guanhumara",
+   "Artios",
+   "Tuoath"
+  ],
+  "motifs": {
+   "eye/look": 1,
+   "mind": 1,
+   "death": 1,
+   "sex": 1
+  },
+  "id": "xv-octopet-for-tenderfeet#2.1",
+  "tiny": false
+ },
+ {
+  "slug": "xv-octopet-for-tenderfeet",
+  "section": "2",
+  "k": 2,
+  "voice": "third",
+  "first_para": 4,
+  "last_para": 12,
+  "opening": "Even as Hartomes was observing Morris and Stella together, a subtle change was taking place in their relationship, a change intimately connected to the object M",
+  "words": 654,
+  "names": [
+   "Morris",
+   "Hartomes",
+   "Costa",
+   "Stella"
+  ],
+  "motifs": {
+   "dream": 1,
+   "eye/look": 2,
+   "mind": 1,
+   "music": 2,
+   "light": 2
+  },
+  "id": "xv-octopet-for-tenderfeet#2.2",
+  "tiny": false
+ },
+ {
+  "slug": "xvi-comes-a-time",
+  "section": "1",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 27,
+  "opening": "“Listen!”",
+  "words": 1341,
+  "names": [
+   "Morris",
+   "Hartomes",
+   "Costa",
+   "Seth",
+   "Zehuti",
+   "Stella",
+   "Esiro",
+   "Ea",
+   "Tuoath",
+   "Albayon",
+   "Angra",
+   "Leth Forest"
+  ],
+  "motifs": {
+   "eye/look": 9,
+   "mind": 3,
+   "drugs": 4,
+   "death": 1,
+   "money": 1
+  },
+  "id": "xvi-comes-a-time#1.1",
+  "tiny": false
+ },
+ {
+  "slug": "xvi-comes-a-time",
+  "section": "1",
+  "k": 2,
+  "voice": "third",
+  "first_para": 28,
+  "last_para": 48,
+  "opening": "They had wound their way around to the western slope of Mt. Benuit by late afternoon, and they found themselves looking out over the unruly waves of the Western",
+  "words": 734,
+  "names": [
+   "Morris",
+   "Costa",
+   "Seth",
+   "Zehuti",
+   "Stella",
+   "Ea",
+   "Asuralf"
+  ],
+  "motifs": {
+   "eye/look": 12,
+   "sea/water": 2,
+   "mind": 1,
+   "drugs": 1,
+   "light": 2
+  },
+  "id": "xvi-comes-a-time#1.2",
+  "tiny": false
+ },
+ {
+  "slug": "xvi-comes-a-time",
+  "section": "1",
+  "k": 3,
+  "voice": "third",
+  "first_para": 49,
+  "last_para": 86,
+  "opening": "Zehuti led Morris to a cave about half a mile from the ledge, where Morris followed him inside. The cave was quite cool and comfortable, and the view it framed ",
+  "words": 1105,
+  "names": [
+   "Morris",
+   "Hartomes",
+   "Costa",
+   "Seth",
+   "Zehuti",
+   "Stella",
+   "Ea",
+   "Tuoath",
+   "Albayon",
+   "Asuralf"
+  ],
+  "motifs": {
+   "eye/look": 7,
+   "sea/water": 5,
+   "mind": 3,
+   "music": 1
+  },
+  "id": "xvi-comes-a-time#1.3",
+  "tiny": false
+ },
+ {
+  "slug": "xvi-comes-a-time",
+  "section": "2",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 33,
+  "opening": "Morris came down the hillside slowly, each step pushing through a wall of loss and pain. When he turned the corner, he found that Stella was alone on the trail.",
+  "words": 3731,
+  "names": [
+   "Morris",
+   "Hartomes",
+   "Costa",
+   "Seth",
+   "Zehuti",
+   "Stella",
+   "Ann",
+   "Rudy",
+   "Ea",
+   "Asuralf",
+   "Uthralf",
+   "Angra"
+  ],
+  "motifs": {
+   "dream": 2,
+   "eye/look": 19,
+   "sea/water": 15,
+   "mind": 18,
+   "drugs": 4,
+   "music": 3,
+   "light": 29,
+   "death": 10,
+   "sex": 6,
+   "money": 1
+  },
+  "id": "xvi-comes-a-time#2.1",
+  "tiny": false
+ },
+ {
+  "slug": "xvi-comes-a-time",
+  "section": "3",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 28,
+  "opening": "Hartomes and his companions, Costa, Zehuti, and Stella, descended the slope of Mt. Benuit, Stella far removed from them in her grief. As they rounded a curve in",
+  "words": 1406,
+  "names": [
+   "Hartomes",
+   "Costa",
+   "Zehuti",
+   "Stella",
+   "Guanhumara",
+   "Ea",
+   "Uthralf"
+  ],
+  "motifs": {
+   "dream": 4,
+   "eye/look": 11,
+   "sea/water": 12,
+   "cloud/fog/snow": 3,
+   "mind": 4,
+   "drugs": 1,
+   "music": 6,
+   "light": 6,
+   "death": 2
+  },
+  "id": "xvi-comes-a-time#3.1",
+  "tiny": false
+ },
+ {
+  "slug": "xvi-comes-a-time",
+  "section": "3",
+  "k": 2,
+  "voice": "third",
+  "first_para": 29,
+  "last_para": 46,
+  "opening": "The news was good in all of the towns that Hartomes and Costa passed through on their trip back to Temuir. Everywhere, they were told, the forces of Albayon wer",
+  "words": 1021,
+  "names": [
+   "Hartomes",
+   "Costa",
+   "Aimota",
+   "Stella",
+   "Guanhumara",
+   "Artios",
+   "Albayon",
+   "Asuralf",
+   "Angra"
+  ],
+  "motifs": {
+   "dream": 1,
+   "eye/look": 12,
+   "sea/water": 3,
+   "cloud/fog/snow": 1,
+   "drugs": 1,
+   "light": 2,
+   "death": 2
+  },
+  "id": "xvi-comes-a-time#3.2",
+  "tiny": false
+ },
+ {
+  "slug": "xvi-comes-a-time",
+  "section": "4",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 17,
+  "opening": "Doc and Tom squatted behind a beat up blue Chevy, atop a hill just up the street from the Eblana Private Care Home of Babylon, Long Island, observing it through",
+  "words": 1140,
+  "names": [
+   "Morris",
+   "Doc Block",
+   "Tom",
+   "Benway",
+   "Copenhagen"
+  ],
+  "motifs": {
+   "eye/look": 9,
+   "sea/water": 1,
+   "cloud/fog/snow": 1,
+   "mind": 1,
+   "computing": 2,
+   "light": 2,
+   "death": 1,
+   "money": 1
+  },
+  "id": "xvi-comes-a-time#4.1",
+  "tiny": false
+ },
+ {
+  "slug": "xvii-home-at-last",
+  "section": "1",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 3,
+  "opening": "“I think, Dr. Benway, that we had signs of improvement last night.” The nurse, Gloria Rodriguez, was a tall Hispanic who made the doctor nervous due to both her",
+  "words": 249,
+  "names": [
+   "Benway"
+  ],
+  "motifs": {
+   "eye/look": 4
+  },
+  "id": "xvii-home-at-last#1.1",
+  "tiny": false
+ },
+ {
+  "slug": "xvii-home-at-last",
+  "section": "1",
+  "k": 2,
+  "voice": "third",
+  "first_para": 4,
+  "last_para": 4,
+  "opening": "Look, and see tubes, tubes blue and pink; tubes of clear liquid, that slithers down from on high, tubes of darker liquid, slithering up from below; silverine sl",
+  "words": 211,
+  "names": [],
+  "motifs": {
+   "dream": 1,
+   "eye/look": 7,
+   "sea/water": 1,
+   "drugs": 1,
+   "death": 1
+  },
+  "id": "xvii-home-at-last#1.2",
+  "tiny": false
+ },
+ {
+  "slug": "xvii-home-at-last",
+  "section": "1",
+  "k": 3,
+  "voice": "third",
+  "first_para": 5,
+  "last_para": 74,
+  "opening": "Bringing in the sheep",
+  "words": 2414,
+  "names": [
+   "Morris",
+   "Ann",
+   "Doc Block",
+   "Tom",
+   "Benway",
+   "Kernan",
+   "Norwalk",
+   "Copenhagen",
+   "Exeter"
+  ],
+  "motifs": {
+   "dream": 4,
+   "eye/look": 17,
+   "sea/water": 1,
+   "puck": 5,
+   "mind": 5,
+   "drugs": 5,
+   "light": 4,
+   "death": 1
+  },
+  "id": "xvii-home-at-last#1.3",
+  "tiny": false
+ },
+ {
+  "slug": "xvii-home-at-last",
+  "section": "2",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 125,
+  "opening": "It was a beautiful Wednesday in mid-June, and Morris was beginning a walking tour of Norwalk, the town he had lived in most of his life. His first stop was Hart",
+  "words": 5045,
+  "names": [
+   "Morris",
+   "Ann",
+   "Isa",
+   "Tom",
+   "Melchisedec",
+   "Benway",
+   "Kernan",
+   "Norwalk",
+   "Exeter",
+   "San Francisco"
+  ],
+  "motifs": {
+   "tower": 4,
+   "dream": 3,
+   "eye/look": 38,
+   "sea/water": 13,
+   "shadow": 1,
+   "mind": 11,
+   "drugs": 6,
+   "music": 5,
+   "computing": 5,
+   "light": 6,
+   "death": 2,
+   "sex": 2,
+   "money": 5
+  },
+  "id": "xvii-home-at-last#2.1",
+  "tiny": false
+ },
+ {
+  "slug": "xviii-dreams",
+  "section": "1",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 6,
+  "opening": "Veni, vidi, vici. Vae victis!",
+  "words": 847,
+  "names": [
+   "Morris",
+   "Isa",
+   "Rudy"
+  ],
+  "motifs": {
+   "dream": 2,
+   "eye/look": 3,
+   "mind": 1,
+   "drugs": 2,
+   "light": 1,
+   "sex": 2,
+   "money": 1
+  },
+  "id": "xviii-dreams#1.1",
+  "tiny": false
+ },
+ {
+  "slug": "xviii-dreams",
+  "section": "1",
+  "k": 2,
+  "voice": "you",
+  "first_para": 7,
+  "last_para": 8,
+  "opening": "A lover. What is it about having someone like that in your life? It makes everything glow so, makes you feel so special. To someone, at least, you're still an a",
+  "words": 659,
+  "names": [
+   "Morris",
+   "Ann"
+  ],
+  "motifs": {
+   "dream": 4,
+   "eye/look": 5,
+   "sea/water": 4,
+   "cloud/fog/snow": 1,
+   "mind": 1,
+   "drugs": 2,
+   "light": 2,
+   "death": 1,
+   "sex": 1
+  },
+  "id": "xviii-dreams#1.2",
+  "tiny": false
+ },
+ {
+  "slug": "epilogue",
+  "section": "1",
+  "k": 1,
+  "voice": "third",
+  "first_para": 0,
+  "last_para": 29,
+  "opening": "Eye that sees, come, come and look, across pale-clouded sky, look on, on beyond the rich green of a leaf, farther than the edge of the night's blackness, deeper",
+  "words": 1480,
+  "names": [
+   "Hartomes",
+   "Costa",
+   "Guanhumara",
+   "Artios",
+   "Ea",
+   "Tuoath",
+   "Asuralf",
+   "Hurdlesford"
+  ],
+  "motifs": {
+   "dream": 1,
+   "eye/look": 14,
+   "sea/water": 3,
+   "cloud/fog/snow": 3,
+   "shadow": 3,
+   "mind": 6,
+   "drugs": 2,
+   "light": 8,
+   "death": 5,
+   "money": 3
+  },
+  "id": "epilogue#1.1",
+  "tiny": false
+ },
+ {
+  "slug": "epilogue",
+  "section": "2",
+  "k": 1,
+  "voice": "you",
+  "first_para": 0,
+  "last_para": 36,
+  "opening": "You awake gradually. Snowflakes are falling obliquely against the windowpane. In the pale light from the street lamp, Ann's figure is a vague outline next to yo",
+  "words": 917,
+  "names": [
+   "Stella",
+   "Ann"
+  ],
+  "motifs": {
+   "dream": 4,
+   "eye/look": 16,
+   "sea/water": 1,
+   "cloud/fog/snow": 1,
+   "mind": 2,
+   "drugs": 1,
+   "music": 7,
+   "light": 2,
+   "death": 1,
+   "money": 1
+  },
+  "id": "epilogue#2.1",
+  "tiny": false
+ },
+ {
+  "slug": "appendix-a",
+  "section": "0",
+  "k": 1,
+  "voice": "you",
+  "first_para": 0,
+  "last_para": 11,
+  "opening": "Lazies and genitalmen! We’ve reached the end of Volume I. Some of you, at this point, may wish to go and get a beer, or some popcorn, while waiting for the next",
+  "words": 366,
+  "names": [],
+  "motifs": {
+   "tower": 1,
+   "light": 1,
+   "money": 1
+  },
+  "id": "appendix-a#0.1",
+  "tiny": false
+ },
+ {
+  "slug": "appendix-a",
+  "section": "0",
+  "k": 2,
+  "voice": "third",
+  "first_para": 12,
+  "last_para": 14,
+  "opening": "4) Due to oemissions on the part of a proofreader checking the work of a typesetter who had misread the warnings of a manual that misstated the ramifications of",
+  "words": 246,
+  "names": [],
+  "motifs": {
+   "shadow": 1,
+   "mind": 1,
+   "drugs": 1,
+   "music": 1,
+   "computing": 2,
+   "money": 1
+  },
+  "id": "appendix-a#0.2",
+  "tiny": false
+ },
+ {
+  "slug": "appendix-a",
+  "section": "0",
+  "k": 3,
+  "voice": "you",
+  "first_para": 15,
+  "last_para": 20,
+  "opening": "7) Enquiring minds want to know—did you really respond to question 2, or did you just breeze past it? We hate to press you on this, but it took a lot of time to",
+  "words": 297,
+  "names": [],
+  "motifs": {
+   "eye/look": 2,
+   "mind": 1,
+   "music": 2
+  },
+  "id": "appendix-a#0.3",
+  "tiny": false
+ },
+ {
+  "slug": "appendix-a",
+  "section": "0",
+  "k": 4,
+  "voice": "third",
+  "first_para": 21,
+  "last_para": 28,
+  "opening": "13) Holy roods, bardiman, but this river dunking has made you cross! Thrice greatest, you’re all washed up, so don’t pandor us with some little pun jobi about A",
+  "words": 399,
+  "names": [],
+  "motifs": {
+   "dream": 1,
+   "sea/water": 1,
+   "shadow": 1,
+   "mind": 1,
+   "light": 1
+  },
+  "id": "appendix-a#0.4",
+  "tiny": false
+ }
+]
