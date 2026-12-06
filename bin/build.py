@@ -269,12 +269,12 @@ def read_page(path):
     return meta
 
 
-def term_pattern(term):
+def term_search(term):
     """The same matcher build_index.py uses, so a link lands on the word that was indexed."""
-    from build_index import pattern
+    from build_index import search_all
     terms = json.loads((ROOT / "index" / "terms.json").read_text(encoding="utf-8"))
     entry = next((e for e in terms if e["term"] == term), {"term": term, "kind": "motif"})
-    return pattern(entry)
+    return lambda text: next(iter(search_all(entry, text, terms)), None)
 
 
 def render_paragraphs(paras, links):
@@ -282,9 +282,9 @@ def render_paragraphs(paras, links):
     paras = [re.sub(r"\[\^\d+\]", "", p) for p in paras]
     spans = {i: [] for i in range(len(paras))}
     for term, target in links:
-        rx = term_pattern(term)
+        find = term_search(term)
         for i, p in enumerate(paras):
-            m = rx.search(p)
+            m = find(p)
             if m and not any(a < m.end() and m.start() < b for a, b, _ in spans[i]):
                 spans[i].append((m.start(), m.end(), target))
                 break

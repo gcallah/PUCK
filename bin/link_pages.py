@@ -23,7 +23,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build import PAGES, ROOT, page_name, read_page, section_paragraphs, unit_slugs  # noqa: E402
-from build_index import pattern  # noqa: E402
+from build_index import search_all  # noqa: E402
 
 TERMS = json.loads((ROOT / "index" / "terms.json").read_text(encoding="utf-8"))
 OCC = json.loads((ROOT / "index" / "occurrences.json").read_text(encoding="utf-8"))
@@ -83,7 +83,7 @@ def main():
 
     for page in sources:
         text = "\n\n".join(page["paras"])
-        found = [e for e in TERMS if pattern(e).search(text)]
+        found = [e for e in TERMS if search_all(e, text, TERMS)]
         # prefer motifs and coined words over names, then rarer terms; vary the rest by chance
         found.sort(key=lambda e: (KIND_RANK.get(e["kind"], 3), len(OCC[e["term"]]), rng.random()))
         m = re.match(r"(.+)#(\d+):(\d+)-(\d+)$", page["source"])

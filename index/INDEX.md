@@ -47,10 +47,13 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
 
 - **Danann** (people) *Source:* Tuatha Dé Danann, Irish mythology.
   - 7 paragraphs in 2 units: xi-waking-up-is-hard-to-do, xiii-a-little-help-from-my-friends
+- **Death Star** (reference) — Morris's trip as an assault on the Death Star. *Source:* Star Wars (1977).
+  - 8 paragraphs in 1 units: ix-bombs-away
+  - see also: star
 - **Doc Block** (name) — Morris's friend and co-worker; propounder of the Block Principle.
   - 91 paragraphs in 8 units: prologue, iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vi-fun-for-all, vii-the-daze-of-our-lives, viii-take-me-out-to-the-ball-game-taddy, xvi-comes-a-time, xvii-home-at-last
 - **dream** (motif)
-  - 63 paragraphs in 21 units: front-matter, prologue, i-the-tower, ii-the-elder, iii-change, iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vi-fun-for-all, vii-the-daze-of-our-lives, intermission, x-shifting-sands, xi-waking-up-is-hard-to-do, xii-the-cave-of-the-ice-queen, xiii-a-little-help-from-my-friends, xiv-ungud, xv-octopet-for-tenderfeet, xvi-comes-a-time, xvii-home-at-last, xviii-dreams, epilogue, appendix-a
+  - 62 paragraphs in 21 units: front-matter, prologue, i-the-tower, ii-the-elder, iii-change, iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vi-fun-for-all, vii-the-daze-of-our-lives, intermission, x-shifting-sands, xi-waking-up-is-hard-to-do, xii-the-cave-of-the-ice-queen, xiii-a-little-help-from-my-friends, xiv-ungud, xv-octopet-for-tenderfeet, xvi-comes-a-time, xvii-home-at-last, xviii-dreams, epilogue, appendix-a
 
 ## E
 
@@ -137,7 +140,7 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
 - **Prague** (place) — Real-world place in the Morris frame.
   - 3 paragraphs in 1 units: v-welcome-to-the-jungle-life
 - **Puck** (motif) — Shakespeare's trickster spirit; title, curse and frame. *Source:* A Midsummer Night's Dream.
-  - 33 paragraphs in 12 units: front-matter, prologue, v-welcome-to-the-jungle-life, vi-fun-for-all, vii-the-daze-of-our-lives, viii-take-me-out-to-the-ball-game-taddy, ix-bombs-away, xi-waking-up-is-hard-to-do, xii-the-cave-of-the-ice-queen, xv-octopet-for-tenderfeet, xvii-home-at-last, epilogue
+  - 29 paragraphs in 11 units: front-matter, v-welcome-to-the-jungle-life, vi-fun-for-all, vii-the-daze-of-our-lives, viii-take-me-out-to-the-ball-game-taddy, ix-bombs-away, xi-waking-up-is-hard-to-do, xii-the-cave-of-the-ice-queen, xv-octopet-for-tenderfeet, xvii-home-at-last, epilogue
 - **Puck you** (lexicon) — Morris's curse; the title's sign turned into an expletive. *Source:* Puck, A Midsummer Night's Dream; 'Fuck you'.
   - 4 paragraphs in 1 units: prologue
   - see also: Puck
@@ -166,7 +169,7 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
   - 1 paragraphs in 1 units: i-the-tower
   - see also: tower
 - **star** (motif)
-  - 45 paragraphs in 15 units: i-the-tower, ii-the-elder, iii-change, iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vi-fun-for-all, vii-the-daze-of-our-lives, ix-bombs-away, x-shifting-sands, xi-waking-up-is-hard-to-do, xiv-ungud, xv-octopet-for-tenderfeet, xvi-comes-a-time, xvii-home-at-last, epilogue
+  - 37 paragraphs in 14 units: i-the-tower, ii-the-elder, iii-change, iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vi-fun-for-all, vii-the-daze-of-our-lives, x-shifting-sands, xi-waking-up-is-hard-to-do, xiv-ungud, xv-octopet-for-tenderfeet, xvi-comes-a-time, xvii-home-at-last, epilogue
   - see also: moon, Stella
 - **Stella** (name) *Source:* 'Stella Blue', Grateful Dead song quoted near the end (likely).
   - 102 paragraphs in 9 units: i-the-tower, ii-the-elder, iii-change, x-shifting-sands, xiii-a-little-help-from-my-friends, xiv-ungud, xv-octopet-for-tenderfeet, xvi-comes-a-time, epilogue
@@ -176,7 +179,7 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
 - **Tom** (name)
   - 58 paragraphs in 8 units: iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, vi-fun-for-all, vii-the-daze-of-our-lives, viii-take-me-out-to-the-ball-game-taddy, ix-bombs-away, xvi-comes-a-time, xvii-home-at-last
 - **tower** (motif)
-  - 11 paragraphs in 6 units: i-the-tower, ii-the-elder, iii-change, xiii-a-little-help-from-my-friends, xvii-home-at-last, appendix-a
+  - 10 paragraphs in 5 units: ii-the-elder, iii-change, xiii-a-little-help-from-my-friends, xvii-home-at-last, appendix-a
   - see also: Solyp Tower
 - **Tun** (name) — Deity worshipped in Aimota's temples.
   - 5 paragraphs in 3 units: prologue, i-the-tower, xi-waking-up-is-hard-to-do

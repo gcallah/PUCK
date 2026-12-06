@@ -51,6 +51,22 @@ def pattern(entry):
     return re.compile(rf"(?<![\w-])(?:{alts})(?![\w-])", flags)
 
 
+def forms(entry):
+    return [entry["term"]] + entry.get("variants", [])
+
+
+def search_all(entry, text, terms):
+    """Matches of entry in text, skipping those inside a longer indexed term
+    (so 'star' does not match the Star of 'Death Star')."""
+    rx = pattern(entry)
+    longer = [pattern(e) for e in terms
+              if e is not entry and any(rx.search(f) and len(f) > len(m) for f in forms(e)
+                                        for m in forms(entry))]
+    covers = [m.span() for p in longer for m in p.finditer(text)]
+    return [m for m in rx.finditer(text)
+            if not any(a <= m.start() and m.end() <= b for a, b in covers)]
+
+
 def main():
     terms = json.loads((IDX / "terms.json").read_text(encoding="utf-8"))
     refs = []
@@ -59,8 +75,7 @@ def main():
     paras = list(paragraphs())
     occ = {}
     for e in terms:
-        rx = pattern(e)
-        occ[e["term"]] = [loc for loc, p in paras if rx.search(p)]
+        occ[e["term"]] = [loc for loc, p in paras if search_all(e, p, terms)]
     (IDX / "occurrences.json").write_text(json.dumps(occ, ensure_ascii=False, indent=1), encoding="utf-8")
 
     # readable index

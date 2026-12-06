@@ -1760,10 +1760,6 @@
  "Puck": [
   "front-matter#0:0",
   "front-matter#epigraph",
-  "prologue#1:2",
-  "prologue#1:6",
-  "prologue#1:7",
-  "prologue#1:31",
   "v-welcome-to-the-jungle-life#3:0",
   "v-welcome-to-the-jungle-life#3:1",
   "v-welcome-to-the-jungle-life#3:2",
@@ -1793,7 +1789,6 @@
   "epilogue#epigraph"
  ],
  "tower": [
-  "i-the-tower#1:0",
   "ii-the-elder#2:0",
   "ii-the-elder#2:14",
   "ii-the-elder#2:21",
@@ -1839,7 +1834,6 @@
   "xiii-a-little-help-from-my-friends#1:6",
   "xiii-a-little-help-from-my-friends#2:23",
   "xiii-a-little-help-from-my-friends#2:27",
-  "xiii-a-little-help-from-my-friends#4:12",
   "xiii-a-little-help-from-my-friends#5:39",
   "xiv-ungud#1:27",
   "xv-octopet-for-tenderfeet#1:17",
@@ -2321,14 +2315,6 @@
   "vi-fun-for-all#2:0",
   "vii-the-daze-of-our-lives#1:1",
   "vii-the-daze-of-our-lives#1:42",
-  "ix-bombs-away#1:8",
-  "ix-bombs-away#1:9",
-  "ix-bombs-away#1:11",
-  "ix-bombs-away#1:12",
-  "ix-bombs-away#1:36",
-  "ix-bombs-away#1:40",
-  "ix-bombs-away#1:45",
-  "ix-bombs-away#1:47",
   "x-shifting-sands#2:6",
   "x-shifting-sands#6:3",
   "x-shifting-sands#8:4",
@@ -2418,5 +2404,15 @@
   "xi-waking-up-is-hard-to-do#3:64",
   "xi-waking-up-is-hard-to-do#3:68",
   "xvi-comes-a-time#1:15"
+ ],
+ "Death Star": [
+  "ix-bombs-away#1:8",
+  "ix-bombs-away#1:9",
+  "ix-bombs-away#1:11",
+  "ix-bombs-away#1:12",
+  "ix-bombs-away#1:36",
+  "ix-bombs-away#1:40",
+  "ix-bombs-away#1:45",
+  "ix-bombs-away#1:47"
  ]
 }
