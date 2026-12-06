@@ -1696,5 +1696,56 @@
    "hands"
   ],
   "see": []
+ },
+ {
+  "term": "train",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "trains"
+  ],
+  "see": []
+ },
+ {
+  "term": "club",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "clubs"
+  ],
+  "see": []
+ },
+ {
+  "term": "pillow",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "pillows"
+  ],
+  "see": []
+ },
+ {
+  "term": "why",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "Why"
+  ],
+  "see": []
+ },
+ {
+  "term": "artist",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "artists",
+   "art"
+  ],
+  "see": []
  }
 ]

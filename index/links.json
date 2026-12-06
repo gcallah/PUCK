@@ -80,6 +80,12 @@
  {
   "term": "Albayon",
   "word": "Albayon",
+  "from": "ch13-s4-p002-002",
+  "to": "ch02-s2-p016-020"
+ },
+ {
+  "term": "Albayon",
+  "word": "Albayon",
   "from": "ch13-s4-p004-005",
   "to": "ch13-s4-p024-025"
  },
@@ -534,6 +540,12 @@
   "to": "ch03-s5-p030-034"
  },
  {
+  "term": "artist",
+  "word": "artist",
+  "from": "ch06-s1-p017-017",
+  "to": "ch04-s1-p048-050"
+ },
+ {
   "term": "Asuralf",
   "word": "Asuralf",
   "from": "ch01-s3-p003-003",
@@ -806,6 +818,12 @@
  {
   "term": "blue",
   "word": "blue",
+  "from": "ch04-s1-p001-001",
+  "to": "ep-s2-p015-015"
+ },
+ {
+  "term": "blue",
+  "word": "blue",
   "from": "ch04-s2-p018-019",
   "to": "ch06-s2-p000-003"
  },
@@ -970,6 +988,12 @@
   "word": "body",
   "from": "ch11-s3-p042-044",
   "to": "https://gcallah.github.io/ModelWarsPublic/chapters/05-murder-must-advertise.html#:~:text=football.%20Kiss%20someone%20who%20has%20a%20body."
+ },
+ {
+  "term": "body",
+  "word": "bodies",
+  "from": "ch13-s4-p029-029",
+  "to": "ch04-s4-p000-000"
  },
  {
   "term": "body",
@@ -1150,6 +1174,12 @@
   "word": "book",
   "from": "ch13-s1-p004-004",
   "to": "ch13-s4-p037-038"
+ },
+ {
+  "term": "book",
+  "word": "book",
+  "from": "ch13-s4-p002-002",
+  "to": "ch13-s4-p019-022"
  },
  {
   "term": "book",
@@ -1550,6 +1580,12 @@
  {
   "term": "church",
   "word": "Church",
+  "from": "ch05-s4-p012-016",
+  "to": "ch05-s4-p020-021"
+ },
+ {
+  "term": "church",
+  "word": "Church",
   "from": "ch05-s4-p020-021",
   "to": "ch04-s4-p000-000"
  },
@@ -1806,6 +1842,18 @@
   "to": "ch10-s1-p003-004"
  },
  {
+  "term": "club",
+  "word": "club",
+  "from": "ch04-s1-p019-020",
+  "to": "ch02-s1-p004-004"
+ },
+ {
+  "term": "cold",
+  "word": "cold",
+  "from": "ch04-s1-p001-001",
+  "to": "ch12-s1-p000-000"
+ },
+ {
   "term": "cold",
   "word": "cold",
   "from": "ch04-s5-p022-022",
@@ -1946,6 +1994,12 @@
  {
   "term": "Costa",
   "word": "Costa",
+  "from": "ch03-s2-p007-007",
+  "to": "ch02-s2-p010-013"
+ },
+ {
+  "term": "Costa",
+  "word": "Costa",
   "from": "ch10-s5-p011-014",
   "to": "ch10-s5-p022-023"
  },
@@ -1966,6 +2020,12 @@
   "word": "Costa",
   "from": "ch13-s1-p009-013",
   "to": "ch13-s4-p019-022"
+ },
+ {
+  "term": "Costa",
+  "word": "Costa",
+  "from": "ch13-s4-p002-002",
+  "to": "ch13-s4-p026-027"
  },
  {
   "term": "Costa",
@@ -2164,6 +2224,12 @@
   "word": "dark",
   "from": "ch03-s5-p002-006",
   "to": "ch03-s3-p011-013"
+ },
+ {
+  "term": "darkness",
+  "word": "dark",
+  "from": "ch04-s1-p001-001",
+  "to": "ch11-s3-p042-044"
  },
  {
   "term": "darkness",
@@ -2696,6 +2762,12 @@
  {
   "term": "divorce",
   "word": "divorce",
+  "from": "ch05-s1-p040-044",
+  "to": "ch13-s2-p004-008"
+ },
+ {
+  "term": "divorce",
+  "word": "divorce",
   "from": "ch06-s2-p010-012",
   "to": "ch05-s1-p040-044"
  },
@@ -2890,6 +2962,12 @@
   "word": "hot dog",
   "from": "ch08-s1-p008-008",
   "to": "ch12-s1-p000-000"
+ },
+ {
+  "term": "dog",
+  "word": "hot dog",
+  "from": "ch08-s1-p009-009",
+  "to": "ch09-s1-p056-059"
  },
  {
   "term": "dog",
@@ -3458,6 +3536,12 @@
  {
   "term": "Ea",
   "word": "Ea",
+  "from": "ch13-s5-p006-006",
+  "to": "ch13-s5-p045-045"
+ },
+ {
+  "term": "Ea",
+  "word": "Ea",
   "from": "ch13-s5-p039-041",
   "to": "ch10-s5-p019-019"
  },
@@ -3466,6 +3550,12 @@
   "word": "Ea",
   "from": "ch13-s5-p045-045",
   "to": "ch16-s3-p001-002"
+ },
+ {
+  "term": "Ea",
+  "word": "Ea",
+  "from": "ch13-s5-p049-050",
+  "to": "ep-s1-p003-003"
  },
  {
   "term": "Ea",
@@ -3502,6 +3592,12 @@
   "word": "Ea",
   "from": "ep-s1-p003-003",
   "to": "ch01-s1-p008-009"
+ },
+ {
+  "term": "enemy",
+  "word": "enemies",
+  "from": "ch13-s4-p029-029",
+  "to": "ch08-s1-p004-007"
  },
  {
   "term": "enemy",
@@ -3712,6 +3808,12 @@
   "word": "ether",
   "from": "pr-s1-p001-004",
   "to": "pr-s1-p025-029"
+ },
+ {
+  "term": "ether",
+  "word": "ether",
+  "from": "pr-s1-p025-029",
+  "to": "pr-s1-p001-004"
  },
  {
   "term": "Exeter",
@@ -4070,6 +4172,12 @@
  {
   "term": "eye",
   "word": "eyes",
+  "from": "ch13-s5-p006-006",
+  "to": "ch13-s1-p000-001"
+ },
+ {
+  "term": "eye",
+  "word": "eyes",
   "from": "ch13-s5-p007-010",
   "to": "ch16-s1-p039-039"
  },
@@ -4370,6 +4478,12 @@
  {
   "term": "father",
   "word": "father",
+  "from": "ch04-s5-p008-010",
+  "to": "ch03-s10-p011-011"
+ },
+ {
+  "term": "father",
+  "word": "father",
   "from": "ch05-s1-p057-061",
   "to": "ch04-s3-p000-001"
  },
@@ -4582,6 +4696,12 @@
   "word": "fire",
   "from": "ch10-s7-p004-004",
   "to": "ch18-s1-p001-001"
+ },
+ {
+  "term": "fire",
+  "word": "fire",
+  "from": "ch10-s8-p002-002",
+  "to": "ch01-s3-p002-002"
  },
  {
   "term": "fire",
@@ -4975,6 +5095,18 @@
  },
  {
   "term": "food",
+  "word": "EAT",
+  "from": "ch09-s1-p062-066",
+  "to": "ch10-s2-p015-016"
+ },
+ {
+  "term": "food",
+  "word": "eat",
+  "from": "ch09-s1-p067-070",
+  "to": "ch09-s1-p062-066"
+ },
+ {
+  "term": "food",
   "word": "eat",
   "from": "ch09-s1-p092-094",
   "to": "https://gcallah.github.io/ModelWarsPublic/chapters/15-she-feels-as-if-shes-in-a-play.html#:~:text=the%20travelers%20a%20meal%2C%20and%20they%20eat%2C"
@@ -5197,6 +5329,12 @@
  },
  {
   "term": "forest",
+  "word": "woods",
+  "from": "ch03-s9-p034-034",
+  "to": "ch13-s1-p004-004"
+ },
+ {
+  "term": "forest",
   "word": "forest",
   "from": "ch07-s1-p042-042",
   "to": "ep-s1-p004-007"
@@ -5372,8 +5510,20 @@
  {
   "term": "friend",
   "word": "friend",
+  "from": "ch04-s1-p001-001",
+  "to": "ch03-s6-p002-002"
+ },
+ {
+  "term": "friend",
+  "word": "friend",
   "from": "ch04-s1-p005-008",
   "to": "ch01-s1-p008-009"
+ },
+ {
+  "term": "friend",
+  "word": "friends",
+  "from": "ch05-s1-p040-044",
+  "to": "ch05-s4-p020-021"
  },
  {
   "term": "friend",
@@ -5404,6 +5554,12 @@
   "word": "friend",
   "from": "ch10-s8-p000-000",
   "to": "ch03-s6-p002-002"
+ },
+ {
+  "term": "friend",
+  "word": "friend",
+  "from": "ch10-s8-p016-018",
+  "to": "ch10-s8-p000-000"
  },
  {
   "term": "friend",
@@ -6056,6 +6212,12 @@
  {
   "term": "green",
   "word": "green",
+  "from": "ch04-s1-p001-001",
+  "to": "ch04-s5-p006-007"
+ },
+ {
+  "term": "green",
+  "word": "green",
   "from": "ch04-s2-p017-017",
   "to": "ch04-s5-p003-005"
  },
@@ -6300,6 +6462,18 @@
   "to": "ch03-s8-p020-024"
  },
  {
+  "term": "hand",
+  "word": "hand",
+  "from": "ch11-s2-p054-054",
+  "to": "ch02-s2-p061-063"
+ },
+ {
+  "term": "hand",
+  "word": "hands",
+  "from": "ch11-s3-p040-041",
+  "to": "ch10-s7-p013-014"
+ },
+ {
   "term": "Hartomes",
   "word": "Hartomes",
   "from": "ch01-s1-p004-004",
@@ -6482,6 +6656,12 @@
  {
   "term": "Hartomes",
   "word": "Hartomes",
+  "from": "ch13-s4-p002-002",
+  "to": "ch03-s1-p033-033"
+ },
+ {
+  "term": "Hartomes",
+  "word": "Hartomes",
   "from": "ch13-s4-p004-005",
   "to": "ch13-s1-p007-008"
  },
@@ -6602,6 +6782,12 @@
  {
   "term": "help",
   "word": "help",
+  "from": "ch03-s9-p034-034",
+  "to": "ch04-s5-p002-002"
+ },
+ {
+  "term": "help",
+  "word": "help",
   "from": "ch04-s2-p025-025",
   "to": "ch16-s1-p020-022"
  },
@@ -6706,6 +6892,30 @@
   "word": "hospital",
   "from": "ep-s2-p000-001",
   "to": "ch04-s2-p030-044"
+ },
+ {
+  "term": "human",
+  "word": "human",
+  "from": "ch04-s1-p001-001",
+  "to": "ch04-s5-p001-001"
+ },
+ {
+  "term": "human",
+  "word": "human",
+  "from": "ch06-s1-p017-017",
+  "to": "ch17-s2-p024-024"
+ },
+ {
+  "term": "human",
+  "word": "human",
+  "from": "ch07-s2-p048-048",
+  "to": "ch06-s1-p017-017"
+ },
+ {
+  "term": "human",
+  "word": "humans",
+  "from": "ch10-s8-p002-002",
+  "to": "ch07-s2-p048-048"
  },
  {
   "term": "hunt",
@@ -6824,6 +7034,18 @@
  {
   "term": "kiss",
   "word": "kissed",
+  "from": "ch11-s1-p000-004",
+  "to": "ch11-s3-p040-041"
+ },
+ {
+  "term": "kiss",
+  "word": "kiss",
+  "from": "ch11-s3-p040-041",
+  "to": "ch11-s1-p000-004"
+ },
+ {
+  "term": "kiss",
+  "word": "kissed",
   "from": "ch12-s1-p037-038",
   "to": "ch12-s1-p046-048"
  },
@@ -6838,6 +7060,12 @@
   "word": "knew",
   "from": "ch02-s4-p001-001",
   "to": "ch03-s4-p010-014"
+ },
+ {
+  "term": "knowledge",
+  "word": "know",
+  "from": "ch03-s2-p007-007",
+  "to": "ch03-s5-p007-007"
  },
  {
   "term": "knowledge",
@@ -6860,6 +7088,18 @@
  {
   "term": "knowledge",
   "word": "know",
+  "from": "ch03-s8-p025-025",
+  "to": "ch02-s2-p070-070"
+ },
+ {
+  "term": "knowledge",
+  "word": "know",
+  "from": "ch03-s9-p032-033",
+  "to": "ch03-s8-p025-025"
+ },
+ {
+  "term": "knowledge",
+  "word": "know",
   "from": "ch04-s1-p005-008",
   "to": "ch05-s4-p039-039"
  },
@@ -6868,6 +7108,12 @@
   "word": "knew",
   "from": "ch05-s1-p006-010",
   "to": "ch05-s2-p026-027"
+ },
+ {
+  "term": "knowledge",
+  "word": "know",
+  "from": "ch05-s4-p012-016",
+  "to": "ch16-s3-p003-003"
  },
  {
   "term": "knowledge",
@@ -6913,6 +7159,12 @@
  },
  {
   "term": "knowledge",
+  "word": "known",
+  "from": "ch09-s1-p067-070",
+  "to": "ep-s1-p003-003"
+ },
+ {
+  "term": "knowledge",
   "word": "know",
   "from": "ch11-s1-p016-017",
   "to": "ch11-s3-p039-039"
@@ -6943,9 +7195,21 @@
  },
  {
   "term": "knowledge",
+  "word": "knowledge",
+  "from": "ch13-s4-p002-002",
+  "to": "ch18-s1-p007-007"
+ },
+ {
+  "term": "knowledge",
   "word": "know",
   "from": "ch13-s4-p036-036",
   "to": "ch13-s2-p016-017"
+ },
+ {
+  "term": "knowledge",
+  "word": "know",
+  "from": "ch13-s5-p006-006",
+  "to": "ch03-s9-p032-033"
  },
  {
   "term": "knowledge",
@@ -6957,6 +7221,12 @@
   "term": "knowledge",
   "word": "knew",
   "from": "ch13-s5-p045-045",
+  "to": "pr-s2-p002-006"
+ },
+ {
+  "term": "knowledge",
+  "word": "knew",
+  "from": "ch13-s5-p049-050",
   "to": "pr-s2-p002-006"
  },
  {
@@ -7051,6 +7321,12 @@
  },
  {
   "term": "light",
+  "word": "light",
+  "from": "ch04-s1-p019-020",
+  "to": "ch16-s2-p008-010"
+ },
+ {
+  "term": "light",
   "word": "lights",
   "from": "ch04-s1-p021-025",
   "to": "ch03-s5-p000-001"
@@ -7102,6 +7378,12 @@
   "word": "lit",
   "from": "ch07-s2-p031-032",
   "to": "ch07-s2-p051-052"
+ },
+ {
+  "term": "light",
+  "word": "light",
+  "from": "ch07-s2-p051-052",
+  "to": "ch04-s1-p019-020"
  },
  {
   "term": "light",
@@ -7236,6 +7518,18 @@
   "to": "ch14-s1-p022-023"
  },
  {
+  "term": "lips",
+  "word": "lips",
+  "from": "ch11-s1-p000-004",
+  "to": "ch10-s2-p018-018"
+ },
+ {
+  "term": "lips",
+  "word": "lips",
+  "from": "ch11-s3-p040-041",
+  "to": "ch16-s2-p031-032"
+ },
+ {
   "term": "love",
   "word": "lover",
   "from": "ch01-s1-p008-009",
@@ -7264,6 +7558,12 @@
   "word": "lover",
   "from": "ch10-s8-p000-000",
   "to": "ch04-s2-p018-019"
+ },
+ {
+  "term": "love",
+  "word": "lover",
+  "from": "ch13-s5-p049-050",
+  "to": "ch13-s5-p003-005"
  },
  {
   "term": "love",
@@ -7375,6 +7675,12 @@
  },
  {
   "term": "memory",
+  "word": "memories",
+  "from": "ch11-s2-p002-002",
+  "to": "ch11-s3-p039-039"
+ },
+ {
+  "term": "memory",
   "word": "remembered",
   "from": "ch11-s2-p009-011",
   "to": "ch11-s3-p026-029"
@@ -7405,6 +7711,12 @@
  },
  {
   "term": "memory",
+  "word": "memory",
+  "from": "ch13-s5-p049-050",
+  "to": "ch13-s3-p001-002"
+ },
+ {
+  "term": "memory",
   "word": "memories",
   "from": "ch15-s1-p049-049",
   "to": "ch13-s5-p053-054"
@@ -7425,6 +7737,12 @@
   "term": "message",
   "word": "message",
   "from": "ch07-s1-p019-021",
+  "to": "ch13-s1-p014-017"
+ },
+ {
+  "term": "message",
+  "word": "message",
+  "from": "ch07-s2-p051-052",
   "to": "ch13-s1-p014-017"
  },
  {
@@ -7783,6 +8101,12 @@
  },
  {
   "term": "mirror",
+  "word": "reflected",
+  "from": "ch04-s5-p008-010",
+  "to": "ch10-s8-p016-018"
+ },
+ {
+  "term": "mirror",
   "word": "reflections",
   "from": "ch04-s5-p022-022",
   "to": "ch04-s5-p008-010"
@@ -7792,6 +8116,12 @@
   "word": "mirrors",
   "from": "ch07-s1-p000-000",
   "to": "ch12-s1-p046-048"
+ },
+ {
+  "term": "mirror",
+  "word": "mirror",
+  "from": "ch10-s8-p016-018",
+  "to": "ch07-s1-p000-000"
  },
  {
   "term": "mirror",
@@ -7834,6 +8164,12 @@
   "word": "mirror",
   "from": "ch16-s4-p011-011",
   "to": "ch16-s4-p010-010"
+ },
+ {
+  "term": "mirror",
+  "word": "mirror",
+  "from": "pr-s1-p025-029",
+  "to": "ch14-s1-p027-029"
  },
  {
   "term": "mob",
@@ -8252,6 +8588,12 @@
  {
   "term": "Morris",
   "word": "Morris",
+  "from": "ch07-s1-p064-064",
+  "to": "ch17-s2-p039-043"
+ },
+ {
+  "term": "Morris",
+  "word": "Morris",
   "from": "ch08-s2-p013-015",
   "to": "ch09-s1-p047-047"
  },
@@ -8386,6 +8728,12 @@
   "word": "Morris",
   "from": "ch17-s1-p043-046",
   "to": "ch17-s2-p022-023"
+ },
+ {
+  "term": "Morris",
+  "word": "Morris",
+  "from": "ch17-s1-p073-073",
+  "to": "ch17-s2-p010-010"
  },
  {
   "term": "Morris",
@@ -9030,6 +9378,12 @@
   "to": "ch03-s2-p017-020"
  },
  {
+  "term": "Neref",
+  "word": "Neref",
+  "from": "ch13-s4-p002-002",
+  "to": "ch03-s2-p017-020"
+ },
+ {
   "term": "night",
   "word": "night",
   "from": "ch01-s1-p005-005",
@@ -9212,6 +9566,12 @@
  {
   "term": "night",
   "word": "night",
+  "from": "ch13-s5-p006-006",
+  "to": "ep-s2-p030-034"
+ },
+ {
+  "term": "night",
+  "word": "night",
   "from": "ch14-s1-p007-008",
   "to": "ch12-s1-p000-000"
  },
@@ -9384,6 +9744,12 @@
   "to": "pr-s1-p000-000"
  },
  {
+  "term": "pillow",
+  "word": "PILLOW",
+  "from": "ch09-s1-p062-066",
+  "to": "ch09-s1-p067-070"
+ },
+ {
   "term": "play",
   "word": "playing",
   "from": "ch02-s2-p056-060",
@@ -9406,6 +9772,12 @@
   "word": "playing",
   "from": "ch09-s1-p056-059",
   "to": "ch05-s1-p102-117"
+ },
+ {
+  "term": "play",
+  "word": "played",
+  "from": "ch11-s1-p000-004",
+  "to": "ch05-s1-p026-030"
  },
  {
   "term": "play",
@@ -9682,6 +10054,12 @@
   "word": "schizophrenic",
   "from": "ch17-s2-p067-068",
   "to": "ch17-s1-p074-074"
+ },
+ {
+  "term": "schizophrenia",
+  "word": "schizophrenia",
+  "from": "pr-s1-p025-029",
+  "to": "ch05-s2-p001-001"
  },
  {
   "term": "sea",
@@ -10028,6 +10406,12 @@
  {
   "term": "Seth",
   "word": "Seth",
+  "from": "ch13-s5-p006-006",
+  "to": "ch13-s5-p031-031"
+ },
+ {
+  "term": "Seth",
+  "word": "Seth",
   "from": "ch13-s5-p015-016",
   "to": "ch10-s1-p000-000"
  },
@@ -10207,6 +10591,12 @@
  },
  {
   "term": "sign",
+  "word": "signs",
+  "from": "ch02-s3-p003-007",
+  "to": "https://gcallah.github.io/ModelWarsPublic/chapters/12-on-human-conduct.html#:~:text=like%20the%20Compact%21%20Sign%20with%20the%20Compact%2C"
+ },
+ {
+  "term": "sign",
   "word": "symbol",
   "from": "ch03-s5-p019-023",
   "to": "ch17-s1-p000-002"
@@ -10264,6 +10654,12 @@
   "word": "symbol",
   "from": "ch10-s1-p003-004",
   "to": "ch14-s1-p014-014"
+ },
+ {
+  "term": "sign",
+  "word": "symbol",
+  "from": "ch10-s8-p002-002",
+  "to": "ch18-s1-p003-003"
  },
  {
   "term": "sign",
@@ -10790,6 +11186,12 @@
  {
   "term": "sorry",
   "word": "sorry",
+  "from": "ch03-s9-p032-033",
+  "to": "ch04-s1-p068-068"
+ },
+ {
+  "term": "sorry",
+  "word": "sorry",
   "from": "ch04-s1-p068-068",
   "to": "ch05-s2-p022-025"
  },
@@ -10810,6 +11212,12 @@
   "word": "soul",
   "from": "ch04-s5-p023-025",
   "to": "ch10-s2-p003-004"
+ },
+ {
+  "term": "soul",
+  "word": "soul",
+  "from": "ch08-s1-p009-009",
+  "to": "ch11-s3-p056-065"
  },
  {
   "term": "soul",
@@ -11032,6 +11440,12 @@
   "word": "stars",
   "from": "ch04-s1-p063-067",
   "to": "ch03-s8-p011-012"
+ },
+ {
+  "term": "star",
+  "word": "stars",
+  "from": "ch04-s5-p008-010",
+  "to": "ch02-s4-p013-013"
  },
  {
   "term": "star",
@@ -11485,6 +11899,12 @@
  },
  {
   "term": "sun",
+  "word": "sun",
+  "from": "ch11-s2-p002-002",
+  "to": "ch10-s8-p002-002"
+ },
+ {
+  "term": "sun",
   "word": "sunlight",
   "from": "ch11-s2-p003-004",
   "to": "ch03-s2-p027-030"
@@ -11713,6 +12133,12 @@
  },
  {
   "term": "television",
+  "word": "screen",
+  "from": "ch07-s2-p051-052",
+  "to": "ch16-s4-p004-008"
+ },
+ {
+  "term": "television",
   "word": "monitor",
   "from": "ch07-s2-p054-054",
   "to": "ch06-s1-p023-023"
@@ -11780,6 +12206,12 @@
  {
   "term": "Temuir",
   "word": "Temuir",
+  "from": "ch13-s4-p002-002",
+  "to": "ch16-s1-p017-017"
+ },
+ {
+  "term": "Temuir",
+  "word": "Temuir",
   "from": "ch16-s1-p017-017",
   "to": "ch03-s2-p002-004"
  },
@@ -11812,6 +12244,12 @@
   "word": "Tom",
   "from": "ch05-s4-p001-003",
   "to": "ch07-s2-p033-035"
+ },
+ {
+  "term": "Tom",
+  "word": "Tom",
+  "from": "ch05-s4-p012-016",
+  "to": "ch05-s4-p001-003"
  },
  {
   "term": "Tom",
@@ -11860,6 +12298,12 @@
   "word": "Tom",
   "from": "ch07-s2-p047-047",
   "to": "ch07-s2-p054-054"
+ },
+ {
+  "term": "Tom",
+  "word": "Tom",
+  "from": "ch07-s2-p048-048",
+  "to": "ch07-s2-p053-053"
  },
  {
   "term": "Tom",
@@ -12058,6 +12502,12 @@
   "word": "tunnel",
   "from": "ch04-s2-p047-048",
   "to": "ch07-s1-p064-064"
+ },
+ {
+  "term": "tunnel",
+  "word": "tunnel",
+  "from": "ch07-s1-p064-064",
+  "to": "ch07-s1-p040-041"
  },
  {
   "term": "tunnel",
@@ -12332,6 +12782,12 @@
  {
   "term": "village",
   "word": "Village",
+  "from": "ch04-s1-p001-001",
+  "to": "ch04-s2-p018-019"
+ },
+ {
+  "term": "village",
+  "word": "Village",
   "from": "ch04-s2-p018-019",
   "to": "ch11-s2-p031-035"
  },
@@ -12412,6 +12868,12 @@
   "word": "voice",
   "from": "ch02-s2-p034-036",
   "to": "pr-s1-p019-023"
+ },
+ {
+  "term": "voice",
+  "word": "voice",
+  "from": "ch02-s3-p003-007",
+  "to": "ch03-s7-p004-008"
  },
  {
   "term": "voice",
@@ -12792,6 +13254,12 @@
   "to": "ch03-s1-p035-035"
  },
  {
+  "term": "why",
+  "word": "why",
+  "from": "ch03-s8-p025-025",
+  "to": "ch01-s2-p001-003"
+ },
+ {
   "term": "window",
   "word": "window",
   "from": "ch01-s1-p003-003",
@@ -13166,6 +13634,12 @@
  {
   "term": "word",
   "word": "word",
+  "from": "ch11-s1-p000-004",
+  "to": "ch03-s5-p019-023"
+ },
+ {
+  "term": "word",
+  "word": "word",
   "from": "ch11-s1-p005-007",
   "to": "ep-s2-p002-003"
  },
@@ -13177,9 +13651,21 @@
  },
  {
   "term": "word",
+  "word": "word",
+  "from": "ch11-s2-p054-054",
+  "to": "ch10-s8-p013-015"
+ },
+ {
+  "term": "word",
   "word": "words",
   "from": "ch11-s3-p026-029",
   "to": "ep-s2-p002-003"
+ },
+ {
+  "term": "word",
+  "word": "words",
+  "from": "ch11-s3-p040-041",
+  "to": "ch11-s2-p054-054"
  },
  {
   "term": "word",
