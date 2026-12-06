@@ -1585,5 +1585,116 @@
    "thieves"
   ],
   "see": []
+ },
+ {
+  "term": "drink",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "drinks",
+   "drank",
+   "drinking",
+   "drunk"
+  ],
+  "see": []
+ },
+ {
+  "term": "help",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "helped",
+   "helping",
+   "helps"
+  ],
+  "see": []
+ },
+ {
+  "term": "meat",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "meats"
+  ],
+  "see": []
+ },
+ {
+  "term": "lips",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "lip"
+  ],
+  "see": []
+ },
+ {
+  "term": "door",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "doors",
+   "doorway"
+  ],
+  "see": []
+ },
+ {
+  "term": "enemy",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "enemies"
+  ],
+  "see": []
+ },
+ {
+  "term": "hunt",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "hunting",
+   "hunted",
+   "hunter",
+   "hunters",
+   "hunts"
+  ],
+  "see": []
+ },
+ {
+  "term": "human",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "humans",
+   "humanity"
+  ],
+  "see": []
+ },
+ {
+  "term": "image",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "images"
+  ],
+  "see": []
+ },
+ {
+  "term": "hand",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "hands"
+  ],
+  "see": []
  }
 ]
