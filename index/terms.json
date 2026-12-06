@@ -439,7 +439,10 @@
   "gloss": "",
   "source": "",
   "variants": [
-   "mirrors"
+   "mirrors",
+   "reflection",
+   "reflections",
+   "reflected"
   ],
   "see": []
  },
@@ -594,6 +597,666 @@
   "variants": [],
   "see": [
    "star"
+  ]
+ },
+ {
+  "term": "light",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "lights",
+   "lit"
+  ],
+  "see": [
+   "moon",
+   "star"
+  ]
+ },
+ {
+  "term": "death",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "dead",
+   "die",
+   "died",
+   "dying"
+  ],
+  "see": [
+   "soul"
+  ]
+ },
+ {
+  "term": "mind",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "minds"
+  ],
+  "see": [
+   "schizophrenia",
+   "dream"
+  ]
+ },
+ {
+  "term": "music",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "song",
+   "songs",
+   "sang",
+   "sing",
+   "singing"
+  ],
+  "see": [
+   "drum"
+  ]
+ },
+ {
+  "term": "drum",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "drums",
+   "drumming",
+   "drummer"
+  ],
+  "see": [
+   "music"
+  ]
+ },
+ {
+  "term": "fire",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "fires",
+   "flame",
+   "flames"
+  ],
+  "see": []
+ },
+ {
+  "term": "forest",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "forests",
+   "woods",
+   "trees"
+  ],
+  "see": [
+   "Leth Forest"
+  ]
+ },
+ {
+  "term": "book",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "books"
+  ],
+  "see": [
+   "Book of Night"
+  ]
+ },
+ {
+  "term": "mother",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "mothers",
+   "Mom",
+   "mom",
+   "Mama",
+   "mama"
+  ],
+  "see": [
+   "father"
+  ]
+ },
+ {
+  "term": "father",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "fathers",
+   "Dad",
+   "dad"
+  ],
+  "see": [
+   "mother"
+  ]
+ },
+ {
+  "term": "wolf",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "wolves"
+  ],
+  "see": []
+ },
+ {
+  "term": "soul",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "souls"
+  ],
+  "see": [
+   "death"
+  ]
+ },
+ {
+  "term": "heaven",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "heavens",
+   "Heaven",
+   "angel",
+   "angels",
+   "paradise",
+   "Paradise"
+  ],
+  "see": [
+   "god"
+  ]
+ },
+ {
+  "term": "blood",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "bloody"
+  ],
+  "see": []
+ },
+ {
+  "term": "night",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "nights"
+  ],
+  "see": [
+   "moon",
+   "dream"
+  ]
+ },
+ {
+  "term": "window",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "windows"
+  ],
+  "see": [
+   "mirror",
+   "eye"
+  ]
+ },
+ {
+  "term": "sleep",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "asleep",
+   "sleeping",
+   "slept"
+  ],
+  "see": [
+   "dream"
+  ]
+ },
+ {
+  "term": "silence",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "silent"
+  ],
+  "see": []
+ },
+ {
+  "term": "voice",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "voices"
+  ],
+  "see": [
+   "schizophrenia"
+  ]
+ },
+ {
+  "term": "gold",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "golden"
+  ],
+  "see": []
+ },
+ {
+  "term": "sun",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "sunlight",
+   "sunshine"
+  ],
+  "see": [
+   "moon"
+  ]
+ },
+ {
+  "term": "illusion",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "illusions"
+  ],
+  "see": [
+   "mirror",
+   "mask"
+  ]
+ },
+ {
+  "term": "spider",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "spiders",
+   "web"
+  ],
+  "see": []
+ },
+ {
+  "term": "hospital",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "coma",
+   "nurse",
+   "doctor"
+  ],
+  "see": []
+ },
+ {
+  "term": "television",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "TV"
+  ],
+  "see": []
+ },
+ {
+  "term": "quark",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "quarks"
+  ],
+  "see": [
+   "photon"
+  ]
+ },
+ {
+  "term": "twin",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "twins"
+  ],
+  "see": [
+   "mirror"
+  ]
+ },
+ {
+  "term": "sign",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "signs",
+   "symbol",
+   "symbols",
+   "symbolizes"
+  ],
+  "see": [
+   "message",
+   "word"
+  ]
+ },
+ {
+  "term": "message",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "messages"
+  ],
+  "see": [
+   "sign"
+  ]
+ },
+ {
+  "term": "word",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "words",
+   "language"
+  ],
+  "see": [
+   "sign",
+   "name"
+  ]
+ },
+ {
+  "term": "name",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "names",
+   "named"
+  ],
+  "see": [
+   "word"
+  ]
+ },
+ {
+  "term": "universe",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "universes"
+  ],
+  "see": [
+   "Ea"
+  ]
+ },
+ {
+  "term": "witch",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "witches",
+   "cult",
+   "cults"
+  ],
+  "see": [
+   "god"
+  ]
+ },
+ {
+  "term": "church",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "churches",
+   "faith"
+  ],
+  "see": [
+   "god",
+   "heaven"
+  ]
+ },
+ {
+  "term": "eternity",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "eternal",
+   "forever"
+  ],
+  "see": [
+   "death"
+  ]
+ },
+ {
+  "term": "creation",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "created",
+   "creator"
+  ],
+  "see": [
+   "god"
+  ]
+ },
+ {
+  "term": "giant",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "giants"
+  ],
+  "see": []
+ },
+ {
+  "term": "dog",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "dogs",
+   "hot dog"
+  ],
+  "see": [
+   "wolf"
+  ]
+ },
+ {
+  "term": "truth",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "truths"
+  ],
+  "see": [
+   "illusion"
+  ]
+ },
+ {
+  "term": "blue",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [],
+  "see": [
+   "Stella"
+  ]
+ },
+ {
+  "term": "food",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "eat",
+   "eating",
+   "eaten",
+   "hunger",
+   "hungry",
+   "belly"
+  ],
+  "see": []
+ },
+ {
+  "term": "water",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "waters"
+  ],
+  "see": [
+   "sea"
+  ]
+ },
+ {
+  "term": "village",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "villages",
+   "villagers"
+  ],
+  "see": []
+ },
+ {
+  "term": "green",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "ancient",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "ancients"
+  ],
+  "see": []
+ },
+ {
+  "term": "Temuir",
+  "kind": "place",
+  "gloss": "",
+  "source": "",
+  "variants": [],
+  "see": [
+   "Tuoath"
+  ]
+ },
+ {
+  "term": "drug",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "drugs"
+  ],
+  "see": [
+   "ether"
+  ]
+ },
+ {
+  "term": "flower",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "flowers"
+  ],
+  "see": []
+ },
+ {
+  "term": "darkness",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "dark"
+  ],
+  "see": [
+   "night",
+   "shadow"
+  ]
+ },
+ {
+  "term": "brother",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "brothers"
+  ],
+  "see": []
+ },
+ {
+  "term": "daughter",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "daughters"
+  ],
+  "see": [
+   "mother"
+  ]
+ },
+ {
+  "term": "ghost",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "ghosts",
+   "ghostly",
+   "haunted",
+   "haunt",
+   "haunts"
+  ],
+  "see": [
+   "death",
+   "shadow"
+  ]
+ },
+ {
+  "term": "Syzvuravni",
+  "kind": "name",
+  "gloss": "The ice queen who keeps Morris in a paradise in the cave (XII).",
+  "source": "",
+  "variants": [],
+  "see": [
+   "heaven"
   ]
  }
 ]

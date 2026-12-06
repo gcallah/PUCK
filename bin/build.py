@@ -36,9 +36,9 @@ ROWS, COLS = 6, 3
 # Pages live in pages/ as chCC-sS-pAAA-BBB.md: chapter CC, section S, body paragraphs
 # AAA..BBB (counted from 0 as in structure/scenes.json). Make one with
 #   python3 bin/new_page.py <unit slug> <section> <first> <last>
-# Header lines (source:, chapter:, optional bg:, mood:, tint:) then '---' then the text.
+# Header lines (source:, layer:, link:..., optional bg:, mood:, tint:, pos:) then '---' then the text.
 # bg is an image in graphics/bg/ (credited in graphics/bg/SOURCES.md); mood is a CSS
-# filter for it and tint a colour multiplied over it.
+# filter for it, tint a colour multiplied over it, pos its CSS background-position.
 ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X",
          "XI", "XII", "XIII", "XIV", "XV", "XVI", "XVII", "XVIII"]
 
@@ -272,7 +272,10 @@ def read_page(path):
 def term_search(term):
     """The same matcher build_index.py uses, so a link lands on the word that was indexed."""
     from build_index import search_all
-    terms = json.loads((ROOT / "index" / "terms.json").read_text(encoding="utf-8"))
+    global _TERMS
+    if "_TERMS" not in globals():
+        _TERMS = json.loads((ROOT / "index" / "terms.json").read_text(encoding="utf-8"))
+    terms = _TERMS
     entry = next((e for e in terms if e["term"] == term), {"term": term, "kind": "motif"})
     return lambda text: next(iter(search_all(entry, text, terms)), None)
 
@@ -325,7 +328,10 @@ def render_paragraphs(paras, links):
     for i, p in enumerate(paras):
         html_, pos = "", 0
         for a, b, target in sorted(spans[i]):
-            html_ += esc(p[pos:a]) + f'<a class="sign" href="{target}.html">{esc(p[a:b])}</a>'
+            if target.startswith("http"):     # a rare way out, into another of the author's novels
+                html_ += esc(p[pos:a]) + f'<a class="sign far" href="{html.escape(target)}">{esc(p[a:b])}</a>'
+            else:
+                html_ += esc(p[pos:a]) + f'<a class="sign" href="{target}.html">{esc(p[a:b])}</a>'
             pos = b
         html_ += esc(p[pos:])
         out.append("<p>" + html_.replace("\n", "<br>\n") + "</p>")
@@ -336,7 +342,7 @@ def fragment_page(page):
     backdrop = ""
     if page.get("bg"):
         backdrop = (f'<div class="backdrop" aria-hidden="true" style="background-image: url(../bg/{page["bg"]}); '
-                    f'filter: {page.get("mood") or "none"};"></div>'
+                    f'filter: {page.get("mood") or "none"}; background-position: {page.get("pos") or "center"};"></div>'
                     f'<div class="backdrop-tint" aria-hidden="true" style="background: {page.get("tint", "transparent")};"></div>')
     body = render_paragraphs(page["paras"], page["links"])
     return f"""<!doctype html>

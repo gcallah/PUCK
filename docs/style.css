@@ -14,6 +14,8 @@
   --cell-glow: rgba(255, 240, 200, .16);
   --sign: #ffd24a;                          /* linked words: bright gold */
   --sign-glow: rgba(255, 210, 74, .55);
+  --sign-far: #a8ecff;                      /* links out to Model Wars: ice blue */
+  --sign-far-glow: rgba(168, 236, 255, .55);
   --fragment-panel: rgba(29, 18, 32, .82);   /* ink, letting the painting breathe through */
   --between-1: #e9b52c;
   --between-2: #e0702a;
@@ -210,6 +212,11 @@ body {
   text-underline-offset: .18em;
   text-shadow: 0 0 .45em var(--sign-glow), 0 0 1.2em var(--sign-glow);
   transition: color .3s, text-shadow .3s;
+}
+/* a rare way out of the maze, into another of the author's novels: an icier glow */
+.fragment-text a.sign.far {
+  --sign: var(--sign-far);
+  --sign-glow: var(--sign-far-glow);
 }
 .fragment-text a.sign:hover, .fragment-text a.sign:focus-visible {
   color: #fff7d6;

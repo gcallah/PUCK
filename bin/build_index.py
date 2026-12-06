@@ -44,7 +44,16 @@ def paragraphs():
                 i += 1
 
 
+from functools import lru_cache
+
+
 def pattern(entry):
+    return _pattern(entry["term"], tuple(entry.get("variants", [])), entry.get("kind"))
+
+
+@lru_cache(maxsize=None)
+def _pattern(term, variants, kind):
+    entry = {"term": term, "variants": list(variants), "kind": kind}
     forms = [entry["term"]] + entry.get("variants", [])
     alts = "|".join(re.escape(f) for f in sorted(forms, key=len, reverse=True))
     flags = 0 if entry.get("kind") in {"name", "place", "people"} else re.I
@@ -55,13 +64,18 @@ def forms(entry):
     return [entry["term"]] + entry.get("variants", [])
 
 
+_LONGER = {}
+
+
 def search_all(entry, text, terms):
     """Matches of entry in text, skipping those inside a longer indexed term
     (so 'star' does not match the Star of 'Death Star')."""
     rx = pattern(entry)
-    longer = [pattern(e) for e in terms
-              if e is not entry and any(rx.search(f) and len(f) > len(m) for f in forms(e)
-                                        for m in forms(entry))]
+    if entry["term"] not in _LONGER:
+        _LONGER[entry["term"]] = [pattern(e) for e in terms
+                                  if e is not entry and any(rx.search(f) and len(f) > len(m)
+                                                            for f in forms(e) for m in forms(entry))]
+    longer = _LONGER[entry["term"]]
     covers = [m.span() for p in longer for m in p.finditer(text)]
     return [m for m in rx.finditer(text)
             if not any(a <= m.start() and m.end() <= b for a, b in covers)]

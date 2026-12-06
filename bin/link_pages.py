@@ -3,16 +3,20 @@
 
     python3 bin/link_pages.py [--layer N] [--per-page K] [--seed S] [--dry-run]
 
-For every page in pages/ at layer N (default: the deepest layer that has no links
-yet) that has no links, find terms from index/terms.json that occur in its text.
-For up to K of them (default 4), pick another place in the novel that *happens* to
-contain the same term (chance decides: it may be far away, or the next paragraph),
-excerpt it as a new page at layer N+1 (no links of its own yet), and add a line
+For every page in pages/ at layer N (default: the shallowest layer with unlinked
+pages) that has fewer links than its quota (--per-page, fewer on short pages, at
+least 2), find terms from index/terms.json that occur in its text. For each, pick
+another place in the novel that *happens* to contain the same term: chance decides
+whether it is far away, in the same chapter (--near), or the next paragraph; and
+sometimes (--loop) it is a page that already exists, so links run backwards and
+form loops. A new place is excerpted as a new page at layer N+1 (no links of its
+own yet). Each link is a line
 
     link: <term> -> <page name>
 
-to the source page's header. build.py turns the first occurrence of the term in
-the page into a link. Run it again to grow the next layer.
+in the source page's header. build.py turns the first occurrence of the term in
+the page into a link. Re-running tops pages up; run it again to grow the next layer.
+Every page also leads back to the mandala, so no loop is ever a trap.
 """
 import argparse
 import json
@@ -62,47 +66,85 @@ def add_links(path, links):
     path.write_text(head + "\n---\n" + text, encoding="utf-8")
 
 
+def quota(page, per_page, density):
+    """How many links a page should carry: per_page, fewer on short pages, never under 2."""
+    return max(2, min(per_page, words(page["paras"]) // density))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[1])
-    ap.add_argument("--layer", type=int)
-    ap.add_argument("--per-page", type=int, default=4)
+    ap.add_argument("--layer", type=int, help="layer to link (default: shallowest with unlinked pages)")
+    ap.add_argument("--per-page", type=int, default=8, help="most links on one page")
+    ap.add_argument("--density", type=int, default=30, help="at most one link per this many words")
+    ap.add_argument("--loop", type=float, default=0.3,
+                    help="chance a link goes to a page that already exists (back links, loops)")
+    ap.add_argument("--near", type=float, default=0.25,
+                    help="chance a link stays within the same chapter")
+    ap.add_argument("--far", type=float, default=0.02,
+                    help="chance a link leaves the maze for a passage in the Model Wars novel")
     ap.add_argument("--seed", type=int, default=1990)
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
     rng = random.Random(args.seed)
 
     pages = [read_page(p) for p in sorted(PAGES.glob("*.md"))]
-    todo_layers = sorted({p["layer"] for p in pages if not p["links"]})
-    layer = args.layer if args.layer is not None else (todo_layers[0] if todo_layers else None)
-    sources = [p for p in pages if p["layer"] == layer and not p["links"]]
+    if args.layer is not None:
+        layer = args.layer
+    else:
+        todo = sorted({p["layer"] for p in pages if not p["links"]})
+        if not todo:
+            sys.exit("nothing to link")
+        layer = todo[0]
+    # pages at this layer that are below their quota (so re-running tops pages up)
+    sources = [p for p in pages if p["layer"] == layer
+               and len(p["links"]) < quota(p, args.per_page, args.density)]
     if not sources:
-        sys.exit("nothing to link")
+        sys.exit(f"layer {layer}: every page has its links")
     held = covered(pages)
     slugs = unit_slugs()
     made = 0
 
     for page in sources:
         text = "\n\n".join(page["paras"])
-        found = [e for e in TERMS if search_all(e, text, TERMS)]
+        have_terms = {t for t, _ in page["links"]}
+        have_targets = {n for _, n in page["links"]}
+        found = [e for e in TERMS if e["term"] not in have_terms and search_all(e, text, TERMS)]
         # prefer motifs and coined words over names, then rarer terms; vary the rest by chance
         found.sort(key=lambda e: (KIND_RANK.get(e["kind"], 3), len(OCC[e["term"]]), rng.random()))
         m = re.match(r"(.+)#(\d+):(\d+)-(\d+)$", page["source"])
-        own = {(m.group(1), m.group(2), i) for i in range(int(m.group(3)), int(m.group(4)) + 1)}
+        own_unit = m.group(1)
+        own = {(own_unit, m.group(2), i) for i in range(int(m.group(3)), int(m.group(4)) + 1)}
+        want = quota(page, args.per_page, args.density) - len(page["links"])
         links = []
         for e in found:
-            if len(links) == args.per_page:
+            if len(links) == want:
                 break
+            if args.far and rng.random() < args.far and not any(t.startswith("http") for _, t in page["links"] + links):
+                from model_wars import far_link
+                url = far_link(e, TERMS, rng)
+                if url:
+                    links.append((e["term"], url))
+                    continue
             places = []
             for loc in OCC[e["term"]]:
                 lm = re.match(r"(.+)#(\d+):(\d+)$", loc)
                 if not lm or lm.group(1) in SKIP_UNITS or lm.group(1) not in slugs:
                     continue
                 key = (lm.group(1), lm.group(2), int(lm.group(3)))
-                if key not in own:
+                if key not in own and held.get(key) not in have_targets:
                     places.append(key)
             if not places:
                 continue
-            slug, sec, i = rng.choice(places)
+            existing = [k for k in places if k in held and held[k] != page["name"]]
+            near = [k for k in places if k[0] == own_unit]
+            r = rng.random()
+            if existing and r < args.loop:
+                pool = existing
+            elif near and r < args.loop + args.near:
+                pool = near
+            else:
+                pool = places
+            slug, sec, i = rng.choice(pool)
             if (slug, sec, i) in held:                      # already on a page: link to it
                 target = held[(slug, sec, i)]
             else:
@@ -118,12 +160,16 @@ def main():
                 for j in range(i, last + 1):
                     held[(slug, sec, j)] = target
                 made += 1
-            if target != page["name"] and target not in [t for _, t in links]:
+            if target != page["name"] and target not in have_targets:
                 links.append((e["term"], target))
-        print(f"{page['name']}: " + "; ".join(f"{t} -> {n}" for t, n in links))
+                have_targets.add(target)
+        print(f"{page['name']}: +{len(links)} " + "; ".join(f"{t} -> {n}" for t, n in links))
+        page["links"] += links
         if links and not args.dry_run:
             add_links(PAGES / f"{page['name']}.md", links)
-    print(f"layer {layer} -> {layer + 1}: {made} new pages")
+    thin = [p["name"] for p in pages if p["layer"] == layer and len(p["links"]) < 2]
+    print(f"layer {layer} -> {layer + 1}: {made} new pages"
+          + (f"; fewer than 2 ways on from: {', '.join(thin)}" if thin else ""))
 
 
 if __name__ == "__main__":
