@@ -26,26 +26,36 @@
     };
     document.body.classList.add("has-regions");
     const go = (x, y) => { const c = cellAt(x, y); if (c.href) location.href = c.href; };
-    // mouse: an ordinary click
+    // touch (iPad, phones): Safari only sends "click" for taps on things it thinks
+    // are clickable, so watch the touch itself, with touch events, which every iOS
+    // version has: one finger down and up again quickly, having barely moved, is a
+    // tap anywhere on the poster; a drag, a scroll, or a pinch is not
+    const near = (a, x, y) => Math.abs(x - a.x) < 12 && Math.abs(y - a.y) < 12;
+    let tap = null, lastTouch = -1e9;
+    addEventListener("touchstart", e => {
+      lastTouch = Date.now();
+      const t = e.touches[0];
+      tap = e.touches.length === 1 && !(e.target.closest && e.target.closest("a"))
+          ? { x: t.clientX, y: t.clientY, at: Date.now() } : null;
+    }, { passive: true });
+    addEventListener("touchmove", e => {
+      const t = e.touches[0];
+      if (tap && (e.touches.length > 1 || !near(tap, t.clientX, t.clientY))) tap = null;
+    }, { passive: true });
+    addEventListener("touchend", e => {
+      lastTouch = Date.now();
+      const d = tap, t = e.changedTouches[0]; tap = null;
+      if (d && near(d, t.clientX, t.clientY) && Date.now() - d.at < 700) {
+        e.preventDefault();                       // no ghost click after it
+        go(t.clientX, t.clientY);
+      }
+    }, { passive: false });
+    addEventListener("touchcancel", () => { tap = null; });
+    // mouse: an ordinary click (ignoring the click a browser may add after a touch)
     addEventListener("click", e => {
-      if (e.target.closest("a") || e.pointerType === "touch" || e.pointerType === "pen") return;
+      if ((e.target.closest && e.target.closest("a")) || Date.now() - lastTouch < 800) return;
       go(e.clientX, e.clientY);
     });
-    // touch (iPad, phones): Safari only sends "click" for taps on things it thinks
-    // are clickable, so watch the tap itself: a quick touch that barely moved is a
-    // tap anywhere on the poster; a drag or a scroll is not
-    let down = null;
-    addEventListener("pointerdown", e => {
-      down = e.pointerType === "mouse" || e.target.closest("a") ? null
-           : { x: e.clientX, y: e.clientY, t: e.timeStamp, id: e.pointerId };
-    });
-    addEventListener("pointerup", e => {
-      const d = down; down = null;
-      if (!d || e.pointerId !== d.id) return;
-      if (Math.hypot(e.clientX - d.x, e.clientY - d.y) < 12 && e.timeStamp - d.t < 600) go(e.clientX, e.clientY);
-    });
-    addEventListener("pointercancel", () => { down = null; });
-    addEventListener("scroll", () => { down = null; }, { passive: true });
     // the glow over the cell under the mouse; never for touch, where Safari would
     // treat a tap that changes the page as a hover rather than a tap
     addEventListener("pointermove", e => {
