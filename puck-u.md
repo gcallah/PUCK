@@ -1,0 +1,22 @@
+title: PUCK U
+subtitle: Puck University: an orientation, for those who want one
+---
+*PUCK* is a novel by Gene Callahan, written in 1990. You will not find it here as a book. The book has been broken.
+
+## The fracture
+
+The novel has been smashed into fragments: a paragraph, a few paragraphs, a scene. They are not laid out in the order the book tells them, nor in the order in which things happen. In time, new pieces, ones that were never in the book, will turn up among them.
+
+## The web
+
+In each fragment some words glow gold. These are signs. Follow one and it takes you to another fragment where the same word, name, or image appears. That might be a different chapter, a different life, or simply the next paragraph. The links follow meaning, not time: a moon leads to another moon, a mirror to another mirror, a name to the next place it is spoken. Some of these connections run deep and some are pure coincidence. Telling the two apart is part of the game.
+
+There are no levels here, no first page and no last. It is one web, and you can enter it anywhere. Paths sometimes loop back on themselves, but a loop always has another way out, and the mandala is always one step away.
+
+## Ways in
+
+Click anywhere on the poster. It is divided into eighteen regions, one for each of the novel's chapters. Each region opens a fragment of its chapter, chosen afresh on every visit, so you will rarely come in through the same door twice.
+
+## The work
+
+Read, follow, wander. As you go, try to work out where each fragment belongs in the story: who these people are, what came before, and what comes after. The plot is in here, scattered. Putting its chronology back together is up to you.

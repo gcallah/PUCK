@@ -82,7 +82,7 @@ body {
 
 .presenter, .epigraph, .billing { position: relative; }
 /* a soft ink halo keeps the pale lettering legible whichever colour pulses past */
-.presenter, .epigraph, .billing span, .begin {
+.presenter, .epigraph, .billing span, .begin, .puck-u a {
   text-shadow: 0 0 2px rgba(29, 18, 32, .9), 0 0 8px rgba(29, 18, 32, .75);
 }
 .presenter {
@@ -164,6 +164,10 @@ body {
   color: var(--paper);
 }
 
+/* the way to PUCK U, just under "click anywhere to begin" */
+.puck-u { position: relative; margin: 0 0 .3rem; font: .8rem var(--font-caps); letter-spacing: .3em; }
+.puck-u a { color: var(--sign); text-decoration: none; }
+.puck-u a:hover, .puck-u a:focus-visible { color: #fff7d6; text-decoration: underline 1px; text-underline-offset: .2em; }
 .begin {
   position: relative;
   margin: .6rem 0 .3rem;
@@ -207,6 +211,15 @@ body {
   font: 1.15rem/1.65 var(--font-text);
 }
 .fragment-text p { margin: 0 0 .9em; }
+
+/* PUCK U: the optional orientation page */
+.puck-u-text h1, .puck-u-text h2 { font-family: var(--font-caps); font-weight: normal; color: var(--gold); }
+.puck-u-text h1 { margin: 0; font-size: 2.2rem; letter-spacing: .12em; text-align: center; }
+.puck-u-text .subtitle { margin: .2rem 0 1.6rem; text-align: center; font-style: italic; opacity: .85; }
+.puck-u-text h2 { margin: 1.5rem 0 .5rem; font-size: 1.15rem; letter-spacing: .14em; text-transform: uppercase; }
+.puck-u-text em { padding-right: .15em; }
+.puck-u-text a.author { color: var(--sign); text-decoration: none; }
+.puck-u-text a.author:hover { text-decoration: underline; }
 
 /* signs: words that lead elsewhere in the maze. Bright, not bold. */
 .fragment-text a.sign {

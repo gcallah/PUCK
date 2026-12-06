@@ -179,6 +179,7 @@ def index_page():
   <blockquote class="epigraph">{esc(quote)}<cite>{esc(cite)}</cite></blockquote>
   <p class="billing"><span>an interactive novel by</span> <a href="{AUTHOR_URL}">{esc(AUTHOR)}</a></p>
   <p class="begin">Click anywhere to begin</p>
+  <p class="puck-u"><a href="puck-u.html">PUCK U</a></p>
 </main>
 <footer class="colophon">{esc(FOOTER)}</footer>
 <div class="cell-glow" aria-hidden="true"></div>
@@ -348,6 +349,45 @@ def fragment_page(page):
 """
 
 
+def puck_u_page():
+    """PUCK U (Puck University): an optional orientation, from puck-u.md, linked
+    from the home page under "Click anywhere to begin"."""
+    head, body = (ROOT / "puck-u.md").read_text(encoding="utf-8").split("\n---\n", 1)
+    meta = dict(line.split(": ", 1) for line in head.splitlines() if ": " in line)
+    out = []
+    for b in re.split(r"\n\s*\n", body.strip()):
+        if b.startswith("## "):
+            out.append(f"<h2>{esc(b[3:])}</h2>")
+        else:
+            t = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", esc(b))
+            t = t.replace(AUTHOR, f'<a class="author" href="{AUTHOR_URL}">{AUTHOR}</a>')
+            out.append(f"<p>{t}</p>")
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(meta["title"])}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{FONTS_URL}">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="fragment-page puck-u-page">
+<main class="poster fragment">
+  {"".join(frame_corner(c) for c in ("tl", "tr", "bl", "br"))}
+  <article class="fragment-text puck-u-text">
+    <h1>{esc(meta["title"])}</h1>
+    <p class="subtitle">{esc(meta["subtitle"])}</p>
+    {chr(10).join(out)}
+  </article>
+  <p class="return"><a href="index.html">✦ return to the mandala ✦</a></p>
+</main>
+</body>
+</html>
+"""
+
+
 def main():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -370,6 +410,7 @@ def main():
         "// chapter n's ways in, and trip.js picks one at random on each visit\n"
         f"window.PUCK_GRID = {json.dumps({'rows': ROWS, 'cols': COLS, 'cells': cells})};\n", encoding="utf-8")
     (OUT / "index.html").write_text(index_page(), encoding="utf-8")
+    (OUT / "puck-u.html").write_text(puck_u_page(), encoding="utf-8")
     for f in STATIC:
         shutil.copy(ROOT / f, OUT / f)
     (OUT / ".nojekyll").write_text("")
