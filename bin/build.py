@@ -648,6 +648,7 @@ def puck_u_page():
             out.append(f"<h2>{esc(b[3:])}</h2>")
         else:
             t = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", esc(b))
+            t = GLOSS_LINK.sub(r'<a class="sign" href="\2">\1</a>', t)   # [words](url) out to other projects
             t = t.replace(AUTHOR, f'<a class="author" href="{AUTHOR_URL}">{AUTHOR}</a>')
             out.append(f"<p>{t}</p>")
     return f"""<!doctype html>
