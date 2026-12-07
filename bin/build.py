@@ -190,7 +190,7 @@ def index_page():
     {mandala_svg()}
   </div>
   <blockquote class="epigraph">{esc(quote)}<cite>{esc(cite)}</cite></blockquote>
-  <p class="billing"><span>an interactive novel by</span> <a href="{AUTHOR_URL}">{esc(AUTHOR)}</a></p>
+  <p class="billing"><span>a semiotic web by</span> <a href="{AUTHOR_URL}">{esc(AUTHOR)}</a></p>
   <p class="begin">Click anywhere to begin</p>
   <p class="puck-u"><span class="star">✦</span><a href="puck-u.html">PUCK U</a><span class="star">✦</span><a href="quiz.html">Take the Quiz</a><span class="star">✦</span></p>
 </main>
@@ -472,7 +472,7 @@ def render_paragraphs(paras, links, page_name=None):
 
 
 SITE_URL = "https://gcallah.github.io/PUCK/"
-SHARE_BLURB = ("An interactive novel by Gene Callahan: a web of fragments, linked by signs, "
+SHARE_BLURB = ("A semiotic web by Gene Callahan: fragments of a novel, linked by signs, "
                "that can be entered anywhere.")
 
 
@@ -494,7 +494,7 @@ def share_tags(doc, path, desc=SHARE_BLURB):
             f'<meta property="og:image" content="{SITE_URL}og-card.png">\n'
             f'<meta property="og:image:width" content="1200">\n'
             f'<meta property="og:image:height" content="630">\n'
-            f'<meta property="og:image:alt" content="PUCK, an interactive novel by Gene Callahan: '
+            f'<meta property="og:image:alt" content="PUCK, a semiotic web by Gene Callahan: '
             f'the rainbow title beside a flaming mandala on psychedelic ripples">\n'
             f'<meta name="twitter:card" content="summary_large_image">\n')
     return doc.replace("</title>\n", "</title>\n" + tags, 1)

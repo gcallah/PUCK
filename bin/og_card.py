@@ -40,7 +40,7 @@ PAGE = f"""<!doctype html>
   <div class="left">
     <p class="presenter">{b.esc(b.PRESENTER)}</p>
     <svg class="title" viewBox="0 10 1000 395" role="img" aria-label="PUCK">{b.YARN_TITLE}</svg>
-    <p class="billing"><span>an interactive novel by</span> {b.esc(b.AUTHOR)}</p>
+    <p class="billing"><span>a semiotic web by</span> {b.esc(b.AUTHOR)}</p>
   </div>
   <div class="emblem">
     <canvas class="fractal" aria-hidden="true"></canvas>
