@@ -68,7 +68,7 @@ How do you decide those things in your own life? How have characters in this boo
 
 16) Given nerves of steel on the part of the average reader of this book, and a place of shelter for the average[^8] author of this book, do you feel it’s possible that this probable author will be located in what could conceivably be a potentially less dangerous position than any of the likely locations of Pakistani-English author Salamon Rushdie since the publication of Satanic Verses?
 
-17) What series starts with these numbers: 3160, 105? Syrially speaking, what is the next number? Calculate their median, their mean, and their standard deviation. Prove your results by deductio ab absurdum.
+17) What series starts with these numbers: 3160, 105? Syrially speaking, what is the next number? Calculate their median, their mean, and their [standard deviation](https://gcallah.github.io/statistics/DescribingInterval.html). Prove your results by deductio ab absurdum.
 
 18) How could you rate a romance, when, late in the night, cuckoo crying, moon halfway down, back in your bed in your home in your town in your mind you may have but dreamed it?
 

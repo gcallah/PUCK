@@ -746,6 +746,8 @@ def quiz_page(pages):
 
     def inline(t):
         t = esc(t)
+        # [text](https://...) links, e.g. to the author's other sites
+        t = re.sub(r"\[([^\]^][^\]]*)\]\((https?://[^)\s]+)\)", r'<a href="\2">\1</a>', t)
         return re.sub(r"\[\^(\d+)\]", r'<sup><a href="#note-\1" id="ref-\1">\1</a></sup>', t)
 
     # paragraphs, keeping a fenced code block whole
