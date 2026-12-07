@@ -66,6 +66,11 @@ HOME_EPIGRAPH = (
 )
 RING_TEXT = "gate gate pāragate pārasaṃgate bodhi svāhā om ✦ " * 2
 FOOTER = f"PUCK © 2003 {AUTHOR}. All rights reserved."  # plain text; linked in billing
+# the author's other fiction, linked from the title page's colophon (HTML)
+OTHER_FICTION = ('Other fiction by Gene Callahan: '
+                 '<a href="https://gcallah.github.io/ASongOfThePast/"><i>A Song of the Past</i></a> &middot; '
+                 '<a href="https://gcallah.github.io/ModelWarsPublic/"><i>Let Us Make Us a Name</i></a> &middot; '
+                 '<a href="https://gcallah.github.io/hambone/"><i>A Stiff-Necked People</i></a>')
 
 
 def petal(r1, r2, w, curl):
@@ -189,7 +194,7 @@ def index_page():
   <p class="begin">Click anywhere to begin</p>
   <p class="puck-u"><span class="star">✦</span><a href="puck-u.html">PUCK U</a><span class="star">✦</span><a href="quiz.html">Take the Quiz</a><span class="star">✦</span></p>
 </main>
-<footer class="colophon">{esc(FOOTER)}</footer>
+<footer class="colophon">{esc(FOOTER)}<br>{OTHER_FICTION}</footer>
 <div class="cell-glow" aria-hidden="true"></div>
 <script src="regions.js?v={SEARCH_V}"></script>
 <script src="trip.js?v={ASSET_V}"></script>
