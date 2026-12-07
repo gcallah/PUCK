@@ -165,7 +165,7 @@ body {
   color: var(--paper);
 }
 
-/* the way to PUCK U, just under "click anywhere to begin" */
+/* the way to PUCK U, just under "Click anywhere above to begin" */
 .puck-u { position: relative; margin: 0 0 .3rem; font: .8rem var(--font-caps); letter-spacing: .3em; }
 .puck-u a { color: var(--sign); text-decoration: none; }
 .puck-u .star { color: var(--gold); margin: 0 .6em; }

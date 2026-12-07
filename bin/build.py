@@ -191,7 +191,7 @@ def index_page():
   </div>
   <blockquote class="epigraph">{esc(quote)}<cite>{esc(cite)}</cite></blockquote>
   <p class="billing"><span>a semiotic web by</span> <a href="{AUTHOR_URL}">{esc(AUTHOR)}</a></p>
-  <p class="begin">Click anywhere to begin</p>
+  <p class="begin">Click anywhere above to begin</p>
   <p class="puck-u"><span class="star">✦</span><a href="puck-u.html">PUCK U</a><span class="star">✦</span><a href="quiz.html">Take the Quiz</a><span class="star">✦</span></p>
 </main>
 <footer class="colophon">{esc(FOOTER)}<br>{OTHER_FICTION}</footer>
@@ -639,7 +639,7 @@ def gloss_page(g):
 
 def puck_u_page():
     """PUCK U (Puck University): an optional orientation, from puck-u.md, linked
-    from the home page under "Click anywhere to begin"."""
+    from the home page under "Click anywhere above to begin"."""
     head, body = (ROOT / "puck-u.md").read_text(encoding="utf-8").split("\n---\n", 1)
     meta = dict(line.split(": ", 1) for line in head.splitlines() if ": " in line)
     out = []
