@@ -50,10 +50,10 @@ seangan a different fugue
 singing a different tune + Irish *seangán*, an ant; a fugue in music, and in psychiatry: wandering off and forgetting who you are.
 
 Yumir
-Ymir, the Norse frost giant from whose body the world was made + perhaps Maya *yum*, lord.
+Ymir, the Norse frost giant from whose body the world was made + yum.
 
 Chaax
-Chaac, the Maya god of rain + Yum Kaax, the Maya lord of maize and the wild.
+Chaac, the Maya god of rain + Yum Kaax, the Maya lord of maize and the wild + Corn Chex.
 
 Criest allmighty
 Irish *Críost*, Christ.
@@ -74,7 +74,7 @@ afterwarlds
 afterwards + afterworlds + war.
 
 parse-a-fione
-Persephone, Kore, carried off to the underworld + parse + perhaps Irish *fíon*, wine.
+Persephone, Kore, carried off to the underworld + parse + Irish *fíon*, wine.
 
 rise in the yeast
 rise in the east, as the sun does (and the Son) + the yeast that makes dough rise.
@@ -83,7 +83,7 @@ Marin–animals of Mellownesia
 marine animals + Marin County, California; Melanesia + mellow.
 
 circelatory
-circulatory + circle.
+circulatory + Circe, the Greek goddess known for her potions and spells.
 
 metasymbolibism
 metabolism + symbolism + meta-.
@@ -176,7 +176,7 @@ yolks on youb
 the joke's on you + yolks + Irish *ubh*, an egg.
 
 clog an aifrinnery
-Irish *clog an aifrinn*, the Mass bell + perhaps nunnery.
+Irish *clog an aifrinn*, the Mass bell + clog an artery.
 
 homa
 home + *homa*, the Vedic offering into fire.

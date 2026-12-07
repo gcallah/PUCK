@@ -344,7 +344,7 @@ body {
 /* a gloss: the word, large, and what it is made of */
 .gloss { text-align: center; padding: 2rem 0 1rem; }
 .fragment-text .gloss-word { font: 2.6rem/1.25 var(--font-billing); margin: 0 0 1.4rem;
-                             overflow-wrap: anywhere; }
+                             hyphens: manual; }
 .fragment-text .gloss-text { margin: 0 auto; max-width: 34rem; }
 .fragment-text .gloss-again { font-size: .8em; margin: 1.6rem 0 0; opacity: .85; }
 

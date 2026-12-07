@@ -435,6 +435,12 @@ def gloss_spans(paras, spans, page_name):
     return spans
 
 
+def soften(text):
+    """Soft hyphens every 8 letters in very long words (the thunderword and other run-ons),
+    so a narrow screen can break them, with a hyphen, instead of running off the edge."""
+    return re.sub(r"[^\W\d_]{20,}", lambda m: "\u00ad".join(re.findall(r".{1,8}", m.group())), text)
+
+
 def render_paragraphs(paras, links, page_name=None):
     """Paragraphs to HTML, turning the first occurrence of each linked term into a link,
     every mention of a major character into one too, and glossed words into links to
@@ -452,11 +458,47 @@ def render_paragraphs(paras, links, page_name=None):
             # sign and opens in the same tab, so the reader never knows they have left PUCK
             href = html.escape(target) if target.startswith("http") else f"{target}.html"
             id_ = f' id="{anchor[0]}"' if anchor else ""
-            html_ += esc(p[pos:a]) + f'<a class="sign" href="{href}"{id_}>{esc(p[a:b])}</a>'
+            html_ += soften(esc(p[pos:a])) + f'<a class="sign" href="{href}"{id_}>{soften(esc(p[a:b]))}</a>'
             pos = b
-        html_ += esc(p[pos:])
+        html_ += soften(esc(p[pos:]))
         out.append("<p>" + html_.replace("\n", "<br>\n") + "</p>")
     return "\n".join(out)
+
+
+SITE_URL = "https://gcallah.github.io/PUCK/"
+SHARE_BLURB = ("An interactive novel by Gene Callahan: a web of fragments, linked by signs, "
+               "that can be entered anywhere.")
+
+
+def share_tags(doc, path, desc=SHARE_BLURB):
+    """Add Open Graph and Twitter card tags, so a shared link shows the poster card.
+    The title is taken from the page's own <title>."""
+    title = re.search(r"<title>(.*?)</title>", doc).group(1)
+    desc = " ".join(desc.split())
+    if len(desc) > 200:
+        desc = desc[:197].rsplit(" ", 1)[0] + "…"
+    desc = html.escape(desc)
+    title = title.replace('"', "&quot;")
+    tags = (f'<meta name="description" content="{desc}">\n'
+            f'<meta property="og:type" content="website">\n'
+            f'<meta property="og:site_name" content="PUCK">\n'
+            f'<meta property="og:title" content="{title}">\n'
+            f'<meta property="og:description" content="{desc}">\n'
+            f'<meta property="og:url" content="{SITE_URL}{path}">\n'
+            f'<meta property="og:image" content="{SITE_URL}og-card.png">\n'
+            f'<meta property="og:image:width" content="1200">\n'
+            f'<meta property="og:image:height" content="630">\n'
+            f'<meta property="og:image:alt" content="PUCK, an interactive novel by Gene Callahan: '
+            f'the rainbow title beside a flaming mandala on psychedelic ripples">\n'
+            f'<meta name="twitter:card" content="summary_large_image">\n')
+    return doc.replace("</title>\n", "</title>\n" + tags, 1)
+
+
+def excerpt(paras):
+    """The opening words of a fragment, plain, for a shared link's description."""
+    text = re.sub(r"\[\^\d+\]", "", " ".join(paras))
+    text = re.sub(r"[*_]", "", text)
+    return text
 
 
 def fragment_page(page):
@@ -498,7 +540,7 @@ def gloss_inline(text):
 
 def gloss_page(g):
     """One gloss: the word, leading back to where it appears, and what it is made of."""
-    back = [f'<a class="sign" href="{n}.html#g-{g["slug"]}">{esc(g["word"])}</a>' for n in g["at"]]
+    back = [f'<a class="sign" href="{n}.html#g-{g["slug"]}">{soften(esc(g["word"]))}</a>' for n in g["at"]]
     again = ""
     if len(back) > 1:
         again = ('\n<p class="gloss-again">' + "It turns up again "
@@ -766,9 +808,9 @@ def main():
     NAME_HOMES.setdefault("Puck", []).append(f"../{DRIP_PAGE}")   # Puck's name sometimes leads there
     load_glosses(pages)
     for page in pages:
-        (OUT / "pages" / f"{page['name']}.html").write_text(fragment_page(page), encoding="utf-8")
+        (OUT / "pages" / f"{page['name']}.html").write_text(share_tags(fragment_page(page), f"pages/{page['name']}.html", excerpt(page["paras"])), encoding="utf-8")
     for g in GLOSSES:
-        (OUT / "pages" / f"gloss-{g['slug']}.html").write_text(gloss_page(g), encoding="utf-8")
+        (OUT / "pages" / f"gloss-{g['slug']}.html").write_text(share_tags(gloss_page(g), f"pages/gloss-{g['slug']}.html", f"{g['word']}: {g['text'].replace('*', '')}"), encoding="utf-8")
     for page, word in COLLISIONS:
         print(f"gloss not linked (already a sign) on {page}: {word}")
     if (ROOT / "graphics" / "bg").exists():
@@ -786,10 +828,10 @@ def main():
         f"window.PUCK_GRID = {json.dumps({'rows': ROWS, 'cols': COLS, 'cells': cells})};\n", encoding="utf-8")
     global SEARCH_V
     SEARCH_V = hashlib.sha1(json.dumps([[p["name"], p["paras"]] for p in pages]).encode()).hexdigest()[:8]
-    (OUT / "index.html").write_text(index_page(), encoding="utf-8")
-    (OUT / "puck-u.html").write_text(puck_u_page(), encoding="utf-8")
-    (OUT / f"{DRIP_PAGE}.html").write_text(drip_page(pages), encoding="utf-8")
-    (OUT / f"{QUIZ_PAGE}.html").write_text(quiz_page(pages), encoding="utf-8")
+    (OUT / "index.html").write_text(share_tags(index_page(), ""), encoding="utf-8")
+    (OUT / "puck-u.html").write_text(share_tags(puck_u_page(), "puck-u.html"), encoding="utf-8")
+    (OUT / f"{DRIP_PAGE}.html").write_text(share_tags(drip_page(pages), f"{DRIP_PAGE}.html"), encoding="utf-8")
+    (OUT / f"{QUIZ_PAGE}.html").write_text(share_tags(quiz_page(pages), f"{QUIZ_PAGE}.html"), encoding="utf-8")
     (OUT / "search.js").write_text(
         "// generated by bin/build.py: the text of every fragment, for PUCK U's search\n"
         "window.PUCK_SEARCH = " + json.dumps(
@@ -797,6 +839,7 @@ def main():
              for p in pages], ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
     for f in STATIC:
         shutil.copy(ROOT / f, OUT / f)
+    shutil.copy(ROOT / "graphics" / "og-card.png", OUT / "og-card.png")
     (OUT / ".nojekyll").write_text("")
     print(f"built {OUT.relative_to(ROOT)}/index.html, {len(pages)} pages, "
           f"{sum(bool(c) for c in cells)}/{ROWS * COLS} grid cells, "
