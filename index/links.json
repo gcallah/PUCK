@@ -666,6 +666,12 @@
   "to": "ch17-s1-p053-057"
  },
  {
+  "term": "Block Principle",
+  "word": "Block Principle",
+  "from": "pr-s1-p007-008",
+  "to": "https://gcallah.github.io/EFRP/index.html"
+ },
+ {
   "term": "blood",
   "word": "blood",
   "from": "ch01-s1-p001-001",
@@ -958,12 +964,6 @@
   "word": "blue",
   "from": "ep-s2-p015-015",
   "to": "ch17-s2-p048-048"
- },
- {
-  "term": "blue",
-  "word": "Blue",
-  "from": "ep-s2-p030-034",
-  "to": "ch04-s5-p021-021"
  },
  {
   "term": "body",
@@ -3600,6 +3600,12 @@
   "to": "ch01-s1-p008-009"
  },
  {
+  "term": "each thought changing those worlds",
+  "word": "each thought changing those worlds",
+  "from": "pr-s2-p000-000",
+  "to": "https://gcallah.github.io/KickingTheStone/Actual.html"
+ },
+ {
   "term": "enemy",
   "word": "enemies",
   "from": "ch13-s4-p029-029",
@@ -3610,6 +3616,12 @@
   "word": "enemies",
   "from": "ch13-s4-p030-033",
   "to": "ch13-s4-p029-029"
+ },
+ {
+  "term": "engram chain",
+  "word": "engram chain",
+  "from": "ep-s2-p000-001",
+  "to": "https://gcallah.github.io/Rationalism/sorcery/Sorcery.html"
  },
  {
   "term": "Esiro",
@@ -6312,6 +6324,12 @@
   "to": "ch07-s1-p042-042"
  },
  {
+  "term": "grup",
+  "word": "grup",
+  "from": "ch08-s1-p001-002",
+  "to": "https://gcallah.github.io/utils/unix_guide.html"
+ },
+ {
   "term": "Guanhumara",
   "word": "Guanhumara",
   "from": "ch03-s5-p011-012",
@@ -7020,6 +7038,18 @@
   "to": "ch05-s4-p025-025"
  },
  {
+  "term": "just a dream",
+  "word": "just a dream",
+  "from": "ch18-s1-p008-008",
+  "to": "https://gcallah.github.io/Rationalism/AntiRats2/graham.html"
+ },
+ {
+  "term": "Kenny’s Castaway",
+  "word": "Kenny’s Castaway",
+  "from": "ch04-s1-p009-013",
+  "to": "https://gcallah.github.io/Cities/lectures/illustrated-jacobs.html"
+ },
+ {
   "term": "Kernan",
   "word": "Kernan",
   "from": "ch05-s4-p000-000",
@@ -7620,6 +7650,12 @@
   "to": "ch04-s1-p001-001"
  },
  {
+  "term": "market",
+  "word": "market",
+  "from": "ch02-s1-p003-003",
+  "to": "https://gcallah.github.io/HistoryOfEconomicThought/handouts/origin-of-money.html"
+ },
+ {
   "term": "mask",
   "word": "masks",
   "from": "ch04-s2-p030-044",
@@ -7750,6 +7786,12 @@
   "word": "memories",
   "from": "ch15-s1-p050-050",
   "to": "ch11-s3-p056-065"
+ },
+ {
+  "term": "Menelvagor",
+  "word": "Menelvagor",
+  "from": "ch03-s2-p040-040",
+  "to": "https://gcallah.github.io/Rationalism/AntiRats2/tolkien.html"
  },
  {
   "term": "message",
@@ -9408,6 +9450,18 @@
   "to": "ch03-s2-p017-020"
  },
  {
+  "term": "nets",
+  "word": "nets",
+  "from": "pr-s2-p000-000",
+  "to": "https://tandondevops.github.io/IndraABM/index.html"
+ },
+ {
+  "term": "never happiness today",
+  "word": "never happiness today",
+  "from": "ch02-s3-p000-000",
+  "to": "https://gcallah.github.io/Rationalism/AntiRats/carroll.html"
+ },
+ {
   "term": "night",
   "word": "night",
   "from": "ch01-s1-p005-005",
@@ -10020,6 +10074,12 @@
   "to": "ch13-s5-p036-037"
  },
  {
+  "term": "RIP 1750",
+  "word": "RIP 1750",
+  "from": "ch06-s1-p010-010",
+  "to": "https://gcallah.github.io/Rationalism/AntiRats/carroll.html"
+ },
+ {
   "term": "Rudy",
   "word": "Rudy",
   "from": "ch04-s3-p010-011",
@@ -10102,6 +10162,12 @@
   "word": "schizophrenia",
   "from": "pr-s1-p025-029",
   "to": "ch05-s2-p001-001"
+ },
+ {
+  "term": "Scientology",
+  "word": "Scientology",
+  "from": "ch07-s1-p003-004",
+  "to": "https://gcallah.github.io/Rationalism/sorcery/Sorcery.html"
  },
  {
   "term": "sea",
@@ -10360,6 +10426,12 @@
   "word": "waves",
   "from": "in-s2-p000-000",
   "to": "pr-s1-p000-000"
+ },
+ {
+  "term": "self-reference",
+  "word": "self-reference",
+  "from": "ch07-s1-p029-030",
+  "to": "https://gcallah.github.io/Rationalism/AntiRats/carroll.html"
  },
  {
   "term": "Seth",
@@ -11760,6 +11832,18 @@
   "to": "ch15-s1-p002-002"
  },
  {
+  "term": "Stella Blue",
+  "word": "Stella Blue",
+  "from": "ep-s2-p030-034",
+  "to": "https://gcallah.github.io/hambone/chapters/chap5.html"
+ },
+ {
+  "term": "stone",
+  "word": "stone",
+  "from": "ch02-s1-p003-003",
+  "to": "https://tandondevops.github.io/IndraABM/capital/money.html"
+ },
+ {
   "term": "story",
   "word": "tales",
   "from": "ch03-s1-p002-002",
@@ -12078,6 +12162,12 @@
   "to": "ch13-s5-p003-005"
  },
  {
+  "term": "superuser",
+  "word": "superuser",
+  "from": "ch07-s2-p054-054",
+  "to": "https://gcallah.github.io/OperatingSystems/OSConcepts.html"
+ },
+ {
   "term": "Syzvuravni",
   "word": "Syzvuravni",
   "from": "ch12-s1-p042-042",
@@ -12268,6 +12358,12 @@
   "word": "Temuir",
   "from": "ch16-s3-p003-003",
   "to": "ch16-s1-p017-017"
+ },
+ {
+  "term": "The Republic",
+  "word": "The Republic",
+  "from": "ch06-s1-p018-020",
+  "to": "https://gcallah.github.io/TheIdeaOfJustice/AncientGreece/plato-aristotle.html"
  },
  {
   "term": "Tom",
@@ -12796,6 +12892,12 @@
   "word": "Uthralf",
   "from": "ch16-s3-p003-003",
   "to": "ch01-s3-p003-003"
+ },
+ {
+  "term": "value is a relative thing",
+  "word": "value is a relative thing",
+  "from": "ch02-s2-p061-063",
+  "to": "https://gcallah.github.io/EFRP/author.html"
  },
  {
   "term": "village",

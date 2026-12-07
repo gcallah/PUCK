@@ -459,7 +459,8 @@ def render_paragraphs(paras, links, page_name=None):
     for i, p in enumerate(paras):
         html_, pos = "", 0
         for a, b, target, *anchor in sorted(spans[i]):
-            # a URL is a rare way out into the Model Wars novel; it looks like any other
+            # a URL is a way out into one of the author's other projects (PUCK is the hub
+            # they all hang from; Model Wars links stay rare); it looks like any other
             # sign and opens in the same tab, so the reader never knows they have left PUCK
             href = html.escape(target) if target.startswith("http") else f"{target}.html"
             id_ = f' id="{anchor[0]}"' if anchor else ""
@@ -588,9 +589,19 @@ def fragment_page(page):
 """
 
 
+GLOSS_LINK = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
+
+
 def gloss_inline(text):
-    """A gloss's text: HTML-escaped, with *italics*."""
-    return re.sub(r"\*([^*]+)\*", r"<em>\1</em>", esc(text))
+    """A gloss's text: HTML-escaped, with *italics* and [words](url) as signs out
+    to the author's other projects."""
+    out = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", esc(text))
+    return GLOSS_LINK.sub(r'<a class="sign" href="\2">\1</a>', out)
+
+
+def gloss_plain(text):
+    """A gloss's text with no markup, for share previews."""
+    return GLOSS_LINK.sub(r"\1", text).replace("*", "")
 
 
 def gloss_page(g):
@@ -867,7 +878,7 @@ def main():
     for page in pages:
         (OUT / "pages" / f"{page['name']}.html").write_text(share_tags(fragment_page(page), f"pages/{page['name']}.html", excerpt(page["paras"])), encoding="utf-8")
     for g in GLOSSES:
-        (OUT / "pages" / f"gloss-{g['slug']}.html").write_text(share_tags(gloss_page(g), f"pages/gloss-{g['slug']}.html", f"{g['word']}: {g['text'].replace('*', '')}"), encoding="utf-8")
+        (OUT / "pages" / f"gloss-{g['slug']}.html").write_text(share_tags(gloss_page(g), f"pages/gloss-{g['slug']}.html", f"{g['word']}: {gloss_plain(g['text'])}"), encoding="utf-8")
     for page, word in COLLISIONS:
         print(f"gloss not linked (already a sign) on {page}: {word}")
     if (ROOT / "graphics" / "bg").exists():

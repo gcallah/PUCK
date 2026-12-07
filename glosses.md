@@ -98,7 +98,7 @@ surfsoundings
 surroundings + the sound of surf.
 
 vicocinty
-vicinity + Giambattista Vico, whose ever-returning cycles of history turn *Finnegans Wake*: "by a commodius vicus of recirculation".
+vicinity + [Giambattista Vico](https://gcallah.github.io/Rationalism/AntiRats2/vico.html), whose ever-returning cycles of history turn *Finnegans Wake*: "by a commodius vicus of recirculation".
 
 Mahaparatha
 the *Mahabharata*, India's great epic + *paratha*, a flatbread.
@@ -425,7 +425,7 @@ The cube of the page margin
 Fermat: "it is impossible to separate a cube into two cubes ... I have discovered a truly marvellous proof of this, which this margin is too narrow to contain".
 
 Alberto Semiosis
-Umberto Eco + semiosis, the working of signs.
+[Umberto Eco](https://gcallah.github.io/Rationalism/OakeshottFishing/OakeshottFishing.html) + semiosis, the working of signs.
 
 Rolling the Reader
 Umberto Eco's *The Role of the Reader*.
@@ -473,7 +473,7 @@ Refrain from Light
 *Remain in Light*, the Talking Heads album.
 
 A Semi-erotic Philosophy of Language
-semiotic + semi-erotic: *Semiotics and the Philosophy of Language*, by Umberto Eco.
+semiotic + semi-erotic: [*Semiotics and the Philosophy of Language*](https://gcallah.github.io/Rationalism/OakeshottFishing/OakeshottFishing.html), by Umberto Eco.
 
 Pooka Me in the Water
 "Take me to the river, drop me in the water" (Talking Heads, after Al Green) + the pooka, Ireland's Puck.
