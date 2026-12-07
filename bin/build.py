@@ -501,6 +501,56 @@ def excerpt(paras):
     return text
 
 
+GLOSS_LIST_PAGE = "all-glosses"   # every gloss on one page, for the author: linked from nowhere
+
+
+def gloss_list_page():
+    """All the glosses, alphabetically, each word leading to its gloss page and each
+    'in' link to where the word appears. Not linked from anywhere, and kept out of search engines."""
+    def key(g):
+        w = unicodedata.normalize("NFKD", g["word"]).encode("ascii", "ignore").decode().lower()
+        return re.sub(r"[^a-z]", "", w)
+    rows = []
+    for g in sorted(GLOSSES, key=key):
+        where = " ".join(f'<a href="pages/{n}.html#g-{g["slug"]}">{n}</a>' for n in g["at"])
+        rows.append(f'<dt><a class="sign" href="pages/gloss-{g["slug"]}.html">{soften(esc(g["word"]))}</a></dt>\n'
+                    f'<dd>{gloss_inline(g["text"])}<span class="gloss-in">in {where}</span></dd>')
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>{SITE_TITLE}: all the glosses</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{FONTS_URL}">
+<link rel="stylesheet" href="style.css?v={ASSET_V}">
+<style>
+  .gloss-list {{ font-size: 1.15rem; line-height: 1.5; }}
+  .gloss-list h1 {{ font: 2.2rem var(--font-billing); color: var(--gold); margin: 0 0 1rem; text-align: center; }}
+  .gloss-list dt {{ font: 1.5rem var(--font-billing); margin-top: 1.1rem; }}
+  .gloss-list dd {{ margin: .2rem 0 0 1.5rem; }}
+  .gloss-in {{ display: block; font-size: .85rem; opacity: .75; }}
+  .gloss-in a {{ margin-right: .5em; color: var(--gold); text-decoration: none; }}
+</style>
+</head>
+<body class="fragment-page gloss-page">
+<main class="poster fragment">
+  {"".join(frame_corner(c) for c in ("tl", "tr", "bl", "br"))}
+  <article class="fragment-text gloss-list">
+<h1>All the glosses ({len(GLOSSES)})</h1>
+<dl>
+{chr(10).join(rows)}
+</dl>
+  </article>
+  <p class="return"><span class="star">✦</span><a href="index.html">Home</a><span class="star">✦</span><a href="puck-u.html">PUCK U</a><span class="star">✦</span></p>
+</main>
+</body>
+</html>
+"""
+
+
 def fragment_page(page):
     backdrop = ""
     if page.get("bg"):
@@ -839,6 +889,7 @@ def main():
              for p in pages], ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
     for f in STATIC:
         shutil.copy(ROOT / f, OUT / f)
+    (OUT / f"{GLOSS_LIST_PAGE}.html").write_text(gloss_list_page(), encoding="utf-8")
     shutil.copy(ROOT / "graphics" / "og-card.png", OUT / "og-card.png")
     (OUT / ".nojekyll").write_text("")
     print(f"built {OUT.relative_to(ROOT)}/index.html, {len(pages)} pages, "
