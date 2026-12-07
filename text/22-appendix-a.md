@@ -10,7 +10,7 @@ Don't bother mailing in your answers! Just be frank with yourself, and should yo
 
 2) Write down everyone you know who is also an acquaintance of the author. No, really. We mean it. Now using your list answer the following questions:
 
-a) Is there anyone at all on the list? Do they speak with a lisp? Wear a mohawk? Drive a Cherokee Chief? Own a pair of plumbing instruments? A pair of angles? A pair of stands? A pair of beetles? A fruit? Three plaques?
+a) Is there anyone at all on the list? Do they speak with a [lisp](https://github.com/gcallah/HotScheme)? Wear a mohawk? Drive a Cherokee Chief? Own a pair of plumbing instruments? A pair of angles? A pair of stands? A pair of beetles? A fruit? Three plaques?
 
 b) Do you think that the number of people on your list has been semenoal to your appreciation of the story thus far? Germinal by the time you finnish?
 
