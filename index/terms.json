@@ -1385,7 +1385,8 @@
   "variants": [
    "prisons",
    "prisoner",
-   "prisoners"
+   "prisoners",
+   "imprisonment"
   ],
   "see": []
  },
@@ -1745,6 +1746,34 @@
   "variants": [
    "artists",
    "art"
+  ],
+  "see": []
+ },
+ {
+  "term": "Das",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [],
+  "see": []
+ },
+ {
+  "term": "realm",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "realms"
+  ],
+  "see": []
+ },
+ {
+  "term": "egg",
+  "kind": "motif",
+  "gloss": "",
+  "source": "",
+  "variants": [
+   "eggs"
   ],
   "see": []
  }

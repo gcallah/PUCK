@@ -11,6 +11,8 @@ The novel has been smashed into fragments: a paragraph, a few paragraphs, a scen
 
 In each fragment some words glow gold. These are signs. Follow one and it takes you to another fragment where the same word, name, or image appears. That might be a different chapter, a different life, or simply the next paragraph. The links follow meaning, not time: a moon leads to another moon, a mirror to another mirror, a name to the next place it is spoken. Some of these connections run deep and some are pure coincidence. Telling the two apart is part of the game.
 
+Here and there you will come upon The Book of Night, written in a language of its own: words fused together, borrowed from a dozen tongues, stuffed with myths, songs and sciences. There, a gold word may lead instead to a gloss that opens the word up and shows what went into it. A gloss leads nowhere but back to where its word was found.
+
 There are no levels here, no first page and no last. It is one web, and you can enter it anywhere. Paths sometimes loop back on themselves, but a loop always has another way out, and the mandala is always one step away.
 
 ## Ways in

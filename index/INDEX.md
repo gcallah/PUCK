@@ -86,6 +86,8 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
 - **darkness** (motif)
   - 62 paragraphs in 17 units: i-the-tower, ii-the-elder, iii-change, iv-life-smiles-on-the-rich-and-famous, v-welcome-to-the-jungle-life, viii-take-me-out-to-the-ball-game-taddy, ix-bombs-away, intermission, x-shifting-sands, xi-waking-up-is-hard-to-do, xii-the-cave-of-the-ice-queen, xiii-a-little-help-from-my-friends, xiv-ungud, xvi-comes-a-time, xvii-home-at-last, xviii-dreams, epilogue
   - see also: night, shadow
+- **Das** (motif)
+  - 6 paragraphs in 1 units: vi-fun-for-all
 - **daughter** (motif)
   - 10 paragraphs in 7 units: i-the-tower, ii-the-elder, iii-change, iv-life-smiles-on-the-rich-and-famous, vi-fun-for-all, x-shifting-sands, xvi-comes-a-time
   - see also: mother
@@ -121,6 +123,8 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
 
 - **Ea** (place) — The fantasy world. *Source:* Ea, Babylonian god of water and wisdom; cf. Le Guin's Earthsea (guess).
   - 47 paragraphs in 10 units: i-the-tower, ii-the-elder, iii-change, x-shifting-sands, xi-waking-up-is-hard-to-do, xiii-a-little-help-from-my-friends, xiv-ungud, xv-octopet-for-tenderfeet, xvi-comes-a-time, epilogue
+- **egg** (motif)
+  - 4 paragraphs in 2 units: iv-life-smiles-on-the-rich-and-famous, xvii-home-at-last
 - **Embla** (name) *Source:* Embla, first woman in Norse myth.
   - 0 paragraphs in 0 units: 
 - **enemy** (motif)
@@ -300,7 +304,7 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
 - **Prague** (place) — Real-world place in the Morris frame.
   - 3 paragraphs in 1 units: v-welcome-to-the-jungle-life
 - **prison** (motif)
-  - 14 paragraphs in 7 units: i-the-tower, ii-the-elder, ix-bombs-away, x-shifting-sands, xi-waking-up-is-hard-to-do, xiv-ungud, xvi-comes-a-time
+  - 16 paragraphs in 8 units: i-the-tower, ii-the-elder, viii-take-me-out-to-the-ball-game-taddy, ix-bombs-away, x-shifting-sands, xi-waking-up-is-hard-to-do, xiv-ungud, xvi-comes-a-time
 - **Puck** (motif) — Shakespeare's trickster spirit; title, curse and frame. *Source:* A Midsummer Night's Dream.
   - 29 paragraphs in 11 units: front-matter, v-welcome-to-the-jungle-life, vi-fun-for-all, vii-the-daze-of-our-lives, viii-take-me-out-to-the-ball-game-taddy, ix-bombs-away, xi-waking-up-is-hard-to-do, xii-the-cave-of-the-ice-queen, xv-octopet-for-tenderfeet, xvii-home-at-last, epilogue
 - **Puck you** (lexicon) — Morris's curse; the title's sign turned into an expletive. *Source:* Puck, A Midsummer Night's Dream; 'Fuck you'.
@@ -315,6 +319,8 @@ Locations are `unit#section:paragraph` (paragraphs counted from 0 within each se
 
 ## R
 
+- **realm** (motif)
+  - 12 paragraphs in 8 units: iii-change, vi-fun-for-all, viii-take-me-out-to-the-ball-game-taddy, intermission, x-shifting-sands, xi-waking-up-is-hard-to-do, xiii-a-little-help-from-my-friends, xvi-comes-a-time
 - **Rudy** (name) — Morris and Ann's son.
   - 6 paragraphs in 3 units: iv-life-smiles-on-the-rich-and-famous, xvi-comes-a-time, xviii-dreams
 

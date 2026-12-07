@@ -134,7 +134,7 @@
  {
   "term": "alien",
   "word": "alien",
-  "from": "ch06-s1-p004-005",
+  "from": "ch06-s1-p004-009",
   "to": "ch04-s3-p022-022"
  },
  {
@@ -1094,7 +1094,7 @@
  {
   "term": "book",
   "word": "book",
-  "from": "ch06-s1-p004-005",
+  "from": "ch06-s1-p004-009",
   "to": "ch11-s4-p018-018"
  },
  {
@@ -1191,7 +1191,7 @@
   "term": "book",
   "word": "book",
   "from": "ch13-s4-p019-022",
-  "to": "ch06-s1-p004-005"
+  "to": "ch06-s1-p004-009"
  },
  {
   "term": "book",
@@ -1718,13 +1718,13 @@
  {
   "term": "cloud",
   "word": "clouds",
-  "from": "ch08-s1-p001-001",
+  "from": "ch08-s1-p001-002",
   "to": "ch01-s1-p007-007"
  },
  {
   "term": "cloud",
   "word": "snowfall",
-  "from": "ch09-s1-p056-059",
+  "from": "ch09-s1-p056-061",
   "to": "ch10-s7-p013-014"
  },
  {
@@ -1743,7 +1743,7 @@
   "term": "cloud",
   "word": "fog",
   "from": "ch10-s1-p017-019",
-  "to": "ch08-s1-p001-001"
+  "to": "ch08-s1-p001-002"
  },
  {
   "term": "cloud",
@@ -1858,6 +1858,12 @@
   "word": "cold",
   "from": "ch04-s5-p022-022",
   "to": "ch12-s1-p037-038"
+ },
+ {
+  "term": "cold",
+  "word": "cold",
+  "from": "ch09-s1-p048-055",
+  "to": "ch04-s2-p014-015"
  },
  {
   "term": "Copenhagen",
@@ -2246,7 +2252,7 @@
  {
   "term": "darkness",
   "word": "dark",
-  "from": "ch08-s1-p001-001",
+  "from": "ch08-s1-p001-002",
   "to": "ch11-s3-p056-065"
  },
  {
@@ -2618,7 +2624,7 @@
  {
   "term": "death",
   "word": "dead",
-  "from": "ch09-s1-p056-059",
+  "from": "ch09-s1-p056-061",
   "to": "ep-s1-p002-002"
  },
  {
@@ -2655,7 +2661,7 @@
   "term": "death",
   "word": "death",
   "from": "ch11-s4-p015-015",
-  "to": "ch09-s1-p056-059"
+  "to": "ch09-s1-p056-061"
  },
  {
   "term": "death",
@@ -2967,7 +2973,7 @@
   "term": "dog",
   "word": "hot dog",
   "from": "ch08-s1-p009-009",
-  "to": "ch09-s1-p056-059"
+  "to": "ch09-s1-p056-061"
  },
  {
   "term": "dog",
@@ -2984,7 +2990,7 @@
  {
   "term": "dog",
   "word": "dog",
-  "from": "ch09-s1-p056-059",
+  "from": "ch09-s1-p056-061",
   "to": "ch17-s2-p048-048"
  },
  {
@@ -4027,6 +4033,12 @@
  },
  {
   "term": "eye",
+  "word": "eyes",
+  "from": "ch09-s1-p056-061",
+  "to": "ch15-s1-p021-025"
+ },
+ {
+  "term": "eye",
   "word": "eye",
   "from": "ch10-s1-p000-000",
   "to": "ep-s1-p004-007"
@@ -4370,7 +4382,7 @@
  {
   "term": "fall",
   "word": "falling",
-  "from": "ch09-s1-p056-059",
+  "from": "ch09-s1-p056-061",
   "to": "ch04-s3-p000-001"
  },
  {
@@ -4839,7 +4851,7 @@
   "term": "flower",
   "word": "flowers",
   "from": "ch03-s5-p000-001",
-  "to": "ch08-s1-p001-001"
+  "to": "ch08-s1-p001-002"
  },
  {
   "term": "flower",
@@ -4868,7 +4880,7 @@
  {
   "term": "flower",
   "word": "flower",
-  "from": "ch08-s1-p001-001",
+  "from": "ch08-s1-p001-002",
   "to": "ch02-s2-p071-071"
  },
  {
@@ -4899,7 +4911,7 @@
   "term": "flower",
   "word": "flower",
   "from": "ch12-s1-p039-039",
-  "to": "ch08-s1-p001-001"
+  "to": "ch08-s1-p001-002"
  },
  {
   "term": "flower",
@@ -4911,7 +4923,7 @@
   "term": "flower",
   "word": "flowers",
   "from": "ch15-s2-p001-001",
-  "to": "ch08-s1-p001-001"
+  "to": "ch08-s1-p001-002"
  },
  {
   "term": "flower",
@@ -5072,7 +5084,7 @@
  {
   "term": "food",
   "word": "food",
-  "from": "ch08-s1-p001-001",
+  "from": "ch08-s1-p001-002",
   "to": "ch11-s2-p037-041"
  },
  {
@@ -5858,7 +5870,7 @@
  {
   "term": "god",
   "word": "goddess",
-  "from": "ch08-s1-p001-001",
+  "from": "ch08-s1-p001-002",
   "to": "ch07-s2-p054-054"
  },
  {
@@ -5871,7 +5883,7 @@
   "term": "god",
   "word": "God",
   "from": "ch08-s1-p010-010",
-  "to": "ch08-s1-p001-001"
+  "to": "ch08-s1-p001-002"
  },
  {
   "term": "god",
@@ -7160,6 +7172,12 @@
  {
   "term": "knowledge",
   "word": "known",
+  "from": "ch09-s1-p056-061",
+  "to": "ch14-s1-p011-012"
+ },
+ {
+  "term": "knowledge",
+  "word": "known",
   "from": "ch09-s1-p067-070",
   "to": "ep-s1-p003-003"
  },
@@ -7514,6 +7532,12 @@
  {
   "term": "lips",
   "word": "lips",
+  "from": "ch09-s1-p056-061",
+  "to": "ch12-s1-p021-021"
+ },
+ {
+  "term": "lips",
+  "word": "lips",
   "from": "ch10-s2-p018-018",
   "to": "ch14-s1-p022-023"
  },
@@ -7544,7 +7568,7 @@
  {
   "term": "love",
   "word": "love",
-  "from": "ch09-s1-p056-059",
+  "from": "ch09-s1-p056-061",
   "to": "ch18-s1-p004-006"
  },
  {
@@ -9452,8 +9476,14 @@
  {
   "term": "night",
   "word": "night",
-  "from": "ch08-s1-p001-001",
+  "from": "ch08-s1-p001-002",
   "to": "ch11-s2-p055-055"
+ },
+ {
+  "term": "night",
+  "word": "night",
+  "from": "ch09-s1-p056-061",
+  "to": "ch01-s1-p006-006"
  },
  {
   "term": "night",
@@ -9710,7 +9740,7 @@
  {
   "term": "Oxhaumphauser",
   "word": "Oxhaumphauser",
-  "from": "ch06-s1-p004-005",
+  "from": "ch06-s1-p004-009",
   "to": "ch06-s1-p010-010"
  },
  {
@@ -9770,7 +9800,7 @@
  {
   "term": "play",
   "word": "playing",
-  "from": "ch09-s1-p056-059",
+  "from": "ch09-s1-p056-061",
   "to": "ch05-s1-p102-117"
  },
  {
@@ -9829,6 +9859,12 @@
  },
  {
   "term": "prison",
+  "word": "imprisonment",
+  "from": "ch08-s1-p001-002",
+  "to": "ch10-s7-p006-006"
+ },
+ {
+  "term": "prison",
   "word": "prisons",
   "from": "ch16-s1-p010-010",
   "to": "ch16-s1-p071-073"
@@ -9866,7 +9902,7 @@
  {
   "term": "Puck",
   "word": "puck",
-  "from": "ch06-s1-p004-005",
+  "from": "ch06-s1-p004-009",
   "to": "ch07-s2-p047-047"
  },
  {
@@ -9885,7 +9921,7 @@
   "term": "Puck",
   "word": "PUCK",
   "from": "ch07-s2-p039-043",
-  "to": "ch06-s1-p004-005"
+  "to": "ch06-s1-p004-009"
  },
  {
   "term": "Puck",
@@ -9976,6 +10012,12 @@
   "word": "quarks",
   "from": "ch17-s1-p004-004",
   "to": "ch08-s1-p004-007"
+ },
+ {
+  "term": "realm",
+  "word": "realms",
+  "from": "ch08-s1-p001-002",
+  "to": "ch13-s5-p036-037"
  },
  {
   "term": "Rudy",
@@ -11221,6 +11263,12 @@
  },
  {
   "term": "soul",
+  "word": "souls",
+  "from": "ch09-s1-p056-061",
+  "to": "ch04-s5-p023-025"
+ },
+ {
+  "term": "soul",
   "word": "soul",
   "from": "ch10-s2-p003-004",
   "to": "https://gcallah.github.io/ModelWarsPublic/chapters/16-in-search-of-order.html#:~:text=Compact.%20You%20are%20the%20heart%20and%20soul"
@@ -11721,7 +11769,7 @@
   "term": "story",
   "word": "stories",
   "from": "ch04-s5-p000-000",
-  "to": "ch08-s1-p001-001"
+  "to": "ch08-s1-p001-002"
  },
  {
   "term": "story",
@@ -11732,14 +11780,14 @@
  {
   "term": "story",
   "word": "story",
-  "from": "ch08-s1-p001-001",
+  "from": "ch08-s1-p001-002",
   "to": "ch11-s1-p011-014"
  },
  {
   "term": "story",
   "word": "story",
   "from": "ch08-s2-p000-002",
-  "to": "ch08-s1-p001-001"
+  "to": "ch08-s1-p001-002"
  },
  {
   "term": "story",
@@ -13148,7 +13196,13 @@
  {
   "term": "water",
   "word": "water",
-  "from": "ch09-s1-p056-059",
+  "from": "ch09-s1-p048-055",
+  "to": "ch17-s2-p004-006"
+ },
+ {
+  "term": "water",
+  "word": "water",
+  "from": "ch09-s1-p056-061",
   "to": "ch02-s1-p008-009"
  },
  {
@@ -13430,7 +13484,7 @@
  {
   "term": "witch",
   "word": "Witch",
-  "from": "ch08-s1-p001-001",
+  "from": "ch08-s1-p001-002",
   "to": "ch08-s1-p004-007"
  },
  {
@@ -13515,7 +13569,7 @@
   "term": "word",
   "word": "word",
   "from": "ch04-s1-p009-013",
-  "to": "ch09-s1-p056-059"
+  "to": "ch09-s1-p056-061"
  },
  {
   "term": "word",
@@ -13598,7 +13652,7 @@
  {
   "term": "word",
   "word": "words",
-  "from": "ch09-s1-p056-059",
+  "from": "ch09-s1-p056-061",
   "to": "ch03-s5-p019-023"
  },
  {

@@ -16,6 +16,7 @@ import json
 import math
 import random
 import re
+import unicodedata
 import shutil
 from pathlib import Path
 import sys
@@ -264,19 +265,23 @@ def term_search(term):
         _TERMS = json.loads((ROOT / "index" / "terms.json").read_text(encoding="utf-8"))
     terms = _TERMS
     entry = next((e for e in terms if e["term"] == term), {"term": term, "kind": "motif"})
-    return lambda text: next(iter(search_all(entry, text, terms)), None)
+    return lambda text: list(search_all(entry, text, terms))
 
 
-def link_spans(paras, links):
-    """For each (term, target), the first place it occurs: {paragraph: [(start, end, target)]}."""
+def link_spans(paras, links, avoid=None):
+    """For each (term, target), the first place it occurs: {paragraph: [(start, end, target)]}.
+    Places in `avoid` ({paragraph: [(start, end)]}, the glossed words) are passed over
+    when the term occurs somewhere else as well."""
     spans = {i: [] for i in range(len(paras))}
+    avoid = avoid or {}
+    clash = lambda m, rs: any(a < m.end() and m.start() < b for a, b, *_ in rs)
     for term, target in links:
         find = term_search(term)
-        for i, p in enumerate(paras):
-            m = find(p)
-            if m and not any(a < m.end() and m.start() < b for a, b, _ in spans[i]):
-                spans[i].append((m.start(), m.end(), target))
-                break
+        free = [(i, m) for i, p in enumerate(paras) for m in find(p) if not clash(m, spans[i])]
+        best = next(((i, m) for i, m in free if not clash(m, avoid.get(i, []))), free[0] if free else None)
+        if best:
+            i, m = best
+            spans[i].append((m.start(), m.end(), target))
     return spans
 
 
@@ -348,21 +353,106 @@ def name_spans(paras, spans, page_name):
     return spans
 
 
+# Glosses: the Book of Night's coinages (portmanteaus, borrowings from other
+# languages, allusions), each explained on a page of its own. Written in glosses.md:
+# blocks separated by blank lines, the first line the word exactly as the novel has it
+# (matched ignoring case), the rest what it is made of. In a fragment the word's first
+# appearance links to its gloss, and the gloss leads only back to where the word is.
+GLOSS_FILE = ROOT / "glosses.md"
+GLOSSES = []        # [{"word", "text", "slug", "at": [page names]}]; filled by load_glosses()
+COLLISIONS = []     # glossed words already a sign, so left unglossed there
+
+
+def gloss_slug(word, taken):
+    base = re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", word).encode("ascii", "ignore")
+                  .decode().lower()).strip("-")[:40].strip("-") or "word"
+    slug, n = base, 2
+    while slug in taken:
+        slug, n = f"{base}-{n}", n + 1
+    taken.add(slug)
+    return slug
+
+
+def gloss_finder(word):
+    """The word as a whole word (or phrase), ignoring case."""
+    return re.compile(r"(?<![\w’'])" + re.escape(word) + r"(?![\w’'])", re.I)
+
+
+def load_glosses(pages):
+    if not GLOSS_FILE.exists():
+        return
+    body = GLOSS_FILE.read_text(encoding="utf-8").split("\n---\n", 1)[1]
+    taken = set()
+    for block in re.split(r"\n\s*\n", body.strip()):
+        word, _, text = block.strip().partition("\n")
+        word = word.strip()
+        find = gloss_finder(word)
+        at = [p["name"] for p in pages
+              if any(find.search(re.sub(r"\[\^\d+\]", "", x)) for x in p["paras"])]
+        if not at:
+            sys.exit(f"glosses.md: not found in any fragment: {word}")
+        GLOSSES.append({"word": word, "text": " ".join(text.split()), "slug": gloss_slug(word, taken), "at": at})
+
+
+def gloss_places(paras, page_name):
+    """Where this page's glossed words are: {paragraph: [(start, end)]}."""
+    places = {}
+    for g in GLOSSES:
+        if page_name in g["at"]:
+            find = gloss_finder(g["word"])
+            for i, p in enumerate(paras):
+                if m := find.search(p):
+                    places.setdefault(i, []).append((m.start(), m.end()))
+                    break
+    return places
+
+
+def gloss_spans(paras, spans, page_name):
+    """Link the first appearance on this page of every glossed word that is not already a sign."""
+    for g in GLOSSES:
+        if page_name not in g["at"]:
+            continue
+        find = gloss_finder(g["word"])
+        for i, p in enumerate(paras):
+            m = find.search(p)
+            if not m:
+                continue
+            # where a sign already sits inside the phrase, the gloss takes the rest of it
+            pieces, a = [], m.start()
+            for x, y, *_ in sorted(spans[i]):
+                if x < m.end() and a < y:
+                    pieces.append((a, x))
+                    a = max(a, y)
+            pieces.append((a, m.end()))
+            pieces = [(x, y) for x, y in pieces if p[x:y].strip(" ,.’'-")]
+            if not pieces:
+                COLLISIONS.append((page_name, g["word"]))
+            for k, (x, y) in enumerate(pieces):
+                while p[x] == " ": x += 1
+                while p[y - 1] == " ": y -= 1
+                spans[i].append((x, y, f"gloss-{g['slug']}", *([f"g-{g['slug']}"] if k == 0 else [])))
+            break
+    return spans
+
+
 def render_paragraphs(paras, links, page_name=None):
     """Paragraphs to HTML, turning the first occurrence of each linked term into a link,
-    and every mention of a major character into one too."""
+    every mention of a major character into one too, and glossed words into links to
+    their glosses."""
     paras = [re.sub(r"\[\^\d+\]", "", p) for p in paras]
-    spans = link_spans(paras, links)
+    spans = link_spans(paras, links, gloss_places(paras, page_name) if page_name else None)
     if page_name:
         name_spans(paras, spans, page_name)
+        gloss_spans(paras, spans, page_name)
     out = []
     for i, p in enumerate(paras):
         html_, pos = "", 0
-        for a, b, target in sorted(spans[i]):
+        for a, b, target, *anchor in sorted(spans[i]):
             # a URL is a rare way out into the Model Wars novel; it looks like any other
             # sign and opens in the same tab, so the reader never knows they have left PUCK
             href = html.escape(target) if target.startswith("http") else f"{target}.html"
-            html_ += esc(p[pos:a]) + f'<a class="sign" href="{href}">{esc(p[a:b])}</a>'
+            id_ = f' id="{anchor[0]}"' if anchor else ""
+            html_ += esc(p[pos:a]) + f'<a class="sign" href="{href}"{id_}>{esc(p[a:b])}</a>'
             pos = b
         html_ += esc(p[pos:])
         out.append("<p>" + html_.replace("\n", "<br>\n") + "</p>")
@@ -393,6 +483,44 @@ def fragment_page(page):
   {"".join(frame_corner(c) for c in ("tl", "tr", "bl", "br"))}
   <article class="fragment-text">
 {body}
+  </article>
+  <p class="return"><span class="star">✦</span><a href="../index.html">Home</a><span class="star">✦</span><a href="../puck-u.html">PUCK U</a><span class="star">✦</span></p>
+</main>
+</body>
+</html>
+"""
+
+
+def gloss_inline(text):
+    """A gloss's text: HTML-escaped, with *italics*."""
+    return re.sub(r"\*([^*]+)\*", r"<em>\1</em>", esc(text))
+
+
+def gloss_page(g):
+    """One gloss: the word, leading back to where it appears, and what it is made of."""
+    back = [f'<a class="sign" href="{n}.html#g-{g["slug"]}">{esc(g["word"])}</a>' for n in g["at"]]
+    again = ""
+    if len(back) > 1:
+        again = ('\n<p class="gloss-again">' + "It turns up again "
+                 + ", ".join(f'<a class="sign" href="{n}.html#g-{g["slug"]}">here</a>' for n in g["at"][1:])
+                 + ".</p>")
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{SITE_TITLE}: {esc(g["word"])}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{FONTS_URL}">
+<link rel="stylesheet" href="../style.css?v={ASSET_V}">
+</head>
+<body class="fragment-page gloss-page" data-page="gloss-{g["slug"]}">
+<main class="poster fragment">
+  {"".join(frame_corner(c) for c in ("tl", "tr", "bl", "br"))}
+  <article class="fragment-text gloss">
+<p class="gloss-word">{back[0]}</p>
+<p class="gloss-text">{gloss_inline(g["text"])}</p>{again}
   </article>
   <p class="return"><span class="star">✦</span><a href="../index.html">Home</a><span class="star">✦</span><a href="../puck-u.html">PUCK U</a><span class="star">✦</span></p>
 </main>
@@ -636,8 +764,13 @@ def main():
         for who in {w for *_, w in find_names(paras)}:
             NAME_HOMES.setdefault(who, []).append(page["name"])
     NAME_HOMES.setdefault("Puck", []).append(f"../{DRIP_PAGE}")   # Puck's name sometimes leads there
+    load_glosses(pages)
     for page in pages:
         (OUT / "pages" / f"{page['name']}.html").write_text(fragment_page(page), encoding="utf-8")
+    for g in GLOSSES:
+        (OUT / "pages" / f"gloss-{g['slug']}.html").write_text(gloss_page(g), encoding="utf-8")
+    for page, word in COLLISIONS:
+        print(f"gloss not linked (already a sign) on {page}: {word}")
     if (ROOT / "graphics" / "bg").exists():
         shutil.copytree(ROOT / "graphics" / "bg", OUT / "bg",
                         ignore=shutil.ignore_patterns("*.md", "originals"))
@@ -668,7 +801,7 @@ def main():
     print(f"built {OUT.relative_to(ROOT)}/index.html, {len(pages)} pages, "
           f"{sum(bool(c) for c in cells)}/{ROWS * COLS} grid cells, "
           f"{sum(map(len, cells))} ways in; "
-          f"{len(links)} sign links listed in index/LINKS.md")
+          f"{len(links)} sign links listed in index/LINKS.md; {len(GLOSSES)} glosses")
 
 
 if __name__ == "__main__":

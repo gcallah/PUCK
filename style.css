@@ -14,6 +14,7 @@
   --cell-glow: rgba(255, 240, 200, .16);
   --sign: #ffd24a;                          /* linked words: bright gold */
   --sign-glow: rgba(255, 210, 74, .55);
+  --sign-halo: rgba(255, 210, 74, .28);      /* the resting glow on linked words: a soft one */
   --fragment-panel: rgba(29, 18, 32, .82);   /* ink, letting the painting breathe through */
   --between-1: #e9b52c;
   --between-2: #e0702a;
@@ -323,7 +324,7 @@ body {
   text-decoration: underline 1px;
   text-decoration-color: color-mix(in srgb, var(--sign) 55%, transparent);
   text-underline-offset: .18em;
-  text-shadow: 0 0 .45em var(--sign-glow), 0 0 1.2em var(--sign-glow);
+  text-shadow: 0 0 .4em var(--sign-halo);
   transition: color .3s, text-shadow .3s;
 }
 .fragment-text a.sign:hover, .fragment-text a.sign:focus-visible {
@@ -331,6 +332,22 @@ body {
   text-shadow: 0 0 .5em var(--sign), 0 0 1.6em var(--sign);
   outline: none;
 }
+/* arriving back from a gloss: the word it explains glows for a while */
+.fragment-text a.sign[id] { scroll-margin-block: 35vh; }
+.fragment-text a.sign:target { animation: found 4s ease-out 1; border-radius: .2em; }
+@keyframes found {
+  0%, 30% { color: #fff7d6; background: color-mix(in srgb, var(--sign) 35%, transparent);
+            text-shadow: 0 0 .5em var(--sign), 0 0 1.8em var(--sign); }
+  100% { background: transparent; }
+}
+
+/* a gloss: the word, large, and what it is made of */
+.gloss { text-align: center; padding: 2rem 0 1rem; }
+.fragment-text .gloss-word { font: 2.6rem/1.25 var(--font-billing); margin: 0 0 1.4rem;
+                             overflow-wrap: anywhere; }
+.fragment-text .gloss-text { margin: 0 auto; max-width: 34rem; }
+.fragment-text .gloss-again { font-size: .8em; margin: 1.6rem 0 0; opacity: .85; }
+
 .return { position: relative; text-align: center; margin: 1.6rem 0 0; font: .9rem var(--font-caps);
           letter-spacing: .2em; text-transform: uppercase; }
 .return a { color: var(--gold); text-decoration: none; }

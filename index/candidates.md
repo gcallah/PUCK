@@ -20,7 +20,6 @@
 - Thessalia (8 in 4 units)
 - Asja (8 in 4 units)
 - Benuit (7 in 4 units)
-- Das (7 in 1 units)
 - Yngu (6 in 4 units)
 - Jesus (6 in 3 units)
 - Christ (6 in 3 units)
