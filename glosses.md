@@ -74,7 +74,7 @@ afterwarlds
 afterwards + afterworlds + war.
 
 parse-a-fione
-Persephone, Kore, carried off to the underworld + parse + Irish *fíon*, wine.
+Persephone, Kore, carried off to the underworld, who spends part of every year there and part above + parse + Irish *fíon*, wine.
 
 rise in the yeast
 rise in the east, as the sun does (and the Son) + the yeast that makes dough rise.

@@ -151,3 +151,22 @@
   }
   requestAnimationFrame(frame);
 })();
+
+// Keep the poster's ripples centred on the mandala, whatever the screen's shape:
+// measure where the emblem's centre falls in the poster and move the rings there.
+(function () {
+  const emblem = document.querySelector(".poster .emblem");
+  if (!emblem) return;
+  const poster = emblem.closest(".poster");
+  const centre = () => {
+    const p = poster.getBoundingClientRect(), e = emblem.getBoundingClientRect();
+    const x = e.left - p.left - poster.clientLeft + e.width / 2;
+    const y = e.top - p.top - poster.clientTop + e.height / 2;
+    poster.style.setProperty("--ripple-at", `${x.toFixed(1)}px ${y.toFixed(1)}px`);
+  };
+  centre();
+  if ("ResizeObserver" in window) new ResizeObserver(centre).observe(poster);
+  window.addEventListener("resize", centre);
+  window.addEventListener("load", centre);
+  if (document.fonts) document.fonts.ready.then(centre);
+})();

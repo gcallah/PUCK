@@ -666,6 +666,12 @@
   "to": "ch17-s1-p053-057"
  },
  {
+  "term": "bird",
+  "word": "bird",
+  "from": "ch03-s9-p028-028",
+  "to": "https://gcallah.github.io/ModelWarsPublic/chapters/09-who-owns-the-library.html#:~:text=It%20is%20the%20only%20bird%20that%20can%20fly%20backwards"
+ },
+ {
   "term": "Block Principle",
   "word": "Block Principle",
   "from": "pr-s1-p007-008",
@@ -7032,6 +7038,12 @@
   "to": "ch17-s2-p102-102"
  },
  {
+  "term": "jars",
+  "word": "jars",
+  "from": "ch17-s2-p046-046",
+  "to": "https://gcallah.github.io/ModelWarsPublic/chapters/04-home-is-where-i-want-to-be.html#:~:text=Whoever%20has%20jars%20comes%20up%20last"
+ },
+ {
   "term": "Jews",
   "word": "Hebrews",
   "from": "ch05-s4-p029-029",
@@ -7300,6 +7312,12 @@
   "word": "know",
   "from": "ch16-s3-p004-004",
   "to": "ep-s2-p002-003"
+ },
+ {
+  "term": "lamp",
+  "word": "lamp",
+  "from": "ep-s2-p000-001",
+  "to": "https://gcallah.github.io/ModelWarsPublic/chapters/14-when-the-chips-are-down.html#:~:text=as%20a%20lamp%20is%20lit%20from%20a%20lamp"
  },
  {
   "term": "Leth Forest",
@@ -9900,6 +9918,12 @@
   "to": "ch05-s4-p022-022"
  },
  {
+  "term": "pregnant",
+  "word": "pregnant",
+  "from": "ch03-s9-p016-016",
+  "to": "https://gcallah.github.io/ModelWarsPublic/chapters/14-when-the-chips-are-down.html#:~:text=the%20whole%20desert%20were%20pregnant%20with%20something"
+ },
+ {
   "term": "prison",
   "word": "prisoner",
   "from": "ch01-s1-p001-001",
@@ -10050,6 +10074,12 @@
   "to": "pr-s1-p007-008"
  },
  {
+  "term": "put it back together",
+  "word": "put it back together",
+  "from": "ch03-s5-p019-023",
+  "to": "https://gcallah.github.io/ModelWarsPublic/chapters/06-the-dead.html#:~:text=put%20together%20from%20things%20it%20said%20in%20public"
+ },
+ {
   "term": "quark",
   "word": "quarks",
   "from": "ch06-s2-p000-003",
@@ -10108,6 +10138,12 @@
   "word": "Rudy",
   "from": "ch18-s1-p004-006",
   "to": "ch04-s3-p010-011"
+ },
+ {
+  "term": "rule",
+  "word": "rule",
+  "from": "ch18-s1-p007-007",
+  "to": "https://gcallah.github.io/ModelWarsPublic/chapters/13-fireworks-calliopes-and-clowns.html#:~:text=it%20was%20a%20ruler%20sitting%20in%20me"
  },
  {
   "term": "San Francisco",

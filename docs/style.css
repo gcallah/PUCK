@@ -52,8 +52,8 @@ body {
      washing out to the rim. One period of that there-and-back palette is 200%
      of the gradient's reach, so sliding it by 200% loops seamlessly. */
   background:
-    repeating-radial-gradient(circle at 50% 52%, transparent 0 9px, var(--green-deep) 9px 12px),
-    repeating-radial-gradient(circle at 50% 52%,
+    repeating-radial-gradient(circle at var(--ripple-at, 50% 52%), transparent 0 9px, var(--green-deep) 9px 12px),
+    repeating-radial-gradient(circle at var(--ripple-at, 50% 52%),
       var(--between-1) calc(var(--pulse) + 0%),   var(--between-2) calc(var(--pulse) + 28%),
       var(--between-3) calc(var(--pulse) + 52%),  var(--between-4) calc(var(--pulse) + 100%),
       var(--between-3) calc(var(--pulse) + 148%), var(--between-2) calc(var(--pulse) + 172%),
