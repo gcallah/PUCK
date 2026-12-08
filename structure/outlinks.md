@@ -27,9 +27,9 @@ PUCK side is the page in `pages/` holding the phrase (the link word would be in 
 
 ## IndraABM
 
-- **strong** · “weaving dream nets” in `pr-s2-p000-000` → <https://tandondevops.github.io/IndraABM/index.html>  
+- **strong** · “weaving dream nets” in `pr-s2-p000-000` → <https://gcallah.github.io/indras_net/index.html>  
   Indra's net behind the prologue's web of minds; Indra is Gene's agent-based modelling system named for it.
-- **strong** · “Seth picked a stone off the ground” in `ch02-s1-p003-003` → <https://tandondevops.github.io/IndraABM/capital/money.html>  
+- **strong** · “Seth picked a stone off the ground” in `ch02-s1-p003-003` → <https://gcallah.github.io/indras_net/capital/money.html>  
   Seth's stone = origin of money (Menger); Indra has a Menger money-emergence model.
 
 ## HistoryOfEconomicThought
