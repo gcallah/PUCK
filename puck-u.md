@@ -28,3 +28,11 @@ Click anywhere on the poster. It is divided into eighteen regions, one for each 
 ## The work
 
 Read, follow, wander. As you go, try to work out where each fragment belongs in the story: who these people are, what came before, and what comes after. The plot is in here, scattered. Putting its chronology back together is up to you.
+
+## Your Net
+
+In Indra's heaven hangs a net that stretches endlessly in every direction, and at each knot in it hangs a jewel. Every jewel reflects every other jewel, and every reflection holds the reflections of all the rest. PUCK's web is a net like that, and you can see it. [Your Net](https://gcallah.github.io/PUCK/net.html) draws the whole of it: every fragment, every gloss, every sign between them, and the threads that run out to the author's other works. It is a field of faint lights.
+
+The places you have been are lit. Each one shines where you found it, the path you walked between them glows gold, and a ring spreads from wherever you were last. The rest stay dim until you reach them. Nothing is named and nothing is numbered, so the net will not tell you where you are in the story; it only shows you how much of the web you have walked, and how. You can return to any place you have already lit by clicking it. The unlit ones you will have to find through the signs.
+
+Your Net lives only in your own browser. Nobody else sees it, and you can make it forget your path and start again.
