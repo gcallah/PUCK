@@ -58,16 +58,22 @@
 
   // ---- the shape: a skull crowned with roses, a ribbon trailing from behind it ----
   // Roles come from the shape of the graph alone, never from chapters:
-  //  rose  - a fragment that a whole fan of glosses hangs from (seven of them)
-  //  petal - one of those glosses, set in a spiral round its rose
+  //  rose  - a fragment that a whole fan of glosses hangs from, or a whole work with
+  //          several of its pages in the net
+  //  petal - one of those glosses or pages, set in a spiral round its rose
   //  bud   - any other gloss that leads only back to one fragment, on a stem
-  //  ribbon- the whole works PUCK reaches out to, and the few places hardly tied in
+  //  ribbon- the other works PUCK reaches out to (and their pages), and the few places hardly tied in
   //  bone  - everything else: the skull, kept inside its outline and out of its holes
   const ROLE = new Array(N).fill("bone");
   const tx = new Float32Array(N), ty = new Float32Array(N);    // targets for all but bone
-  const PETALS_MIN = 4;
+  const PETALS_MIN = 4, WORK_PETALS_MIN = 3;
   const petalsOf = new Map();
   for (let i = 0; i < N; i++) {
+    if (kind(i) === "o") {                            // a work with several pages in the net: its pages are its petals
+      const p = nbrs[i].filter(j => kind(j) === "w" && W.nodes[j][3] === W.nodes[i][0]);
+      if (p.length >= WORK_PETALS_MIN) petalsOf.set(i, p);
+      continue;
+    }
     const p = nbrs[i].filter(j => deg[j] === 1);
     if (p.length >= PETALS_MIN) petalsOf.set(i, p);
   }
@@ -84,10 +90,13 @@
     ...[-72, -36, 0, 36, 72, 108].map(dx => ({ x: dx - 6, y: 205, rx: 8, ry: 30, k: 0.28 })),   // between the teeth
   ];
   const at = (a, R) => [CRANIUM.x + R * Math.cos(a * Math.PI / 180), CRANIUM.y + R * Math.sin(a * Math.PI / 180)];
-  const ROSE_ANGLES = [-95, -38, -148, 2, -188, 152, -64, -122, -12];   // round the crown, biggest first
+  // round the crown, biggest first at the top, then alternately left and right; when
+  // there are many, every other one sits a row further out
+  const ARC = 250, step = Math.min(30, ARC / Math.max(1, roses.length));
   roses.forEach((h, k) => {
     const n = petalsOf.get(h).length, size = 7.5 * Math.sqrt(n) + 8;
-    [tx[h], ty[h]] = at(ROSE_ANGLES[k % ROSE_ANGLES.length] + 6 * Math.floor(k / ROSE_ANGLES.length), 222 + size * 0.7);
+    const a = -95 + (k % 2 ? -1 : 1) * Math.ceil(k / 2) * step, row = roses.length > 9 && k % 2 ? 46 : 0;
+    [tx[h], ty[h]] = at(a, 222 + size * 0.7 + row);
     roseSize[h] = size;
     ROLE[h] = "rose";
     petalsOf.get(h).forEach((j, m) => {               // a rose's spiral: the golden angle
@@ -110,7 +119,7 @@
   ];
   const ribbon = [];
   for (let i = 0; i < N; i++)
-    if (ROLE[i] === "bone" && (kind(i) === "o" || kind(i) === "d" || kind(i) === "h" || deg[i] <= 3)) ribbon.push(i);
+    if (ROLE[i] === "bone" && (kind(i) === "o" || kind(i) === "w" || kind(i) === "d" || kind(i) === "h" || deg[i] <= 3)) ribbon.push(i);
   ribbon.forEach((j, m) => {                          // two strands: out to the right, and down
     const main = m % 3 !== 2, list = main ? Math.floor(m * 2 / 3) : Math.floor(m / 3);
     const count = main ? Math.ceil(ribbon.length * 2 / 3) : Math.floor(ribbon.length / 3);
@@ -156,7 +165,7 @@
 
   let alpha = 1, settled = false;
   const CACHE = "puck-web-layout";
-  const LAYOUT = W.v + "/skull-11";                    // change when the shape changes
+  const LAYOUT = W.v + "/skull-12";                    // change when the shape changes
   try {
     const c = JSON.parse(localStorage.getItem(CACHE) || "null");
     if (c && c.v === LAYOUT && c.x.length === N) { x.set(c.x); y.set(c.y); settled = true; alpha = 0; }
@@ -271,7 +280,7 @@
   // ---- jewels: each place a cut stone, seen from above, drawn once and reused ----
   // fragments are brilliant-cut (eight sides), glosses hexagonal, whole works
   // lozenges, the drop of water a smooth cabochon
-  const CUTS = { f: 8, g: 6, o: 4, h: 8, d: 0 };
+  const CUTS = { f: 8, g: 6, o: 4, w: 5, h: 8, d: 0 };
   const sprites = new Map();
   const mix = (c, to, k) => c.map(v => Math.round(v + (to - v) * k));
   function gem(c, r, sides, lit) {
@@ -406,11 +415,11 @@
     }
     return best;
   }
-  const href = i => kind(i) === "o" ? W.nodes[i][2]
+  const href = i => kind(i) === "w" ? W.nodes[i][0].slice(2) : kind(i) === "o" ? W.nodes[i][2]
     : kind(i) === "d" ? `${W.nodes[i][0]}.html` : `pages/${W.nodes[i][0]}.html`;
   // going: a whole work has no visit.js of its own, so note the visit here
   function go(i) {
-    if (kind(i) === "o") {
+    if (kind(i) === "o" || kind(i) === "w") {
       try {
         const s = JSON.parse(localStorage.getItem("puck-web") || "{}") || {};
         s.v = Array.isArray(s.v) ? s.v : [];
@@ -426,7 +435,7 @@
     if (i < 0) { tip.hidden = true; return; }
     const words = W.nodes[i][2];
     tip.textContent = kind(i) === "f" ? words.replace(/\s+\S*$/, "") + " …"
-      : kind(i) === "o" ? "a work within PUCK" : words;
+      : kind(i) === "o" ? "a work within PUCK" : kind(i) === "w" ? words + ", a page within PUCK" : words;
     tip.hidden = false;
     const X = sx(i), Y = sy(i), w = tip.offsetWidth, h = tip.offsetHeight;
     tip.style.left = Math.max(8, Math.min(cw - w - 8, X - w / 2)) + "px";

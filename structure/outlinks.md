@@ -6,6 +6,10 @@ Found by matching the real-world sources in `structure/references.json` against 
 
 **Hubs (2026-12-08):** `hubs/eco.md` builds `pages/hub-eco.html`, The Library of Alberto Semiosis: the Eco cluster. Seven fragments lead to it (`link: ... -> hub-eco`); it leads to those fragments, the Eco glosses, and out to Gene's Eco-related writing (GUI semiotics, Genesis of Duality, Oakeshott Fishing, AI and semiotics, Meaning and Human Action) and the blog post *Eco Chambers*. The eco chambers gloss now names Eco and links to that post.
 
+**Elsinore (2026-12-08, from the hambone session):** `hubs/elsinore.md`, the Hamlet cluster shared with *A Stiff-Necked People* (hambone) and Model Wars; led to from ch04-s5-p021-021, ch16-s1-p016-016, ch04-s2-p017-017, ch17-s1-p005-014 and in-s1-p002-002. Its three Model Wars links are explicit Shakespeare quotations only. Stella Blue (ep-s2-p030-034) now leads to hambone chap5.html#scene-1.
+
+**Works (2026-12-08):** `works.md` draws 51 pages of the author's other works into the net as places of their own, each tied (with its reason) to the fragments, glosses, hubs and other works' pages it shares something specific with. Signs to those pages from fragments, glosses and hubs now land on the page's own place. Works with three or more pages are roses in Your Net; the rest trail down the ribbon.
+
 Strength: **strong** = the same specific thing on both sides; **medium** = shared theme; **rare** = Model Wars (public repo only, keep rare).
 PUCK side is the page in `pages/` holding the phrase (the link word would be in that phrase). "not on site" = text not yet on any page.
 

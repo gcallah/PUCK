@@ -25,7 +25,7 @@
   } catch (e) {}
   step(from, here);
   save();
-  // a sign that leads to one of the whole works within PUCK: same rule as build.py
+  // a sign that leads to one of the whole works within PUCK, or a page of one: same rules as build.py
   const projectOf = href => {
     const u = new URL(href), parts = u.pathname.split("/").filter(Boolean);
     if (u.host === "gcallah.github.io") return parts[0] || "home";
@@ -35,6 +35,10 @@
   document.addEventListener("click", e => {
     const a = e.target.closest && e.target.closest("a.sign");
     if (!a || !/^https?:/.test(a.getAttribute("href") || "")) return;
-    try { step(here, "out:" + projectOf(a.href)); save(); } catch (err) {}
+    try {
+      // the page itself, if it is a place in the net (works.md), and its whole work
+      const u = a.href.split("#")[0].replace(/\/index\.html$/, "/");
+      step(here, "w:" + u); step(here, "out:" + projectOf(a.href)); save();
+    } catch (err) {}
   });
 })();

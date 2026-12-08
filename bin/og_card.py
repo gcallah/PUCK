@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Make graphics/og-card.png (copied into docs/ by build.py), the 1200x630 picture shown when a link to the site is shared.
 
-    python3 bin/og_card.py      (needs Google Chrome and the site already built)
+    python3 bin/og_card.py          (needs Google Chrome and the site already built)
+    python3 bin/og_card.py --plain  makes graphics/puck-link.png instead: only the
+                                    word and the emblem, no presenter or byline,
+                                    for use as a link button anywhere
 
 It lays the poster's title, emblem and billing out side by side in a landscape
 card, built from the same SVG and style.css as the home page, and has headless
@@ -16,7 +19,10 @@ import build as b
 
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 CARD = b.OUT / "_og-card.html"
-PNG = b.ROOT / "graphics" / "og-card.png"
+PLAIN = "--plain" in sys.argv
+PNG = b.ROOT / "graphics" / ("puck-link.png" if PLAIN else "og-card.png")
+PRESENTER = "" if PLAIN else f'<p class="presenter">{b.esc(b.PRESENTER)}</p>'
+BILLING = "" if PLAIN else f'<p class="billing"><span>a semiotic web by</span> {b.esc(b.AUTHOR)}</p>'
 
 PAGE = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
@@ -38,9 +44,9 @@ PAGE = f"""<!doctype html>
 <main class="poster card">
   {"".join(b.frame_corner(c) for c in ("tl", "tr", "bl", "br"))}
   <div class="left">
-    <p class="presenter">{b.esc(b.PRESENTER)}</p>
+    {PRESENTER}
     <svg class="title" viewBox="0 10 1000 395" role="img" aria-label="PUCK">{b.YARN_TITLE}</svg>
-    <p class="billing"><span>a semiotic web by</span> {b.esc(b.AUTHOR)}</p>
+    {BILLING}
   </div>
   <div class="emblem">
     <canvas class="fractal" aria-hidden="true"></canvas>

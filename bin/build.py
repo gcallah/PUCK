@@ -712,6 +712,41 @@ HUBS = []           # {"name", "title", "subtitle", "paras", "targets"}; filled 
 HUB_LINK = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)")
 
 
+# Works: pages of the author's other works, drawn into the net as places of their own
+# (works.md -> nodes of kind "w", named "w:<url>"). Each hangs from its whole work
+# ("out:<project>") and is tied by signs to the fragments, glosses, hubs and other
+# works' pages it shares something specific with; every tie carries its reason in
+# works.md. A sign in a fragment that names one of these pages leads to that page's
+# place rather than only to its work.
+WORKS_FILE = ROOT / "works.md"
+WORKS = []          # {"url", "title", "links": [(target, reason)]}; filled by load_works()
+
+
+def canon(url):
+    """One spelling per page: no #anchor, and a folder rather than its index.html."""
+    url = url.split("#", 1)[0]
+    return url[:-len("index.html")] if url.endswith("/index.html") else url
+
+
+def load_works(pages):
+    if not WORKS_FILE.exists():
+        return
+    body = WORKS_FILE.read_text(encoding="utf-8").split("\n---\n", 1)[1]
+    blocks = [b.strip().splitlines() for b in re.split(r"\n\s*\n", body.strip())]
+    urls = {canon(b[0].strip()) for b in blocks}
+    known = {p["name"] for p in pages} | {f"gloss-{g['slug']}" for g in GLOSSES} | {h["name"] for h in HUBS}
+    for b in blocks:
+        url, title, links = canon(b[0].strip()), b[1].strip(), []
+        for line in b[2:]:
+            target, _, reason = line.lstrip("- ").partition(" : ")
+            target = target.strip()
+            target = canon(target) if target.startswith("http") else target
+            if not (target in known or target in urls):
+                sys.exit(f"works.md: {url}: no such fragment, gloss, hub or work page: {target}")
+            links.append((target, reason.strip()))
+        WORKS.append({"url": url, "title": title, "links": links})
+
+
 def load_hubs(pages):
     known = {p["name"] for p in pages} | {f"gloss-{g['slug']}" for g in GLOSSES}
     for f in sorted(HUB_DIR.glob("*.md")) if HUB_DIR.exists() else []:
@@ -848,10 +883,23 @@ def web_data(pages):
         first = [x for x in path.split("/") if x][:keep]
         door.setdefault("out:" + project_of(t),   # someone else's site: the very page the sign named
                         f"https://{host}/" + "".join(x + "/" for x in first) if keep else t)
-    norm = lambda t: ("out:" + project_of(t)) if t.startswith("http") else t.removeprefix("../")
+    # the works' own pages: each hangs from its work, and is tied to what it shares
+    work_urls = {w["url"] for w in WORKS}
+    edges += [("w:" + w["url"], "out:" + project_of(w["url"])) for w in WORKS]
+    edges += [("w:" + w["url"], ("w:" + t) if t in work_urls else t) for w in WORKS for t, _ in w["links"]]
+
+    def norm(t):
+        if t.startswith("http"):
+            return ("w:" + canon(t)) if canon(t) in work_urls else "out:" + project_of(t)
+        return t.removeprefix("../")
     edges = [(norm(a), norm(b)) for a, b in edges]
     outs = sorted({x for e in edges for x in e if x.startswith("out:")})
+    for w in WORKS:                                   # a work named only in works.md: its front door
+        host, _, path = w["url"].split("://", 1)[1].partition("/")
+        first = [x for x in path.split("/") if x][:1]
+        door.setdefault("out:" + project_of(w["url"]), f"https://{host}/" + "".join(x + "/" for x in first))
     nodes += [[o, "o", door.get(o, "")] for o in outs]
+    nodes += [["w:" + w["url"], "w", w["title"], "out:" + project_of(w["url"])] for w in WORKS]
     at = {n[0]: i for i, n in enumerate(nodes)}
     pairs = sorted({tuple(sorted((at[a], at[b]))) for a, b in edges if a in at and b in at and a != b})
     data = {"nodes": nodes, "edges": pairs}
@@ -1039,6 +1087,7 @@ def main():
     NAME_HOMES.setdefault("Puck", []).append(f"../{DRIP_PAGE}")   # Puck's name sometimes leads there
     load_glosses(pages)
     load_hubs(pages)
+    load_works(pages)
     for page in pages:
         (OUT / "pages" / f"{page['name']}.html").write_text(share_tags(fragment_page(page), f"pages/{page['name']}.html", excerpt(page["paras"])), encoding="utf-8")
     for g in GLOSSES:
@@ -1081,6 +1130,7 @@ def main():
     (OUT / f"{GLOSS_LIST_PAGE}.html").write_text(gloss_list_page(), encoding="utf-8")
     shutil.copy(ROOT / "graphics" / "og-card.png", OUT / "og-card.png")
     shutil.copy(ROOT / "graphics" / "net-card.png", OUT / "net-card.png")
+    shutil.copy(ROOT / "graphics" / "puck-link.png", OUT / "puck-link.png")
     (OUT / ".nojekyll").write_text("")
     print(f"built {OUT.relative_to(ROOT)}/index.html, {len(pages)} pages, "
           f"{sum(bool(c) for c in cells)}/{ROWS * COLS} grid cells, "
