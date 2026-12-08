@@ -167,7 +167,7 @@ A Stiff-Necked People, Chapter 5
 https://gcallah.github.io/HistoryOfEconomicThought/handouts/origin-of-money.html
 What Makes a Good Money?
 - ch02-s1-p003-003 : Seth tries to buy a pepper with a stone; the handout asks what makes a good money
-- https://tandondevops.github.io/IndraABM/capital/origin_of_money/paper.html : both work through Menger's account of how money arises
+- https://gcallah.github.io/indras_net/capital/origin_of_money/paper.html : both work through Menger's account of how money arises
 
 https://gcallah.github.io/HistoryOfEconomicThought/lectures/menger.html
 Carl Menger
@@ -183,11 +183,11 @@ https://gcallah.github.io/EFRP/index.html
 Economics for Real People
 - pr-s1-p007-008 : "the Block Principle (propounded by one Doc Block)"; Walter Block blurbs the book here
 
-https://tandondevops.github.io/IndraABM/index.html
+https://gcallah.github.io/indras_net/index.html
 Indra Agent-Based Modeling
 - pr-s2-p000-000 : countless beings "weaving dream nets" across all space: Indra's Net, which Indra is named for
 
-https://tandondevops.github.io/IndraABM/capital/origin_of_money/paper.html
+https://gcallah.github.io/indras_net/capital/origin_of_money/paper.html
 The Origin of Money (Indra model)
 - ch02-s1-p003-003 : Seth's stone; the paper lists "large stones" among the goods that have served as money
 - https://gcallah.github.io/EFRP/index.html : the paper quotes Economics for Real People on what goods have been money
