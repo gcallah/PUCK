@@ -106,7 +106,7 @@
     for (let i = 0; i < N; i++) { cx += x[i]; cy += y[i]; }
     cx /= N; cy /= N;
     for (let i = 0; i < N; i++) {
-      const t = (Math.atan2(y[i] - cy, x[i] - cx) / (2 * Math.PI) + 1.08) % 1 * (STOPS.length - 1);
+      const t = Math.min(STOPS.length - 1.001, Math.round((Math.atan2(y[i] - cy, x[i] - cx) / (2 * Math.PI) + 1.08) % 1 * (STOPS.length - 1) * 6) / 6);
       const k = Math.floor(t), f = t - k, a = STOPS[k], b = STOPS[k + 1];
       colour[i] = a.map((v, c) => Math.round(v + (b[c] - v) * f));
     }
@@ -162,6 +162,66 @@
     }
   }
 
+  // ---- jewels: each place a cut stone, seen from above, drawn once and reused ----
+  // fragments are brilliant-cut (eight sides), glosses hexagonal, whole works
+  // lozenges, the drop of water a smooth cabochon
+  const CUTS = { f: 8, g: 6, o: 4, h: 8, d: 0 };
+  const sprites = new Map();
+  const mix = (c, to, k) => c.map(v => Math.round(v + (to - v) * k));
+  function gem(c, r, sides, lit) {
+    const R = Math.max(1.5, Math.round(r * dpr * 2) / 2);
+    const key = `${c}|${R}|${sides}|${lit}`;
+    let cv = sprites.get(key);
+    if (cv) return cv;
+    if (sprites.size > 4000) sprites.clear();
+    const pad = lit ? R * 1.6 + 4 : 2, size = Math.ceil((R + pad) * 2), o = size / 2;
+    cv = document.createElement("canvas"); cv.width = cv.height = size;
+    const g = cv.getContext("2d");
+    if (lit) {                                        // the light it gives off
+      const h = g.createRadialGradient(o, o, R * 0.4, o, o, R + pad);
+      h.addColorStop(0, rgba(c, 0.55)); h.addColorStop(1, rgba(c, 0));
+      g.fillStyle = h; g.fillRect(0, 0, size, size);
+    }
+    if (!sides) {                                     // cabochon: a smooth dome
+      const d = g.createRadialGradient(o - R * .35, o - R * .4, R * .1, o, o, R);
+      d.addColorStop(0, rgba(mix(c, 255, .8), 1)); d.addColorStop(.6, rgba(c, 1)); d.addColorStop(1, rgba(mix(c, 0, .6), 1));
+      g.fillStyle = d; g.beginPath(); g.arc(o, o, R, 0, 2 * Math.PI); g.fill();
+    } else {
+      const rot = -Math.PI / 2 + (sides === 8 ? Math.PI / 8 : 0);
+      const P = [], Q = [];
+      for (let k = 0; k < sides; k++) {
+        const a = rot + 2 * Math.PI * k / sides;
+        P.push([o + R * Math.cos(a), o + R * Math.sin(a)]);
+        Q.push([o + R * .52 * Math.cos(a), o + R * .52 * Math.sin(a)]);
+      }
+      // the crown's facets, each lit by how squarely it faces a light up and to the left
+      for (let k = 0; k < sides; k++) {
+        const n = (k + 1) % sides, mid = rot + 2 * Math.PI * (k + .5) / sides;
+        const face = 0.5 + 0.5 * Math.cos(mid + 3 * Math.PI / 4);
+        g.fillStyle = rgba(face > .5 ? mix(c, 255, (face - .5) * 1.2) : mix(c, 0, (.5 - face) * 1.3), 1);
+        g.beginPath(); g.moveTo(...P[k]); g.lineTo(...P[n]); g.lineTo(...Q[n]); g.lineTo(...Q[k]); g.closePath(); g.fill();
+      }
+      // the table: the flat top, clear and bright
+      const t = g.createLinearGradient(o - R * .5, o - R * .5, o + R * .5, o + R * .5);
+      t.addColorStop(0, rgba(mix(c, 255, lit ? .7 : .45), 1)); t.addColorStop(1, rgba(mix(c, 255, .1), 1));
+      g.fillStyle = t; g.beginPath(); Q.forEach((q, k) => k ? g.lineTo(...q) : g.moveTo(...q)); g.closePath(); g.fill();
+      if (R > 3) {                                    // the cut lines
+        g.strokeStyle = `rgba(255,255,255,${lit ? .45 : .25})`; g.lineWidth = Math.max(.5, R / 14);
+        g.beginPath();
+        for (let k = 0; k < sides; k++) { g.moveTo(...P[k]); g.lineTo(...Q[k]); }
+        Q.forEach((q, k) => k ? g.lineTo(...q) : g.moveTo(...q)); g.closePath(); g.stroke();
+      }
+      g.strokeStyle = rgba(mix(c, 0, .65), .9); g.lineWidth = Math.max(.6, R / 10);
+      g.beginPath(); P.forEach((p, k) => k ? g.lineTo(...p) : g.moveTo(...p)); g.closePath(); g.stroke();
+    }
+    // a highlight on the upper left
+    g.fillStyle = `rgba(255,255,255,${lit ? .85 : .4})`;
+    g.beginPath(); g.ellipse(o - R * .28, o - R * .3, R * .16, R * .1, -Math.PI / 4, 0, 2 * Math.PI); g.fill();
+    sprites.set(key, cv);
+    return cv;
+  }
+  const stamp = (cv, X, Y) => ctx.drawImage(cv, X - cv.width / 2 / dpr, Y - cv.height / 2 / dpr, cv.width / dpr, cv.height / dpr);
+
   // ---- drawing ----
   let focus = -1;              // a visited place being pointed at: its signs light up
   const radius = i => (1.3 + Math.sqrt(deg[i]) * 0.55) * Math.min(1.8, Math.max(0.8, Math.sqrt(view.s)));
@@ -197,38 +257,28 @@
       for (const j of nbrs[focus]) { ctx.moveTo(sx(focus), sy(focus)); ctx.lineTo(sx(j), sy(j)); }
       ctx.stroke();
     }
-    // places not yet visited: dim, a thin ring on the busiest
+    // places not yet visited: dim stones, brighter beside the place pointed at
     for (let i = 0; i < N; i++) {
       if (visited[i]) continue;
-      const r = radius(i), X = sx(i), Y = sy(i);
-      ctx.fillStyle = rgba(colour[i], focus >= 0 && nbrs[focus].includes(i) ? 0.85 : 0.42);
-      ctx.beginPath(); ctx.arc(X, Y, r, 0, 2 * Math.PI); ctx.fill();
-      if (deg[i] >= 9) {
-        ctx.strokeStyle = rgba(colour[i], 0.25); ctx.lineWidth = 0.8;
-        ctx.beginPath(); ctx.arc(X, Y, r + 3, 0, 2 * Math.PI); ctx.stroke();
-      }
+      ctx.globalAlpha = focus >= 0 && nbrs[focus].includes(i) ? 0.95 : 0.6;
+      stamp(gem(colour[i], radius(i) * 1.25, CUTS[kind(i)] ?? 8, false), sx(i), sy(i));
     }
-    // places visited: lit, with a pale core and rings
+    ctx.globalAlpha = 1;
+    // places visited: lit stones, glowing, and now and then a glint off a facet
     for (let i = 0; i < N; i++) {
       if (!visited[i]) continue;
-      const r = radius(i) * 1.5 + 1.6, X = sx(i), Y = sy(i), c = colour[i];
-      ctx.save();
-      ctx.shadowColor = rgba(c, 0.9); ctx.shadowBlur = i === focus ? 22 : 12;
-      ctx.fillStyle = rgba(c, 1);
-      ctx.beginPath(); ctx.arc(X, Y, r, 0, 2 * Math.PI); ctx.fill();
-      ctx.restore();
-      ctx.fillStyle = "rgba(255,250,240,.95)";
-      ctx.beginPath(); ctx.arc(X, Y, r * 0.45, 0, 2 * Math.PI); ctx.fill();
-      ctx.strokeStyle = rgba(c, 0.85); ctx.lineWidth = 1.2;
-      ctx.beginPath(); ctx.arc(X, Y, r + 3, 0, 2 * Math.PI); ctx.stroke();
-      if (deg[i] >= 9) {
-        ctx.strokeStyle = rgba(c, 0.4);
-        ctx.beginPath(); ctx.arc(X, Y, r + 7, 0, 2 * Math.PI); ctx.stroke();
+      const r = radius(i) * 1.7 + 2.2, X = sx(i), Y = sy(i);
+      stamp(gem(colour[i], i === focus ? r * 1.25 : r, CUTS[kind(i)] ?? 8, true), X, Y);
+      const glint = reduce ? 0 : Math.pow(Math.max(0, Math.sin(time / 900 + i * 2.39)), 24);
+      if (glint > 0.02) {
+        const k = r * (0.9 + glint * 1.4), gx = X - r * 0.3, gy = Y - r * 0.35;
+        ctx.strokeStyle = `rgba(255,255,255,${glint})`; ctx.lineWidth = 1;
+        ctx.beginPath(); ctx.moveTo(gx - k, gy); ctx.lineTo(gx + k, gy); ctx.moveTo(gx, gy - k); ctx.lineTo(gx, gy + k); ctx.stroke();
       }
     }
     // where the reader was last: a ring that keeps spreading
     if (last >= 0) {
-      const p = reduce ? 0.35 : (time / 2400) % 1, r = radius(last) * 1.5 + 6 + p * 22;
+      const p = reduce ? 0.35 : (time / 2400) % 1, r = radius(last) * 1.7 + 8 + p * 22;
       ctx.strokeStyle = `rgba(255,240,200,${0.9 * (1 - p)})`; ctx.lineWidth = 1.5;
       ctx.beginPath(); ctx.arc(sx(last), sy(last), r, 0, 2 * Math.PI); ctx.stroke();
     }
