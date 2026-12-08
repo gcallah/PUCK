@@ -25,7 +25,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs"
-STATIC = ["style.css", "trip.js", "puck-u.js"]
+STATIC = ["style.css", "trip.js", "puck-u.js", "visit.js", "web.js"]
 # a fingerprint of the static files, added to their links (style.css?v=...), so that
 # browsers (iPads especially) fetch fresh copies whenever they change
 import hashlib
@@ -192,7 +192,7 @@ def index_page():
   <blockquote class="epigraph">{esc(quote)}<cite>{esc(cite)}</cite></blockquote>
   <p class="billing"><span>a semiotic web by</span> <a href="{AUTHOR_URL}">{esc(AUTHOR)}</a></p>
   <p class="begin">Click anywhere above to begin</p>
-  <p class="puck-u"><span class="star">✦</span><a href="puck-u.html">PUCK U</a><span class="star">✦</span><a href="quiz.html">Take the Quiz</a><span class="star">✦</span></p>
+  <p class="puck-u"><span class="star">✦</span><a href="puck-u.html">PUCK U</a><span class="star">✦</span><a href="quiz.html">Take the Quiz</a><span class="star">✦</span><a href="net.html">Your Net</a><span class="star">✦</span></p>
 </main>
 <footer class="colophon">{esc(FOOTER)}<br>{OTHER_FICTION}</footer>
 <div class="cell-glow" aria-hidden="true"></div>
@@ -461,6 +461,7 @@ def render_paragraphs(paras, links, page_name=None):
     if page_name:
         name_spans(paras, spans, page_name)
         gloss_spans(paras, spans, page_name)
+        EDGES.extend((page_name, t) for sp in spans.values() for _, _, t, *_ in sp)
     out = []
     for i, p in enumerate(paras):
         html_, pos = "", 0
@@ -475,6 +476,9 @@ def render_paragraphs(paras, links, page_name=None):
         html_ += soften(esc(p[pos:]))
         out.append("<p>" + html_.replace("\n", "<br>\n") + "</p>")
     return "\n".join(out)
+
+
+EDGES = []          # (page, where one of its signs leads), as rendered; for the web page
 
 
 SITE_URL = "https://gcallah.github.io/PUCK/"
@@ -588,8 +592,9 @@ def fragment_page(page):
   <article class="fragment-text">
 {body}
   </article>
-  <p class="return"><span class="star">✦</span><a href="../index.html">Home</a><span class="star">✦</span><a href="../puck-u.html">PUCK U</a><span class="star">✦</span></p>
+  <p class="return"><span class="star">✦</span><a href="../index.html">Home</a><span class="star">✦</span><a href="../puck-u.html">PUCK U</a><span class="star">✦</span><a href="../net.html">Your Net</a><span class="star">✦</span></p>
 </main>
+<script src="../visit.js?v={ASSET_V}"></script>
 </body>
 </html>
 """
@@ -636,8 +641,9 @@ def gloss_page(g):
 <p class="gloss-word">{back[0]}</p>
 <p class="gloss-text">{gloss_inline(g["text"])}</p>{again}
   </article>
-  <p class="return"><span class="star">✦</span><a href="../index.html">Home</a><span class="star">✦</span><a href="../puck-u.html">PUCK U</a><span class="star">✦</span></p>
+  <p class="return"><span class="star">✦</span><a href="../index.html">Home</a><span class="star">✦</span><a href="../puck-u.html">PUCK U</a><span class="star">✦</span><a href="../net.html">Your Net</a><span class="star">✦</span></p>
 </main>
+<script src="../visit.js?v={ASSET_V}"></script>
 </body>
 </html>
 """
@@ -715,13 +721,14 @@ def drip_page(pages):
 <link rel="stylesheet" href="{FONTS_URL}">
 <link rel="stylesheet" href="style.css?v={ASSET_V}">
 </head>
-<body class="drip-page">
+<body class="drip-page" data-page="{DRIP_PAGE}">
 <div class="drip-photo" aria-hidden="true"></div>
 <main class="drip">
   <h1 class="drip-words">{words}</h1>
   <blockquote class="drip-quote">Check my pulse<br>It don’t change<br>Stays seventy-two<br>Come shine or rain<cite>Robert Hunter</cite></blockquote>
   <p class="return"><span class="star">✦</span><a href="index.html">Home</a><span class="star">✦</span><a href="puck-u.html">PUCK U</a><span class="star">✦</span></p>
 </main>
+<script src="visit.js?v={ASSET_V}"></script>
 <script>
 // each word falls into a fragment chosen at random, fresh on every click
 const PAGES = {names};
@@ -729,6 +736,70 @@ document.querySelectorAll(".drip-word").forEach(a => a.addEventListener("click",
   a.href = "pages/" + PAGES[Math.floor(Math.random() * PAGES.length)] + ".html";
 }}));
 </script>
+</body>
+</html>
+"""
+
+
+# The web: every place in PUCK (fragments, glosses, the drop of water, and the author's
+# other projects that signs lead out to) and every sign between them, drawn by web.js.
+# Each reader's visits are kept in their own browser (visit.js) and light up there;
+# nothing is sent anywhere. Nodes carry no chapter, and are not placed or coloured by
+# chapter, so the picture never becomes a table of contents.
+WEB_PAGE = "net"   # "Your Net", after Indra's net
+
+
+def project_of(url):
+    """Which of the author's projects (or which site) a URL leads out to; visit.js does the same."""
+    host, _, path = url.split("://", 1)[1].partition("/")
+    parts = [x for x in path.split("/") if x]
+    if host == "gcallah.github.io":
+        return parts[0] if parts else "home"
+    if host == "github.com" and len(parts) > 1:
+        return parts[1]
+    return host
+
+
+def web_data(pages):
+    nodes = [[p["name"], "f", excerpt(p["paras"])[:110]] for p in pages]
+    nodes += [[f"gloss-{g['slug']}", "g", g["word"]] for g in GLOSSES]
+    nodes.append([DRIP_PAGE, "d", "pick, pack, pock, puck"])
+    edges = [(a, b) for a, b in EDGES] + [(f"gloss-{g['slug']}", n) for g in GLOSSES for n in g["at"]]
+    edges += [(f"gloss-{g['slug']}", u) for g in GLOSSES for _, u in GLOSS_LINK.findall(g["text"])]
+    norm = lambda t: ("out:" + project_of(t)) if t.startswith("http") else t.removeprefix("../")
+    edges = [(norm(a), norm(b)) for a, b in edges]
+    outs = sorted({x for e in edges for x in e if x.startswith("out:")})
+    nodes += [[o, "o", ""] for o in outs]
+    at = {n[0]: i for i, n in enumerate(nodes)}
+    pairs = sorted({tuple(sorted((at[a], at[b]))) for a, b in edges if a in at and b in at and a != b})
+    data = {"nodes": nodes, "edges": pairs}
+    data["v"] = hashlib.sha1(json.dumps(data).encode()).hexdigest()[:8]
+    return data
+
+
+def web_page(data):
+    corners = "".join(frame_corner(c) for c in ("tl", "tr", "bl", "br"))
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{SITE_TITLE}: Your Net</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{FONTS_URL}">
+<link rel="stylesheet" href="style.css?v={ASSET_V}">
+</head>
+<body class="web-page">
+<canvas class="web" aria-label="The net of PUCK, with the places you have visited lit up"></canvas>
+<header class="web-head">
+  <h1>Your Net</h1>
+  <p class="web-count" aria-live="polite"></p>
+</header>
+<p class="web-tip" hidden></p>
+<p class="return web-return"><span class="star">✦</span><a href="index.html">Home</a><span class="star">✦</span><a href="puck-u.html">PUCK U</a><span class="star">✦</span><span class="web-forget-wrap" hidden><button type="button" class="web-forget">Forget my path</button><span class="star">✦</span></span></p>
+<script src="web-data.js?v={data["v"]}"></script>
+<script src="web.js?v={ASSET_V}"></script>
 </body>
 </html>
 """
@@ -917,6 +988,11 @@ def main():
              for p in pages], ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
     for f in STATIC:
         shutil.copy(ROOT / f, OUT / f)
+    web = web_data(pages)
+    (OUT / "web-data.js").write_text(
+        "// generated by bin/build.py: every place in PUCK and every sign between them, for web.js\n"
+        "window.PUCK_WEB = " + json.dumps(web, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
+    (OUT / f"{WEB_PAGE}.html").write_text(share_tags(web_page(web), f"{WEB_PAGE}.html"), encoding="utf-8")
     (OUT / f"{GLOSS_LIST_PAGE}.html").write_text(gloss_list_page(), encoding="utf-8")
     shutil.copy(ROOT / "graphics" / "og-card.png", OUT / "og-card.png")
     (OUT / ".nojekyll").write_text("")

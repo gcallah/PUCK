@@ -373,3 +373,27 @@ body {
   .spin-slow, .spin-back, .begin, .poster, .drip-word { animation: none; }
   .cell-glow { transition: none; }
 }
+
+/* ---- Your Net (net.html): the whole web on a dark field, the reader's places lit ---- */
+.web-page { margin: 0; overflow: hidden; background: #0a0f1e; overscroll-behavior: none; }
+canvas.web { position: fixed; inset: 0; display: block; touch-action: none; }
+.web-head { position: fixed; top: 0; left: 0; right: 0; text-align: center; padding: .9rem 1rem 0; pointer-events: none; }
+.web-head h1 { margin: 0; font: 1.7rem/1.1 var(--font-billing); letter-spacing: .14em; text-transform: uppercase;
+  color: var(--sign); text-shadow: 0 0 10px var(--sign-glow), 0 0 2px #000; }
+.web-count { margin: .35rem auto 0; max-width: 34rem; font: .95rem/1.35 var(--font-text); color: var(--paper);
+  text-shadow: 0 0 6px #0a0f1e, 0 0 2px #000; }
+.web-tip { position: fixed; z-index: 2; max-width: min(22rem, 80vw); margin: 0; padding: .45rem .7rem;
+  font: italic .9rem/1.35 var(--font-text); color: var(--paper); background: rgba(10, 15, 30, .88);
+  border: 1px solid rgba(255, 210, 74, .55); border-radius: 6px; pointer-events: none;
+  box-shadow: 0 0 14px rgba(255, 210, 74, .25); }
+.web-return { position: fixed; left: 0; right: 0; bottom: 0; margin: 0; padding: .7rem 0 1rem; }
+.web-forget { font: inherit; letter-spacing: inherit; text-transform: inherit; color: var(--gold); background: none; border: 0; padding: 0; cursor: pointer; }
+.web-forget:hover { color: var(--paper); }
+@media (max-width: 420px) {
+  .web-return { letter-spacing: .1em; }
+  .web-return .star { margin: 0 .35em; }
+}
+@media (max-width: 380px) {
+  .web-return { letter-spacing: .04em; font-size: .82rem; }
+  .web-return .star { margin: 0 .25em; }
+}
