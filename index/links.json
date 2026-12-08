@@ -5574,6 +5574,18 @@
   "to": "in-s1-p000-000"
  },
  {
+  "term": "formal skull",
+  "word": "formal skull",
+  "from": "ch11-s4-p010-011",
+  "to": "ep-s2-p005-008"
+ },
+ {
+  "term": "formal skull",
+  "word": "formal skull",
+  "from": "ep-s2-p005-008",
+  "to": "ch11-s4-p010-011"
+ },
+ {
   "term": "friend",
   "word": "friends",
   "from": "ch01-s1-p008-009",

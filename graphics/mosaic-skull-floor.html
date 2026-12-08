@@ -1,0 +1,153 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000}canvas{display:block}</style></head>
+<body>
+<canvas id="out" width="1800" height="1800"></canvas>
+<script>
+// The floor of the room before the Chamber of Boundless Time (PUCK, ch. XI):
+// four dragons round the walls, each swallowing the next one's tail; a huge formal
+// skull in the centre, a lightning bolt splitting its crown; turquoise and lavender
+// gold-eyed snakes writhing between. Drawn as vector shapes, then set in tesserae.
+const S = 1800, C = S / 2;
+let seed = 7;
+const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const NS = "http://www.w3.org/2000/svg";
+const parts = [];
+const add = s => parts.push(s);
+
+// ---- ground: lapis field, terracotta border band, gold fillets ----
+add(`<rect width="${S}" height="${S}" fill="#1b2a5a"/>`);
+add(`<rect x="0" y="0" width="${S}" height="${S}" fill="none" stroke="#4a2418" stroke-width="420"/>`);
+add(`<rect x="210" y="210" width="${S-420}" height="${S-420}" fill="none" stroke="#d8a634" stroke-width="18"/>`);
+add(`<rect x="24" y="24" width="${S-48}" height="${S-48}" fill="none" stroke="#d8a634" stroke-width="14"/>`);
+// a ring of stars in the field (the night overhead, the next room)
+for (let i = 0; i < 70; i++) {
+  const x = 260 + rnd() * (S - 520), y = 260 + rnd() * (S - 520);
+  if (Math.hypot(x - C, y - C) < 470) continue;
+  add(`<circle cx="${x}" cy="${y}" r="${5 + rnd() * 5}" fill="#e9d9a0" opacity=".7"/>`);
+}
+
+// ---- the four dragons, one along each wall, head swallowing the next tail ----
+function dragon(rot) {
+  // drawn along the top band, from left (tail) to right (head), then rotated
+  const y0 = 112, x0 = 150, x1 = 1560, pts = [];
+  for (let i = 0; i <= 60; i++) {
+    const t = i / 60, x = x0 + (x1 - x0) * t;
+    pts.push([x, y0 + Math.sin(t * Math.PI * 4) * 34 * Math.sin(t * Math.PI)]);
+  }
+  const d = "M" + pts.map(p => p.map(v => v.toFixed(1)).join(",")).join(" L");
+  let g = `<g transform="rotate(${rot} ${C} ${C})">`;
+  // body, tapering: draw segments with growing width
+  for (let i = 0; i < 60; i++) {
+    const w = 22 + 92 * (i / 60);
+    g += `<line x1="${pts[i][0]}" y1="${pts[i][1]}" x2="${pts[i+1][0]}" y2="${pts[i+1][1]}" stroke="#1f7a52" stroke-width="${w}" stroke-linecap="round"/>`;
+  }
+  for (let i = 0; i < 60; i++) {
+    const w = 8 + 40 * (i / 60);
+    g += `<line x1="${pts[i][0]}" y1="${pts[i][1]+ (6+12*i/60)}" x2="${pts[i+1][0]}" y2="${pts[i+1][1]+(6+12*(i+1)/60)}" stroke="#e8b33a" stroke-width="${w}" stroke-linecap="round"/>`;
+  }
+  // dorsal spines
+  for (let i = 4; i < 58; i += 3) {
+    const [x, y] = pts[i], w = 22 + 92 * (i / 60);
+    g += `<polygon points="${x-12},${y-w/2+6} ${x+12},${y-w/2+6} ${x+3},${y-w/2-18-i/4}" fill="#d23a22"/>`;
+  }
+  // head at the right end: open jaws, the next dragon's tail between them
+  const [hx, hy] = pts[60];
+  g += `<g transform="translate(${hx},${hy}) scale(1.35)">
+    <polygon points="-30,-42 70,-58 120,-30 60,-8 -10,-6" fill="#1f7a52"/>
+    <polygon points="-30,40 60,52 110,34 60,12 -10,6" fill="#155c3c"/>
+    <polygon points="0,-46 -20,-96 30,-56" fill="#d23a22"/>
+    <polygon points="30,-52 26,-104 62,-58" fill="#d23a22"/>
+    <circle cx="40" cy="-34" r="13" fill="#f2d04a"/><circle cx="43" cy="-34" r="5" fill="#111"/>
+    <polygon points="70,-12 78,0 86,-12" fill="#fff4d6"/><polygon points="92,-18 99,-4 106,-20" fill="#fff4d6"/>
+    <polygon points="70,12 78,0 86,14" fill="#fff4d6"/>
+  </g>`;
+  return g + "</g>";
+}
+[0, 90, 180, 270].forEach(r => add(dragon(r)));
+
+// ---- the snakes: turquoise and lavender, gold-eyed, writhing in the field ----
+function snake(x, y, ang, len, col, belly) {
+  const pts = [];
+  let a = ang;
+  for (let i = 0; i <= len; i++) {
+    pts.push([x, y]);
+    a += Math.sin(i * 0.35) * 0.32 + (rnd() - .5) * .1;
+    let nx, ny, tries = 0;
+    do {
+      nx = x + Math.cos(a) * 14; ny = y + Math.sin(a) * 14;
+      const bad = Math.hypot(nx - C, ny - C) < 515 || nx < 290 || nx > S - 290 || ny < 290 || ny > S - 290;
+      if (!bad) break;
+      a += 0.5;
+    } while (++tries < 13);
+    x = nx; y = ny;
+  }
+  const d = "M" + pts.map(p => p.map(v => v.toFixed(1)).join(",")).join(" L");
+  let g = `<path d="${d}" fill="none" stroke="#0d1230" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>`;
+  g += `<path d="${d}" fill="none" stroke="${col}" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>`;
+  g += `<path d="${d}" fill="none" stroke="${belly}" stroke-width="10" stroke-dasharray="18 14" stroke-linecap="round"/>`;
+  const [hx, hy] = pts[pts.length - 1], [px, py] = pts[pts.length - 3];
+  const ha = Math.atan2(hy - py, hx - px) * 180 / Math.PI;
+  g += `<g transform="translate(${hx},${hy}) rotate(${ha})">
+    <ellipse cx="10" cy="0" rx="34" ry="24" fill="#0d1230"/>
+    <ellipse cx="10" cy="0" rx="30" ry="20" fill="${col}"/>
+    <circle cx="20" cy="-10" r="7" fill="#f2c21e"/><circle cx="20" cy="10" r="7" fill="#f2c21e"/>
+    <circle cx="22" cy="-10" r="2.6" fill="#111"/><circle cx="22" cy="10" r="2.6" fill="#111"/>
+    <path d="M38,0 L58,0 M58,0 L66,-7 M58,0 L66,7" stroke="#c2281c" stroke-width="4" fill="none"/>
+  </g>`;
+  return g;
+}
+const snakes = [];
+for (let i = 0; i < 10; i++) {
+  const t = i / 10 * Math.PI * 2 + rnd() * .3, r = 590 + rnd() * 90;
+  const col = i % 2 ? "#3fc8c0" : "#a98bd8", belly = i % 2 ? "#bff2e8" : "#e6d8ff";
+  add(snake(C + Math.cos(t) * r, C + Math.sin(t) * r, t + Math.PI / 2 + (rnd() - .5), 30 + Math.floor(rnd() * 16), col, belly));
+}
+
+// ---- the formal skull, a lightning bolt splitting its crown ----
+add(`<circle cx="${C}" cy="${C}" r="455" fill="#0f1838" stroke="#d8a634" stroke-width="16"/>`);
+add(`<circle cx="${C}" cy="${C}" r="420" fill="none" stroke="#3fc8c0" stroke-width="6" stroke-dasharray="22 16"/>`);
+add(`<g transform="translate(${C},${C + 10})">
+  <path d="M-250,-60 C-250,-300 250,-300 250,-60 C250,40 210,90 170,110 L160,190 L-160,190 L-170,110 C-210,90 -250,40 -250,-60 Z" fill="#efe3c4" stroke="#2a1a10" stroke-width="12"/>
+  <path d="M-150,190 L-150,270 L150,270 L150,190" fill="#efe3c4" stroke="#2a1a10" stroke-width="12"/>
+  ${[-120,-72,-24,24,72,120].map(x => `<line x1="${x}" y1="196" x2="${x}" y2="266" stroke="#2a1a10" stroke-width="8"/>`).join("")}
+  <line x1="-150" y1="230" x2="150" y2="230" stroke="#2a1a10" stroke-width="8"/>
+  <path d="M-200,-10 C-200,-90 -60,-100 -50,-20 C-45,40 -110,70 -150,60 C-190,50 -200,30 -200,-10 Z" fill="#14101c"/>
+  <path d="M200,-10 C200,-90 60,-100 50,-20 C45,40 110,70 150,60 C190,50 200,30 200,-10 Z" fill="#14101c"/>
+  <circle cx="-125" cy="0" r="18" fill="#d8a634"/><circle cx="125" cy="0" r="18" fill="#d8a634"/>
+  <path d="M0,70 L-34,140 L34,140 Z" fill="#14101c"/>
+  <path d="M-250,-60 C-230,-120 -180,-150 -150,-140" fill="none" stroke="#c9b88f" stroke-width="10"/>
+  <path d="M250,-60 C230,-120 180,-150 150,-140" fill="none" stroke="#c9b88f" stroke-width="10"/>
+  <path d="M-10,-238 L-40,-170 L-70,-150 M8,-238 L40,-176 L74,-160" fill="none" stroke="#2a1a10" stroke-width="7"/><polygon points="-40,-250 46,-250 10,-150 70,-150 -34,30 -8,-104 -64,-104" fill="#f6c428" stroke="#7a1c10" stroke-width="12" stroke-linejoin="round"/>
+</g>`);
+const svg = `<svg xmlns="${NS}" width="${S}" height="${S}" viewBox="0 0 ${S} ${S}">${parts.join("")}</svg>`;
+const img = new Image();
+img.onload = () => {
+  const src = document.createElement("canvas"); src.width = src.height = S;
+  const sx = src.getContext("2d"); sx.drawImage(img, 0, 0);
+  const px = sx.getImageData(0, 0, S, S).data;
+  const out = document.getElementById("out").getContext("2d");
+  out.fillStyle = "#2b2420"; out.fillRect(0, 0, S, S);           // grout
+  const T = 10;
+  for (let gy = 0; gy < S; gy += T) for (let gx = 0; gx < S; gx += T) {
+    const jx = (rnd() - .5) * 3, jy = (rnd() - .5) * 3;
+    const cx = Math.min(S - 1, Math.max(0, Math.round(gx + T / 2 + jx)));
+    const cy = Math.min(S - 1, Math.max(0, Math.round(gy + T / 2 + jy)));
+    const i = (cy * S + cx) * 4, k = 0.9 + rnd() * 0.18;
+    out.fillStyle = `rgb(${px[i]*k|0},${px[i+1]*k|0},${px[i+2]*k|0})`;
+    const w = T - 2 - rnd() * 1.5, h = T - 2 - rnd() * 1.5;
+    out.save(); out.translate(gx + T / 2 + jx, gy + T / 2 + jy); out.rotate((rnd() - .5) * .12);
+    out.fillRect(-w / 2, -h / 2, w, h);
+    // a glint on each tessera
+    out.fillStyle = "rgba(255,255,255,.07)"; out.fillRect(-w / 2, -h / 2, w, 2.5);
+    out.restore();
+  }
+  // worn by centuries: a soft vignette of torchlight
+  const g = out.createRadialGradient(C, C, S * .2, C, C, S * .75);
+  g.addColorStop(0, "rgba(255,200,120,.06)"); g.addColorStop(1, "rgba(0,0,0,.45)");
+  out.fillStyle = g; out.fillRect(0, 0, S, S);
+  document.title = "done";
+};
+img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+</script>
+</body></html>

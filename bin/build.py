@@ -833,10 +833,19 @@ def web_data(pages):
     edges = [(a, b) for a, b in EDGES] + [(f"gloss-{g['slug']}", n) for g in GLOSSES for n in g["at"]]
     edges += [(f"gloss-{g['slug']}", u) for g in GLOSSES for _, u in GLOSS_LINK.findall(g["text"])]
     edges += [(h["name"], u) for h in HUBS for u in h["targets"]]
+    # a way out is clicked through to the front door of its project, not to the page
+    # some sign happened to lead to
+    door = {}
+    for t in (t for e in edges for t in e if t.startswith("http")):
+        host, _, path = t.split("://", 1)[1].partition("/")
+        keep = 1 if host.endswith("github.io") else 2 if host == "github.com" else 0
+        first = [x for x in path.split("/") if x][:keep]
+        door.setdefault("out:" + project_of(t),   # someone else's site: the very page the sign named
+                        f"https://{host}/" + "".join(x + "/" for x in first) if keep else t)
     norm = lambda t: ("out:" + project_of(t)) if t.startswith("http") else t.removeprefix("../")
     edges = [(norm(a), norm(b)) for a, b in edges]
     outs = sorted({x for e in edges for x in e if x.startswith("out:")})
-    nodes += [[o, "o", ""] for o in outs]
+    nodes += [[o, "o", door.get(o, "")] for o in outs]
     at = {n[0]: i for i, n in enumerate(nodes)}
     pairs = sorted({tuple(sorted((at[a], at[b]))) for a, b in edges if a in at and b in at and a != b})
     data = {"nodes": nodes, "edges": pairs}

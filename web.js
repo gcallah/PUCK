@@ -4,8 +4,8 @@
 // localStorage, written by visit.js on every page. Nothing leaves the browser.
 //
 // The rules that keep this from becoming a table of contents: no place is named or
-// numbered, nothing is placed or coloured by chapter, and only places the reader has
-// already been to can be clicked. Everything else is just a glimmer in the dark.
+// numbered, and nothing is placed or coloured by chapter. Any place can be clicked,
+// lit or dim, and so can the ways out to the author's other projects.
 (() => {
   const W = window.PUCK_WEB;
   const canvas = document.querySelector("canvas.web");
@@ -238,19 +238,32 @@
   function nearest(px, py, reach) {
     let best = -1, bd = reach * reach;
     for (let i = 0; i < N; i++) {
-      if (!visited[i] || kind(i) === "o") continue;
       const dx = sx(i) - px, dy = sy(i) - py, d = dx * dx + dy * dy;
       if (d < bd) { bd = d; best = i; }
     }
     return best;
   }
-  const href = i => kind(i) === "d" ? `${W.nodes[i][0]}.html` : `pages/${W.nodes[i][0]}.html`;
+  const href = i => kind(i) === "o" ? W.nodes[i][2]
+    : kind(i) === "d" ? `${W.nodes[i][0]}.html` : `pages/${W.nodes[i][0]}.html`;
+  // going: a way out has no visit.js at the other end, so note it here
+  function go(i) {
+    if (kind(i) === "o") {
+      try {
+        const s = JSON.parse(localStorage.getItem("puck-web") || "{}") || {};
+        s.v = Array.isArray(s.v) ? s.v : [];
+        if (!s.v.includes(W.nodes[i][0])) s.v.push(W.nodes[i][0]);
+        localStorage.setItem("puck-web", JSON.stringify(s));
+      } catch (e) {}
+    }
+    location.href = href(i);
+  }
   function show(i) {
     focus = i;
     canvas.style.cursor = i >= 0 ? "pointer" : "";
     if (i < 0) { tip.hidden = true; return; }
     const words = W.nodes[i][2];
-    tip.textContent = kind(i) === "f" ? words.replace(/\s+\S*$/, "") + " …" : words;
+    tip.textContent = kind(i) === "f" ? words.replace(/\s+\S*$/, "") + " …"
+      : kind(i) === "o" ? "a way out of PUCK" : words;
     tip.hidden = false;
     const X = sx(i), Y = sy(i), w = tip.offsetWidth, h = tip.offsetHeight;
     tip.style.left = Math.max(8, Math.min(cw - w - 8, X - w / 2)) + "px";
@@ -294,7 +307,7 @@
     const s = start; start = null;
     if (s.drag) return;
     const i = nearest(e.clientX, e.clientY, s.type === "mouse" ? 14 : 24);
-    if (i >= 0 && (s.type === "mouse" || i === focus)) { location.href = href(i); return; }
+    if (i >= 0 && (s.type === "mouse" || i === focus)) { go(i); return; }
     show(i); draw();                                 // touch: the first tap shows, the second goes
   };
   canvas.addEventListener("pointerup", end);
