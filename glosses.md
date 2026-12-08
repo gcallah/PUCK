@@ -437,7 +437,13 @@ complexly-vexed
 complex vector + vexed.
 
 bozo
-boson + Bozo the clown: bosons are indistinguishable, so any one can be exchanged for any other.
+boson + Bozo the clown: bosons are indistinguishable, so any one can be exchanged for any other. And the Bozos, who rode one of the two buses on the [Grateful Dead](https://gcallah.github.io/blog/2026/12/02/Bird-Song/)'s 1972 tour of Europe, and wore clown masks.
+
+bolo’s
+the Bolos, who rode the other bus on the Dead's Europe '72 tour and showed their faces: the Bozos' rivals. A spinning head, too: every boson's spin is a whole number.
+
+individual photo
+individual photon, the best-known boson + photo.
 
 Finndamentally
 fundamentally + Finn, as in Finnegan.
