@@ -98,7 +98,7 @@ Inside, the small room is quite dark, and it takes your eyes a minute to adjust 
 
 “No, just browsing,” you tell him, and you proceed to do so.
 
-You absent-mindedly wander to the oldies-but-goodies section and begin flipping through the CD's there. A design catches your eye. Where? Where have you seen it before? A formal skull, a lightening bolt running down its crown. You glance at your watch. Ten minutes until your appointment. You throw the CD down on the counter and nervously pull a charge card from your pocket.
+You absent-mindedly wander to the oldies-but-goodies section and begin flipping through the CD's there. A design catches your eye. Where? Where have you seen it before? A formal skull, a lightning bolt running down its crown. You glance at your watch. Ten minutes until your appointment. You throw the CD down on the counter and nervously pull a charge card from your pocket.
 
 “Ah, an excellent album. You've made a wise decision.” Again he shoots you that grin. Then he leans over and speaks to you in a confidential tone. “You look like you could use a little tip.”
 
