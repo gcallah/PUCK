@@ -33,12 +33,12 @@
   const last = index.has(lastName) ? index.get(lastName) : -1;
 
   const kind = i => W.nodes[i][1];
-  const frags = W.nodes.filter(n => n[1] === "f").length;
-  const fragsSeen = W.nodes.filter((n, i) => n[1] === "f" && visited[i]).length;
-  const glossSeen = W.nodes.filter((n, i) => n[1] === "g" && visited[i]).length;
-  count.textContent = fragsSeen
-    ? `You have been to ${fragsSeen} of the ${frags} jewels` +
-      (glossSeen ? `, and read ${glossSeen} gloss${glossSeen > 1 ? "es" : ""}.` : ".")
+  // the jewels: every fragment and every gloss
+  const jewel = n => n[1] === "f" || n[1] === "g";
+  const jewels = W.nodes.filter(jewel).length;
+  const jewelsSeen = W.nodes.filter((n, i) => jewel(n) && visited[i]).length;
+  count.textContent = jewelsSeen
+    ? `You have been to ${jewelsSeen} of the ${jewels} jewels.`
     : "You have not entered the net yet. Every place you go will light up here.";
 
   const deg = new Uint16Array(N);

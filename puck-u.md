@@ -31,7 +31,7 @@ Read, follow, wander. As you go, try to work out where each fragment belongs in 
 
 ## Your Net
 
-In Indra's heaven hangs a net that stretches endlessly in every direction, and at each knot in it hangs a jewel. Every jewel reflects every other jewel, and every reflection holds the reflections of all the rest. PUCK's web is a net like that, and you can see it. [Your Net](https://gcallah.github.io/PUCK/net.html) draws the whole of it: every jewel, every gloss, every sign between them, and the whole works that have their places in it. It is a field of faint lights.
+In Indra's heaven hangs a net that stretches endlessly in every direction, and at each knot in it hangs a jewel. Every jewel reflects every other jewel, and every reflection holds the reflections of all the rest. PUCK's web is a net like that, and you can see it. [Your Net](https://gcallah.github.io/PUCK/net.html) draws the whole of it: every jewel, fragment or gloss, and every sign between them, and the whole works that have their places in it. It is a field of faint lights.
 
 The places you have been are lit. Each one shines where you found it, the path you walked between them glows gold, and a ring spreads from wherever you were last. The rest stay dim until you reach them. Nothing is named and nothing is numbered, so the net will not tell you where you are in the story; it only shows you how much of the web you have walked, and how. Click any place, lit or dim, and you will go there; some of the lights are whole works, a novel or a course or a book of philosophy, each with its own place inside PUCK.
 
