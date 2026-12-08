@@ -364,7 +364,7 @@ def name_spans(paras, spans, page_name):
     return spans
 
 
-# Glosses: the Book of Night's coinages (portmanteaus, borrowings from other
+# Glosses: The Book of Night's coinages (portmanteaus, borrowings from other
 # languages, allusions), each explained on a page of its own. Written in glosses.md:
 # blocks separated by blank lines, the first line the word exactly as the novel has it
 # (matched ignoring case), the rest what it is made of. In a fragment the word's first

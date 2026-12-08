@@ -211,7 +211,7 @@ Esiro wistfully watched her leave. He should have made her stay the night. Of co
 
 That night, the Duke had strange dreams. He found himself trapped in a large shell or bubble, hurling past trees at great speed. All he could see were the treetops as they whizzed by. Then groups of men, dressed like fierce warriors, wearing strange helmets, attacking each other. Thousands of people watched the spectacle and cheered on the violence. Images came by too fast and too fluidly to be clearly perceived. He was standing on rocks near the water. He felt sad. A name came to him, but he could not grasp it. Suddenly he had a terrible sense of falling a vast distance. He awoke with a start.
 
-He drew aside the curtains and looked out of his window. It was nearly midday. He decided he would breakfast, then take a walk through the Castle grounds. He already felt better after his massage and a night's rest. The fresh air and exercise would help clear his head—then, perhaps, he would be up to seeing the King and Queen and again asking to have access to the Book of Night.
+He drew aside the curtains and looked out of his window. It was nearly midday. He decided he would breakfast, then take a walk through the Castle grounds. He already felt better after his massage and a night's rest. The fresh air and exercise would help clear his head—then, perhaps, he would be up to seeing the King and Queen and again asking to have access to The Book of Night.
 
 After a light breakfast, the Duke found his way down the huge marble stairs fronting the Castle. He walked counterclockwise around the building, coming at last to the large grove of birch toward the rear of the grounds. The terrain here began to gently rise, as he was at the very edge of the mountains.
 

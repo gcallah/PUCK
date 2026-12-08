@@ -47,6 +47,8 @@ def covered(pages):
     out = {}
     for p in pages:
         m = re.match(r"(.+)#(\d+):(\d+)-(\d+)$", p["source"])
+        if not m:
+            continue                  # a new fragment, never in the book ("source: new")
         slug, sec, a, b = m.group(1), m.group(2), int(m.group(3)), int(m.group(4))
         for i in range(a, b + 1):
             out[(slug, sec, i)] = p["name"]
@@ -108,8 +110,8 @@ def main():
         # prefer motifs and coined words over names, then rarer terms; vary the rest by chance
         found.sort(key=lambda e: (KIND_RANK.get(e["kind"], 3), len(OCC[e["term"]]), rng.random()))
         m = re.match(r"(.+)#(\d+):(\d+)-(\d+)$", page["source"])
-        own_unit = m.group(1)
-        own = {(own_unit, m.group(2), i) for i in range(int(m.group(3)), int(m.group(4)) + 1)}
+        own_unit = m.group(1) if m else None
+        own = {(own_unit, m.group(2), i) for i in range(int(m.group(3)), int(m.group(4)) + 1)} if m else set()
         want = quota(page, args.per_page, args.density) - len(page["links"])
         links = []
         for e in found:

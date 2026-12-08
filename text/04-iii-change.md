@@ -279,7 +279,7 @@ Naegar smiled as he said this; as usual, Angra looked as though she hadn’t yet
 
 “What can we do for you today, good Lord?” Angra asked. She still looked as though she were addressing one of the rugs on the floor.
 
-Seth knew that, despite the Queen’s apparent indifference and the King’s condescension, they both viewed him as an important ally. His military power was significant, but what made him even more valuable was his uncanny ability to predict the correct move for Albayon and her allied kingdoms to make at any given moment. They had guessed, he knew, that this ability came from some special resonance he possesed with the Book of Night, and in this they were partially correct. He was sure they would grant his request today, as they often had in the past.
+Seth knew that, despite the Queen’s apparent indifference and the King’s condescension, they both viewed him as an important ally. His military power was significant, but what made him even more valuable was his uncanny ability to predict the correct move for Albayon and her allied kingdoms to make at any given moment. They had guessed, he knew, that this ability came from some special resonance he possesed with The Book of Night, and in this they were partially correct. He was sure they would grant his request today, as they often had in the past.
 
 “I would like to spend some time in the chamber containing The Book of Night.”
 
@@ -485,11 +485,11 @@ On the other side of the river some wild animal howled. Guanhumara stared toward
 
 “Do you know why?”
 
-“Not specifically,” she said. “There’s some evil in Ea which is becoming stronger. Part of our hope is that reassembling the Book of Night will help us gauge what it is, and what we can do about it.”
+“Not specifically,” she said. “There’s some evil in Ea which is becoming stronger. Part of our hope is that reassembling The Book of Night will help us gauge what it is, and what we can do about it.”
 
 “And what if it says that you lose? Will you surrender without a fight?”
 
-“Not everything in the Book of Night comes to pass. It only tells you what’s most probable. And the reader’s own approach to the book plays a large part in determining what it will reveal.”
+“Not everything in The Book of Night comes to pass. It only tells you what’s most probable. And the reader’s own approach to the book plays a large part in determining what it will reveal.”
 
 “Do you have any idea where the book came from?”
 
