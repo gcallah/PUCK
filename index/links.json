@@ -156,6 +156,12 @@
   "to": "ch15-s1-p041-045"
  },
  {
+  "term": "allegory",
+  "word": "allegory",
+  "from": "ch11-s1-p035-036",
+  "to": "hub-eco"
+ },
+ {
   "term": "ancient",
   "word": "ancient",
   "from": "ch02-s4-p004-004",
@@ -1524,6 +1530,12 @@
   "to": "ch05-s1-p057-061"
  },
  {
+  "term": "Cabala",
+  "word": "Cabala",
+  "from": "ch05-s4-p040-040",
+  "to": "hub-eco"
+ },
+ {
   "term": "canyon",
   "word": "canyon",
   "from": "ch13-s3-p003-003",
@@ -2200,6 +2212,12 @@
   "word": "Danann",
   "from": "ch13-s5-p045-045",
   "to": "ch11-s3-p054-055"
+ },
+ {
+  "term": "dangling pointers",
+  "word": "dangling pointers",
+  "from": "ch06-s1-p010-010",
+  "to": "hub-eco"
  },
  {
   "term": "darkness",
@@ -7662,6 +7680,12 @@
   "to": "ch05-s2-p000-000"
  },
  {
+  "term": "lower libraries",
+  "word": "lower libraries",
+  "from": "ch10-s4-p001-002",
+  "to": "hub-eco"
+ },
+ {
   "term": "Manhattan",
   "word": "Manhattan",
   "from": "ch06-s1-p011-014",
@@ -9846,6 +9870,12 @@
   "to": "pr-s1-p000-000"
  },
  {
+  "term": "pilfer a secret",
+  "word": "pilfer a secret",
+  "from": "ch08-s1-p001-002",
+  "to": "hub-eco"
+ },
+ {
   "term": "pillow",
   "word": "PILLOW",
   "from": "ch09-s1-p062-066",
@@ -9946,6 +9976,12 @@
   "word": "prisons",
   "from": "ch16-s1-p010-010",
   "to": "ch16-s1-p071-073"
+ },
+ {
+  "term": "profaned, mystical books",
+  "word": "profaned, mystical books",
+  "from": "ch12-s1-p003-005",
+  "to": "hub-eco"
  },
  {
   "term": "Puck",
@@ -10468,6 +10504,12 @@
   "word": "self-reference",
   "from": "ch07-s1-p029-030",
   "to": "https://gcallah.github.io/Rationalism/AntiRats/carroll.html"
+ },
+ {
+  "term": "send figs",
+  "word": "send figs",
+  "from": "ch09-s1-p073-075",
+  "to": "hub-eco"
  },
  {
   "term": "Seth",

@@ -697,6 +697,71 @@ def puck_u_page():
 """
 
 
+# Hubs: places in the web that gather the signs around one thinker whose books left
+# their marks on PUCK (hubs/<name>.md -> pages/hub-<name>.html). A hub leads out to the
+# fragments and glosses that carry those marks and to the author's other work on the
+# same thinker; the fragments lead back with ordinary link: lines (target hub-<name>).
+HUB_DIR = ROOT / "hubs"
+HUBS = []           # {"name", "title", "subtitle", "paras", "targets"}; filled by load_hubs()
+HUB_LINK = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)")
+
+
+def load_hubs(pages):
+    known = {p["name"] for p in pages} | {f"gloss-{g['slug']}" for g in GLOSSES}
+    for f in sorted(HUB_DIR.glob("*.md")) if HUB_DIR.exists() else []:
+        head, body = f.read_text(encoding="utf-8").split("\n---\n", 1)
+        meta = dict(line.split(": ", 1) for line in head.splitlines() if ": " in line)
+        paras = [" ".join(b.split()) for b in re.split(r"\n\s*\n", body.strip())]
+        targets = [u for b in paras for _, u in HUB_LINK.findall(b)]
+        for u in targets:
+            if not (u.startswith("http") or u.startswith("../") or u in known):
+                sys.exit(f"{f.relative_to(ROOT)}: no such fragment or gloss: {u}")
+        HUBS.append({"name": f"hub-{f.stem}", "title": meta["title"], "subtitle": meta.get("subtitle", ""),
+                     "paras": paras, "targets": targets})
+
+
+def hub_href(u):
+    if u.startswith("http"):
+        return html.escape(u)
+    return f"{u}.html" if not u.endswith(".html") else u
+
+
+def hub_page(h):
+    def para(b):
+        t = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", esc(b))
+        return "<p>" + HUB_LINK.sub(lambda m: f'<a class="sign" href="{hub_href(html.unescape(m.group(2)))}">{m.group(1)}</a>', t) + "</p>"
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{SITE_TITLE}: {esc(h["title"])}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{FONTS_URL}">
+<link rel="stylesheet" href="../style.css?v={ASSET_V}">
+</head>
+<body class="fragment-page hub-page" data-page="{h["name"]}">
+<main class="poster fragment">
+  {"".join(frame_corner(c) for c in ("tl", "tr", "bl", "br"))}
+  <article class="fragment-text puck-u-text hub">
+    <h1>{esc(h["title"])}</h1>
+    <p class="subtitle">{esc(h["subtitle"])}</p>
+    {chr(10).join(para(b) for b in h["paras"])}
+  </article>
+  <p class="return"><span class="star">✦</span><a href="../index.html">Home</a><span class="star">✦</span><a href="../puck-u.html">PUCK U</a><span class="star">✦</span><a href="../net.html">Your Net</a><span class="star">✦</span></p>
+</main>
+<script src="../visit.js?v={ASSET_V}"></script>
+</body>
+</html>
+"""
+
+
+def hub_plain(h):
+    """A hub's opening, with no markup, for share previews."""
+    return re.sub(r"[*]", "", HUB_LINK.sub(r"\1", h["paras"][0]))
+
+
 # Pick, pack, pock, puck: a drop falling into still water, and four words in yarn,
 # each leading to a fragment chosen at random. Puck's name sometimes leads here.
 DRIP_PAGE = "pick-pack-pock-puck"
@@ -764,8 +829,10 @@ def web_data(pages):
     nodes = [[p["name"], "f", excerpt(p["paras"])[:110]] for p in pages]
     nodes += [[f"gloss-{g['slug']}", "g", g["word"]] for g in GLOSSES]
     nodes.append([DRIP_PAGE, "d", "pick, pack, pock, puck"])
+    nodes += [[h["name"], "h", h["title"]] for h in HUBS]
     edges = [(a, b) for a, b in EDGES] + [(f"gloss-{g['slug']}", n) for g in GLOSSES for n in g["at"]]
     edges += [(f"gloss-{g['slug']}", u) for g in GLOSSES for _, u in GLOSS_LINK.findall(g["text"])]
+    edges += [(h["name"], u) for h in HUBS for u in h["targets"]]
     norm = lambda t: ("out:" + project_of(t)) if t.startswith("http") else t.removeprefix("../")
     edges = [(norm(a), norm(b)) for a, b in edges]
     outs = sorted({x for e in edges for x in e if x.startswith("out:")})
@@ -807,7 +874,7 @@ def web_page(data):
 
 # The quiz at the end of the book (Appendix A), as a page of its own: the reader may
 # answer every question and hand it in, and is told "How you did:" with a quotation
-# from the Book of Night (book-of-night.md), drawn at random, cycling through them all.
+# from The Book of Night (book-of-night.md), drawn at random, cycling through them all.
 QUIZ_PAGE = "quiz"
 
 
@@ -908,7 +975,7 @@ def quiz_page(pages):
   <p class="return"><span class="star">✦</span><a href="index.html">Home</a><span class="star">✦</span><a href="puck-u.html">PUCK U</a><span class="star">✦</span></p>
 </main>
 <script>
-// The verdict: a quotation from the Book of Night, dealt from a shuffled deck kept
+// The verdict: a quotation from The Book of Night, dealt from a shuffled deck kept
 // between visits, so every one comes round before any repeats.
 const QUOTES = {quotes};
 function deal() {{
@@ -956,10 +1023,13 @@ def main():
                 NAME_HOMES.setdefault(word, []).append(page["name"])
     NAME_HOMES.setdefault("Puck", []).append(f"../{DRIP_PAGE}")   # Puck's name sometimes leads there
     load_glosses(pages)
+    load_hubs(pages)
     for page in pages:
         (OUT / "pages" / f"{page['name']}.html").write_text(share_tags(fragment_page(page), f"pages/{page['name']}.html", excerpt(page["paras"])), encoding="utf-8")
     for g in GLOSSES:
         (OUT / "pages" / f"gloss-{g['slug']}.html").write_text(share_tags(gloss_page(g), f"pages/gloss-{g['slug']}.html", f"{g['word']}: {gloss_plain(g['text'])}"), encoding="utf-8")
+    for h in HUBS:
+        (OUT / "pages" / f"{h['name']}.html").write_text(share_tags(hub_page(h), f"pages/{h['name']}.html", hub_plain(h)), encoding="utf-8")
     for page, word in COLLISIONS:
         print(f"gloss not linked (already a sign) on {page}: {word}")
     if (ROOT / "graphics" / "bg").exists():

@@ -4,6 +4,8 @@ Survey of where PUCK could link out to the projects on https://gcallah.github.io
 Found by matching the real-world sources in `structure/references.json` against the text of every project's published pages, then checking each hit in context.
 **Status (2026-12-06):** every on-site **strong** link is wired in (link lines in `pages/`; Vico and the two Eco puns are links inside their glosses in `glosses.md`, since those words are already glossed). Lisp is linked in the quiz page (Appendix A, `text/22-appendix-a.md`). Pinchot waits until the front matter is on the site.
 
+**Hubs (2026-12-08):** `hubs/eco.md` builds `pages/hub-eco.html`, The Library of Alberto Semiosis: the Eco cluster. Seven fragments lead to it (`link: ... -> hub-eco`); it leads to those fragments, the Eco glosses, and out to Gene's Eco-related writing (GUI semiotics, Genesis of Duality, Oakeshott Fishing, AI and semiotics, Meaning and Human Action) and the blog post *Eco Chambers*. The eco chambers gloss now names Eco and links to that post.
+
 Strength: **strong** = the same specific thing on both sides; **medium** = shared theme; **rare** = Model Wars (public repo only, keep rare).
 PUCK side is the page in `pages/` holding the phrase (the link word would be in that phrase). "not on site" = text not yet on any page.
 

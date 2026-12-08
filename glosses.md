@@ -299,7 +299,7 @@ herearchives
 hierarchies + here + archives.
 
 eco chambers
-echo chambers + eco-.
+echo chambers + [Umberto Eco](https://gcallah.github.io/blog/2026/12/08/Eco-Chambers/), the semiotician + eco-.
 
 Heirors of sin tax me magication
 heirs + errors; syntax + sin tax; semantics; magic + communication.
