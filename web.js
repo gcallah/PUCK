@@ -41,6 +41,7 @@
     ? `You have been to ${jewelsSeen} of the ${jewels} jewels.`
     : "You have not entered the net yet. Every place you go will light up here.";
 
+  const petalRank = new Float32Array(N), roseSize = new Float32Array(N);
   const deg = new Uint16Array(N);
   const nbrs = Array.from({ length: N }, () => []);
   E.forEach(([a, b]) => { deg[a]++; deg[b]++; nbrs[a].push(b); nbrs[b].push(a); });
@@ -54,15 +55,111 @@
   })(1597);
   const x = new Float32Array(N), y = new Float32Array(N);
   const vx = new Float32Array(N), vy = new Float32Array(N);
+
+  // ---- the shape: a skull crowned with roses, a ribbon trailing from behind it ----
+  // Roles come from the shape of the graph alone, never from chapters:
+  //  rose  - a fragment that a whole fan of glosses hangs from (seven of them)
+  //  petal - one of those glosses, set in a spiral round its rose
+  //  bud   - any other gloss that leads only back to one fragment, on a stem
+  //  ribbon- the whole works PUCK reaches out to, and the few places hardly tied in
+  //  bone  - everything else: the skull, kept inside its outline and out of its holes
+  const ROLE = new Array(N).fill("bone");
+  const tx = new Float32Array(N), ty = new Float32Array(N);    // targets for all but bone
+  const PETALS_MIN = 4;
+  const petalsOf = new Map();
   for (let i = 0; i < N; i++) {
-    const r = 320 * Math.sqrt(rand()), a = 2 * Math.PI * rand();
-    x[i] = r * Math.cos(a); y[i] = r * Math.sin(a);
+    const p = nbrs[i].filter(j => deg[j] === 1);
+    if (p.length >= PETALS_MIN) petalsOf.set(i, p);
   }
+  const roses = [...petalsOf.keys()].sort((a, b) => petalsOf.get(b).length - petalsOf.get(a).length);
+  // the skull, in layout units: cranium and jaw (ellipses), and the holes left empty
+  const CRANIUM = { x: 0, y: -20, rx: 245, ry: 225 }, JAW = { x: 20, y: 165, rx: 150, ry: 110 };
+  // the hollows: thinned, never emptied. k is how firmly places are eased out.
+  const HOLES = [
+    { x: -95, y: 35, rx: 52, ry: 41, k: 0.45 },        // eyes
+    { x: 82, y: 27, rx: 54, ry: 43, k: 0.45 },
+    { x: -20, y: 122, rx: 17, ry: 27, k: 0.45 },       // nostrils
+    { x: 18, y: 120, rx: 17, ry: 27, k: 0.45 },
+    { x: 12, y: 205, rx: 104, ry: 14, k: 0.4 },       // the line where the teeth meet
+    ...[-72, -36, 0, 36, 72, 108].map(dx => ({ x: dx - 6, y: 205, rx: 8, ry: 30, k: 0.28 })),   // between the teeth
+  ];
+  const at = (a, R) => [CRANIUM.x + R * Math.cos(a * Math.PI / 180), CRANIUM.y + R * Math.sin(a * Math.PI / 180)];
+  const ROSE_ANGLES = [-95, -38, -148, 2, -188, 152, -64, -122, -12];   // round the crown, biggest first
+  roses.forEach((h, k) => {
+    const n = petalsOf.get(h).length, size = 7.5 * Math.sqrt(n) + 8;
+    [tx[h], ty[h]] = at(ROSE_ANGLES[k % ROSE_ANGLES.length] + 6 * Math.floor(k / ROSE_ANGLES.length), 222 + size * 0.7);
+    roseSize[h] = size;
+    ROLE[h] = "rose";
+    petalsOf.get(h).forEach((j, m) => {               // a rose's spiral: the golden angle
+      const a = m * 2.39996 + 0.5 * (rand() - .5), r = 10 * Math.sqrt(m + 1) * (0.75 + 0.5 * rand());
+      tx[j] = tx[h] + r * Math.cos(a); ty[j] = ty[h] + r * Math.sin(a);
+      ROLE[j] = "petal"; petalRank[j] = m / n;
+    });
+  });
+  const buds = [];
+  for (let i = 0; i < N; i++) if (deg[i] === 1 && ROLE[i] === "bone") buds.push(i);
+  buds.forEach((j, m) => {                            // buds on stems, spread round the crown and sides
+    const a = -215 + (m + 0.5) * (250 / buds.length);
+    [tx[j], ty[j]] = at(a + 8 * (rand() - .5), 330 + 60 * rand());
+    ROLE[j] = "bud";
+  });
+  // the ribbon's two strands, as curves from s = 0 (behind the skull) to s = 1
+  const STRANDS = [
+    s => [190 + s * 430, 70 - s * 40 + 26 * Math.sin(s * 9)],
+    s => [165 + s * 120 + 20 * Math.sin(s * 8), 215 + s * 200],
+  ];
+  const ribbon = [];
+  for (let i = 0; i < N; i++)
+    if (ROLE[i] === "bone" && (kind(i) === "o" || kind(i) === "d" || kind(i) === "h" || deg[i] <= 3)) ribbon.push(i);
+  ribbon.forEach((j, m) => {                          // two strands: out to the right, and down
+    const main = m % 3 !== 2, list = main ? Math.floor(m * 2 / 3) : Math.floor(m / 3);
+    const count = main ? Math.ceil(ribbon.length * 2 / 3) : Math.floor(ribbon.length / 3);
+    const s = (list + 0.5) / Math.max(1, count), side = (m % 2 ? 1 : -1) * 9;
+    [tx[j], ty[j]] = STRANDS[main ? 0 : 1](s);
+    tx[j] += 30 * (rand() - .5); ty[j] += side + 30 * (rand() - .5);
+    ROLE[j] = "ribbon";
+  });
+  // bone starts inside the skull; everything else starts where it belongs
+  for (let i = 0; i < N; i++) {
+    if (ROLE[i] !== "bone") { x[i] = tx[i]; y[i] = ty[i]; continue; }
+    const r = Math.sqrt(rand()), a = 2 * Math.PI * rand();
+    x[i] = CRANIUM.x + r * CRANIUM.rx * 0.8 * Math.cos(a); y[i] = CRANIUM.y + 40 + r * CRANIUM.ry * 0.8 * Math.sin(a);
+  }
+  const inside = (e, px, py) => ((px - e.x) / e.rx) ** 2 + ((py - e.y) / e.ry) ** 2;
+  const edge = (e, px, py, pad) => {                  // the nearest point just outside (pad > 0) or inside (pad < 0) an ellipse
+    const a = Math.atan2((py - e.y) / e.ry, (px - e.x) / e.rx);
+    return [e.x + (e.rx + pad) * Math.cos(a), e.y + (e.ry + pad) * Math.sin(a)];
+  };
+  function shape() {
+    for (let i = 0; i < N; i++) {
+      if (ROLE[i] !== "bone") {                       // held in place
+        x[i] += (tx[i] - x[i]) * 0.2; y[i] += (ty[i] - y[i]) * 0.2; vx[i] *= 0.5; vy[i] *= 0.5;
+        continue;
+      }
+      // drawn back toward the skull's middle, more strongly the further out a place
+      // strays, so the outline is a soft falling-off and never a wall
+      const dc = Math.sqrt(inside(CRANIUM, x[i], y[i])), dj = Math.sqrt(inside(JAW, x[i], y[i]));
+      const e = dc < dj ? CRANIUM : JAW, dn = Math.min(dc, dj);
+      if (dn > 0.8) {
+        const k = 0.006 * (dn - 0.8) ** 2 * 4;
+        x[i] -= (x[i] - e.x) * k; y[i] -= (y[i] - e.y) * k;
+      }
+      for (const h of HOLES) {                        // and eased out of the hollows
+        const d = inside(h, x[i], y[i]);
+        if (d < 1 && (i * 0.618034) % 1 < 0.85) {    // a few stay where they are
+          const [ex, ey] = edge(h, x[i], y[i], 0);
+          x[i] += (ex - x[i]) * h.k * (1 - d); y[i] += (ey - y[i]) * h.k * (1 - d);
+        }
+      }
+    }
+  }
+
   let alpha = 1, settled = false;
   const CACHE = "puck-web-layout";
+  const LAYOUT = W.v + "/skull-11";                    // change when the shape changes
   try {
     const c = JSON.parse(localStorage.getItem(CACHE) || "null");
-    if (c && c.v === W.v && c.x.length === N) { x.set(c.x); y.set(c.y); settled = true; alpha = 0; }
+    if (c && c.v === LAYOUT && c.x.length === N) { x.set(c.x); y.set(c.y); settled = true; alpha = 0; }
   } catch (e) {}
 
   function tick() {
@@ -84,31 +181,40 @@
       vx[a] += dx * k * (1 - bias); vy[a] += dy * k * (1 - bias);
     }
     for (let i = 0; i < N; i++) {                     // and a gentle pull to the centre
-      vx[i] -= x[i] * 0.03 * alpha; vy[i] -= y[i] * 0.03 * alpha;
+      vx[i] -= x[i] * 0.03 * alpha; vy[i] -= (y[i] - 10) * 0.03 * alpha;
       x[i] += (vx[i] *= 0.6); y[i] += (vy[i] *= 0.6);
     }
+    shape();
     alpha += (0 - alpha) * 0.0228;
     if (alpha < 0.004) {
       settled = true;
       try {
         localStorage.setItem(CACHE, JSON.stringify({
-          v: W.v, x: Array.from(x, v => Math.round(v * 10) / 10), y: Array.from(y, v => Math.round(v * 10) / 10) }));
+          v: LAYOUT, x: Array.from(x, v => Math.round(v * 10) / 10), y: Array.from(y, v => Math.round(v * 10) / 10) }));
       } catch (e) {}
     }
   }
 
-  // ---- colour: by where a place sits in the web, never by chapter ----
+  // ---- colour: by where a place sits, never by chapter ----
+  // a hue wheel round the web, as before, but pulled toward the colours of the
+  // shape the web makes: pale bone in the middle, red where the roses are, blue down
+  // the ribbon. Tints only: the picture should be glimpsed, not announced.
   const STOPS = [[201, 207, 58], [233, 181, 44], [232, 101, 43], [224, 68, 42],
                  [190, 120, 200], [169, 199, 216], [95, 176, 160], [201, 207, 58]];
+  const TINT = { bone: [[226, 218, 196], 0.3], rose: [[196, 48, 40], 0.45], petal: [[205, 62, 48], 0.4],
+                 bud: [[210, 70, 52], 0.3], ribbon: [[95, 160, 240], 0.55] };
   const colour = new Array(N);
+  const lerp = (a, b, k) => a.map((v, c) => Math.round(v + (b[c] - v) * k));
   function paint() {
     let cx = 0, cy = 0;
     for (let i = 0; i < N; i++) { cx += x[i]; cy += y[i]; }
     cx /= N; cy /= N;
     for (let i = 0; i < N; i++) {
       const t = Math.min(STOPS.length - 1.001, Math.round((Math.atan2(y[i] - cy, x[i] - cx) / (2 * Math.PI) + 1.08) % 1 * (STOPS.length - 1) * 6) / 6);
-      const k = Math.floor(t), f = t - k, a = STOPS[k], b = STOPS[k + 1];
-      colour[i] = a.map((v, c) => Math.round(v + (b[c] - v) * f));
+      const k = Math.floor(t), f = t - k, wheel = lerp(STOPS[k], STOPS[k + 1], f);
+      let [tint, w] = TINT[ROLE[i]];
+      if (ROLE[i] === "bone") w *= 0.6 + 0.4 * Math.min(1, Math.hypot(x[i], y[i] - 40) / 120 < 1 ? 1 : 0.7);
+      colour[i] = lerp(wheel, tint, w);
     }
   }
   const rgba = (c, a) => `rgba(${c[0]},${c[1]},${c[2]},${a})`;
@@ -231,10 +337,17 @@
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     // every sign, faintly
     ctx.lineWidth = 0.6;
-    ctx.strokeStyle = "rgba(165,190,215,.11)";
-    ctx.beginPath();
-    for (const [a, b] of E) { ctx.moveTo(sx(a), sy(a)); ctx.lineTo(sx(b), sy(b)); }
-    ctx.stroke();
+    const LONG = 90 * 90;                             // in layout units
+    for (const near of [true, false]) {               // short signs faint, long ones fainter still
+      ctx.strokeStyle = near ? "rgba(165,190,215,.12)" : "rgba(165,190,215,.035)";
+      ctx.beginPath();
+      for (const [a, b] of E) {
+        if (ROLE[a] === "petal" || ROLE[b] === "petal") continue;     // petals sit in their rose
+        if (((x[a] - x[b]) ** 2 + (y[a] - y[b]) ** 2 < LONG) !== near) continue;
+        ctx.moveTo(sx(a), sy(a)); ctx.lineTo(sx(b), sy(b));
+      }
+      ctx.stroke();
+    }
     // signs between two places the reader knows
     ctx.lineWidth = 1;
     for (const [a, b] of E) {
