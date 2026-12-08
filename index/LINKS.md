@@ -2220,7 +2220,7 @@ Not listed: every mention of a major character is also a sign, chosen by the bui
 
 | word in text | on page | leads to |
 |---|---|---|
-| nets | pr-s2-p000-000 | https://tandondevops.github.io/IndraABM/index.html |
+| nets | pr-s2-p000-000 | https://gcallah.github.io/indras_net/index.html |
 
 ## never happiness today (1)
 
@@ -2853,7 +2853,7 @@ Not listed: every mention of a major character is also a sign, chosen by the bui
 
 | word in text | on page | leads to |
 |---|---|---|
-| stone | ch02-s1-p003-003 | https://tandondevops.github.io/IndraABM/capital/money.html |
+| stone | ch02-s1-p003-003 | https://gcallah.github.io/indras_net/capital/money.html |
 
 ## story (13)
 
