@@ -5,7 +5,7 @@
 //
 // The rules that keep this from becoming a table of contents: no place is named or
 // numbered, and nothing is placed or coloured by chapter. Any place can be clicked,
-// lit or dim, and so can the ways out to the author's other projects.
+// lit or dim, and so can the whole works that have their places in the net.
 (() => {
   const W = window.PUCK_WEB;
   const canvas = document.querySelector("canvas.web");
@@ -37,7 +37,7 @@
   const fragsSeen = W.nodes.filter((n, i) => n[1] === "f" && visited[i]).length;
   const glossSeen = W.nodes.filter((n, i) => n[1] === "g" && visited[i]).length;
   count.textContent = fragsSeen
-    ? `You have been to ${fragsSeen} of the ${frags} fragments` +
+    ? `You have been to ${fragsSeen} of the ${frags} jewels` +
       (glossSeen ? `, and read ${glossSeen} gloss${glossSeen > 1 ? "es" : ""}.` : ".")
     : "You have not entered the net yet. Every place you go will light up here.";
 
@@ -245,7 +245,7 @@
   }
   const href = i => kind(i) === "o" ? W.nodes[i][2]
     : kind(i) === "d" ? `${W.nodes[i][0]}.html` : `pages/${W.nodes[i][0]}.html`;
-  // going: a way out has no visit.js at the other end, so note it here
+  // going: a whole work has no visit.js of its own, so note the visit here
   function go(i) {
     if (kind(i) === "o") {
       try {
@@ -263,7 +263,7 @@
     if (i < 0) { tip.hidden = true; return; }
     const words = W.nodes[i][2];
     tip.textContent = kind(i) === "f" ? words.replace(/\s+\S*$/, "") + " …"
-      : kind(i) === "o" ? "a way out of PUCK" : words;
+      : kind(i) === "o" ? "a work within PUCK" : words;
     tip.hidden = false;
     const X = sx(i), Y = sy(i), w = tip.offsetWidth, h = tip.offsetHeight;
     tip.style.left = Math.max(8, Math.min(cw - w - 8, X - w / 2)) + "px";

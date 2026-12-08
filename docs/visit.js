@@ -25,7 +25,7 @@
   } catch (e) {}
   step(from, here);
   save();
-  // a sign that leads out to another of the author's projects: same rule as build.py
+  // a sign that leads to one of the whole works within PUCK: same rule as build.py
   const projectOf = href => {
     const u = new URL(href), parts = u.pathname.split("/").filter(Boolean);
     if (u.host === "gcallah.github.io") return parts[0] || "home";

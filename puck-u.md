@@ -11,7 +11,7 @@ The novel has been smashed into fragments: a paragraph, a few paragraphs, a scen
 
 In each fragment some words glow gold. These are signs. Follow one and it takes you to another fragment where the same word, name, or image appears. That might be a different chapter, a different life, or simply the next paragraph. The links follow meaning, not time: a moon leads to another moon, a mirror to another mirror, a name to the next place it is spoken. Some of these connections run deep and some are pure coincidence. Telling the two apart is part of the game.
 
-Here and there you will come upon The Book of Night, written in a language of its own: words fused together, borrowed from a dozen tongues, stuffed with myths, songs and sciences. There, a gold word may lead instead to a gloss that opens the word up and shows what went into it. A gloss leads back to where its word was found, and sometimes, when its word reaches beyond the book, out into the wider web.
+Here and there you will come upon The Book of Night, written in a language of its own: words fused together, borrowed from a dozen tongues, stuffed with myths, songs and sciences. There, a gold word may lead instead to a gloss that opens the word up and shows what went into it. A gloss leads back to where its word was found, and sometimes, when its word reaches beyond the book, on into the farther reaches of the web.
 
 There are no levels here, no first page and no last. It is one web, and you can enter it anywhere. Paths sometimes loop back on themselves, but a loop always has another way out, and the mandala is always one step away.
 
@@ -31,8 +31,8 @@ Read, follow, wander. As you go, try to work out where each fragment belongs in 
 
 ## Your Net
 
-In Indra's heaven hangs a net that stretches endlessly in every direction, and at each knot in it hangs a jewel. Every jewel reflects every other jewel, and every reflection holds the reflections of all the rest. PUCK's web is a net like that, and you can see it. [Your Net](https://gcallah.github.io/PUCK/net.html) draws the whole of it: every fragment, every gloss, every sign between them, and the threads that run out to the author's other works. It is a field of faint lights.
+In Indra's heaven hangs a net that stretches endlessly in every direction, and at each knot in it hangs a jewel. Every jewel reflects every other jewel, and every reflection holds the reflections of all the rest. PUCK's web is a net like that, and you can see it. [Your Net](https://gcallah.github.io/PUCK/net.html) draws the whole of it: every jewel, every gloss, every sign between them, and the whole works that have their places in it. It is a field of faint lights.
 
-The places you have been are lit. Each one shines where you found it, the path you walked between them glows gold, and a ring spreads from wherever you were last. The rest stay dim until you reach them. Nothing is named and nothing is numbered, so the net will not tell you where you are in the story; it only shows you how much of the web you have walked, and how. Click any place, lit or dim, and you will go there; a few of the lights lead out of PUCK altogether, into the author's other works.
+The places you have been are lit. Each one shines where you found it, the path you walked between them glows gold, and a ring spreads from wherever you were last. The rest stay dim until you reach them. Nothing is named and nothing is numbered, so the net will not tell you where you are in the story; it only shows you how much of the web you have walked, and how. Click any place, lit or dim, and you will go there; some of the lights are whole works, a novel or a course or a book of philosophy, each with its own place inside PUCK.
 
 Your Net lives only in your own browser. Nobody else sees it, and you can make it forget your path and start again.
